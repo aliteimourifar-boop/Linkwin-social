@@ -10,7 +10,7 @@
 - Today's Reel = REPOST of the 27 Nov Persian "تجارت چین و ایران" / "Saffron Route" video with new music. Publish posts/2026-11-29/reel-repost-fa/2026-11-29-reel-china-iran-trade-fa-repost.mp4 with its cover (posts/2026-11-29/reel-repost-fa/2026-11-29-reel-china-iran-trade-fa-repost-cover.jpg) and caption posts/2026-11-29/reel-repost-fa/caption.txt via create_video_post (share_to_feed true), and posts/2026-11-29/reel-repost-fa/2026-11-29-reel-china-iran-trade-fa-repost-story.mp4 via create_story. Use raw.githubusercontent.com URLs (commit-pinned).
 - Do NOT post the 28 Nov demurrage English repost tonight; hold it. Those files stay in posts/2026-11-29/reel-repost/ and must not be uploaded.
 - Do NOT make a new Reel today. Carousel as normal (new topic, normal rules, English not required on the Reel because today's Reel is this Persian repost).
-- Music: Scott Buckley "Chronicle" (CC BY 4.0); the attribution line is already in caption.txt, keep it verbatim. Do not use the old FluidSynth bed or Ketsa "Black Screen".
+- Music: Alejandro Magaña "See Line Funk" (Mixkit Stock Music Free License); the attribution line is already in caption.txt, keep it verbatim. Do not use Chronicle (rejected by Ali, 29 Nov 02:07, as too sad), the old FluidSynth bed, Ketsa "Black Screen", Origami (reserved for the held demurrage repost), or Deep Urban (reserved for 1 Dec).
 - The old 27 Nov Reel 18133082314848407 has already been deleted by Ali. Do not try to delete anything.
 
 ## 2026-12-01 (Tue), set by Ali on 29 Nov 2026
