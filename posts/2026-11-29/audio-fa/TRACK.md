@@ -1,0 +1,9 @@
+# Track selection, 29 Nov 2026 (repost of the 27 Nov Persian Reel)
+Chosen: **"Chronicle" by Scott Buckley**, https://www.scottbuckley.com.au/library/chronicle/ (released 4 Apr 2018)
+Direct file: https://www.scottbuckley.com.au/library/wp-content/uploads/2018/04/chronicle.mp3 (320 kbps / 44.1 kHz stereo MP3, 4:15)
+Licence: Creative Commons Attribution 4.0 (CC BY 4.0): free for any project incl. commercial, credit required. Pages saved here: chronicle-page.html, using-this-music.txt, CC-BY-4.0-legalcode.txt.
+Required attribution (artist's format): 'Chronicle' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+Artist's FAQ: the licence can be used where a credit can be given (Instagram caption OK). Scott Buckley runs a "Smart Content ID" system that only claims videos with no credit.
+Description (artist): "A cinematic opening to a project that never came to be. Dark, ambient tones give way to an orchestral rise, and then to a simple melody played on a Duduk (an Armenian clarinet), accompanied by orchestra."
+Why this section: the duduk melody (Silk Road woodwind, closely related to the Persian ney) enters after the orchestral climax. Used segment 139.25–160.72 s of the track (21.47 s), starting on the duduk phrase (attack ~139.40 s) so the first scene cut at 4.8 s lands on the next phrase swell (~144.15 s). The existing 2.4 s visual grid was kept, so the 27 Nov picture is bit-identical (video stream copied, not re-rendered). The later section is slightly rubato; cuts stay on the original bar/half-bar times rather than being retimed.
+Technical: full track 320 kbps, mastered with wide dynamics (I −18.3 LUFS, LRA 21). The used section measured −20.9 LUFS / −10.9 dBTP before gain; after 7.1 dB gain, 0.20 s fade-in, 1.5 s fade-out on the end card, and a safety limiter (idle): −14.0 LUFS, −3.8 dBTP, LRA 2.7.
