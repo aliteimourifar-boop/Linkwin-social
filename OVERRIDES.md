@@ -12,3 +12,8 @@
 - Do NOT make a new Reel today. Carousel as normal (new topic, normal rules, English not required on the Reel because today's Reel is this Persian repost).
 - Music: Scott Buckley "Chronicle" (CC BY 4.0); the attribution line is already in caption.txt, keep it verbatim. Do not use the old FluidSynth bed or Ketsa "Black Screen".
 - The old 27 Nov Reel 18133082314848407 has already been deleted by Ali. Do not try to delete anything.
+
+## 2026-12-01 (Tue), set by Ali on 29 Nov 2026
+- Today's Reel = Ali's ship video (edited, Ali 29 Nov): publish `posts/2026-12-01/ali-reel/2026-12-01-from-factory-to-port-en.mp4` with cover `posts/2026-12-01/ali-reel/2026-12-01-from-factory-to-port-en-cover.jpg` and caption `posts/2026-12-01/ali-reel/caption.txt` via `create_video_post` (`share_to_feed` true), and `posts/2026-12-01/ali-reel/2026-12-01-from-factory-to-port-en-story.mp4` via `create_story`. Use raw.githubusercontent.com URLs (commit-pinned). Do NOT make a new Reel today. Carousel as normal.
+- Music: the original song on Ali's clip was replaced (Ali, 29 Nov 01:46, because it may be copyrighted) with "Deep Urban" by Eugenio Mininni, Mixkit Stock Music Free License. Do not restore the original audio. Credit is already in caption.txt; keep it.
+- Footage is Ali's, uncut and not recoloured beyond a light grade; do not replace it.
