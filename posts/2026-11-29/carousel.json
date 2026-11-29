@@ -1,0 +1,16 @@
+{
+ "order": [
+  "ru",
+  "fa",
+  "en",
+  "ar"
+ ],
+ "image_urls": [
+  "https://raw.githubusercontent.com/aliteimourifar-boop/Linkwin-social/0afe9087818793ee2c89a523b8641fe3ace70d0b/posts/2026-11-29/2026-11-29-rate-split-1-ru.jpg",
+  "https://raw.githubusercontent.com/aliteimourifar-boop/Linkwin-social/0afe9087818793ee2c89a523b8641fe3ace70d0b/posts/2026-11-29/2026-11-29-rate-split-2-fa.jpg",
+  "https://raw.githubusercontent.com/aliteimourifar-boop/Linkwin-social/0afe9087818793ee2c89a523b8641fe3ace70d0b/posts/2026-11-29/2026-11-29-rate-split-3-en.jpg",
+  "https://raw.githubusercontent.com/aliteimourifar-boop/Linkwin-social/0afe9087818793ee2c89a523b8641fe3ace70d0b/posts/2026-11-29/2026-11-29-rate-split-4-ar.jpg"
+ ],
+ "caption_file": "caption-carousel.txt",
+ "media_id": "18457872286157119"
+}
