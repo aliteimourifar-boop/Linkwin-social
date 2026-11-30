@@ -33,7 +33,7 @@ China–ASEAN FTA 3.0 Upgrade Protocol takes effect 1 December 2026. Official Xi
 - [x] Compared 8 frames with recent reels (Dial & Gate, Saffron Route, Glass Ledger): not a variation.
 
 ## Publish checklist
-- [ ] Commit + push; raw.githubusercontent.com URLs return 200.
-- [ ] Windsor: carousel, then Reel (share_to_feed true), then Story; media ids recorded.
-- [ ] posted-log, design-log, video-log updated and pushed.
-- [ ] Monday analytics note in analytics/.
+- [x] Commit + push (7fdd381); raw.githubusercontent.com URLs return 200.
+- [x] Windsor: carousel 18148506694509654, Reel 18390795847226534 (share_to_feed true), Story 18082017137427131.
+- [x] posted-log, design-log, video-log updated.
+- [x] Monday analytics note in analytics/2026-W49.md.
