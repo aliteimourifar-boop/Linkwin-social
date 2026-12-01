@@ -30,6 +30,6 @@ OVERRIDES.md for 2026-12-01: ship Reel (18048655889827710) and Story (1797745896
 - [x] Not published tonight, per OVERRIDES.md. Already live from the early 1 Dec post (v3, Scott Buckley "Vanguard"): Reel 18048655889827710, Story 17977458960161943.
 
 ## Publish checklist
-- [ ] Commit + push; raw.githubusercontent.com URLs return 200.
-- [ ] Windsor create_carousel_post only; media id recorded.
-- [ ] posted-log and design-log updated with carousel id plus the two existing Reel/Story ids. video-log unchanged tonight.
+- [x] Commit + push (51516b7); raw.githubusercontent.com URLs return 200.
+- [x] Windsor create_carousel_post only; carousel 17958080493082940.
+- [x] posted-log and design-log updated with carousel id plus the two existing Reel/Story ids. video-log unchanged tonight.
