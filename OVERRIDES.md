@@ -13,8 +13,12 @@
 - Music: Alejandro Magaña "See Line Funk" (Mixkit Stock Music Free License); the attribution line is already in caption.txt, keep it verbatim. Do not use Chronicle (rejected by Ali, 29 Nov 02:07, as too sad), the old FluidSynth bed, Ketsa "Black Screen", Origami (reserved for the held demurrage repost), or Deep Urban (reserved for 1 Dec).
 - The old 27 Nov Reel 18133082314848407 has already been deleted by Ali. Do not try to delete anything.
 
-## 2026-12-01 (Tue), set by Ali on 29 Nov 2026, redone after Ali's 29 Nov 02:11 feedback; music swapped (v3) after his 29 Nov t43u feedback
-- Today's Reel = Ali's ship video (edited v2): publish `posts/2026-12-01/ali-reel/2026-12-01-ships-your-cargo-en.mp4` with cover `posts/2026-12-01/ali-reel/2026-12-01-ships-your-cargo-en-cover.jpg` and caption `posts/2026-12-01/ali-reel/caption.txt` via `create_video_post` (`share_to_feed` true), and `posts/2026-12-01/ali-reel/2026-12-01-ships-your-cargo-en-story.mp4` via `create_story`. Use raw.githubusercontent.com URLs (commit-pinned). Do NOT make a new Reel today. Carousel as normal.
-- The on-screen text is only the logo plus one shipping message ("LinkWin ships your cargo from anywhere in China to any destination worldwide.") and linkwinco.com. Keep the post strictly about shipping and freight. Do not re-add earlier titles.
-- Music: Scott Buckley "Vanguard" (CC BY 4.0, https://www.scottbuckley.com.au/library/vanguard/). Ali (29 Nov, t43u) rejected the Indian-tinged Koi-discovery track and asked for a Western track conveying the grandeur of the sea and ship. The required credit line is already in caption.txt: keep it verbatim. Earlier rejected: Koi-discovery "Shiva's blossom", Mixkit "Deep Urban". Footage and text unchanged from v2.
-- Footage is Ali's, not recoloured, no grain or vignette; do not replace it.
+## 2026-12-01 (Tue) — SHIP REEL AND STORY ALREADY PUBLISHED; TONIGHT CAROUSEL ONLY
+Set by Ali on 29 Nov 2026; music swapped (v3) after t43u; published early after Ali t45u on 1 Dec 2026 (~18:54 Asia/Shanghai: "The ship video you can post it now").
+
+- ALREADY LIVE. DO NOT PUBLISH THE SHIP REEL OR STORY AGAIN. Tonight's ~20:15 daily routine must NOT call `create_video_post` or `create_story` for any file under `posts/2026-12-01/ali-reel/`, and must NOT make or upload any other Reel or Story today. A second Reel or Story would be a double post.
+- Published immediately on 1 Dec 2026 at about 18:59 Asia/Shanghai (v3, Scott Buckley "Vanguard"):
+  - Reel (`create_video_post`, share_to_feed true, media id): 18048655889827710
+  - Story (`create_story`, media id): 17977458960161943
+- Tonight's ~20:15 routine: publish the normal daily carousel ONLY. After the carousel is live, append today's `posted-log.md` line with the new carousel id plus the two media ids above. Do not add a 2026-12-01 line to `posted-log.md` before the carousel goes out (a same-date line would make the run skip the carousel).
+- Context only (already executed; do not run): files were `posts/2026-12-01/ali-reel/2026-12-01-ships-your-cargo-en.mp4` with cover `...-cover.jpg` and caption `caption.txt`, plus `...-story.mp4`. On-screen text is only the logo, "LinkWin ships your cargo from anywhere in China to any destination worldwide." and linkwinco.com. Music: Scott Buckley "Vanguard" (CC BY 4.0); credit line is already in the published caption. Footage is Ali's, not recoloured. Do not replace or re-upload any of this.
