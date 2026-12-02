@@ -1,0 +1,17 @@
+Your cargo can be ready — and still miss the ship.
+
+Every sailing has more than one cut-off:
+
+CY — cargo yard: the container has to be in the terminal before this time.
+SI — shipping instructions: the carrier needs the documents in.
+VGM — verified gross mass: without a verified weight, the container cannot be loaded. That rule has been in SOLAS since 1 July 2016.
+
+Ask your forwarder for all three times, not just the ETD. Yard, document and VGM cut-offs are set by the carrier and the terminal, and they are often earlier than departure.
+
+Source: IMO, Verification of the gross mass of a packed container (SOLAS regulation VI/2, in force 1 July 2016).
+
+Music: “Focus on Yourself” by Eugenio Mininni, Mixkit Stock Music Free License.
+
+linkwinco.com
+
+#Shipping #Logistics #VGM #SOLAS #FreightForwarding #LinkWinTrading
