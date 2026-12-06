@@ -24,7 +24,7 @@ Set by Ali on 29 Nov 2026; music swapped (v3) after t43u; published early after 
 - Context only (already executed; do not run): files were `posts/2026-12-01/ali-reel/2026-12-01-ships-your-cargo-en.mp4` with cover `...-cover.jpg` and caption `caption.txt`, plus `...-story.mp4`. On-screen text is only the logo, "LinkWin ships your cargo from anywhere in China to any destination worldwide." and linkwinco.com. Music: Scott Buckley "Vanguard" (CC BY 4.0); credit line is already in the published caption. Footage is Ali's, not recoloured. Do not replace or re-upload any of this.
 
 ## 2026-12-06 (Sun) — ONE-OFF FREIGHT-RATES REEL PUBLISHED THEN DELETED BY ALI; DO NOT REPUBLISH; TONIGHT STILL RUN THE NORMAL DAILY JOB
-Extra one-off (not a replacement for tonight's daily carousel + Reel). Ali approved the revised Harbour Plates cut (no VO subtitles, persistent corner logo) and said “Publish it” at about 17:35 Asia/Shanghai. Published about 17:37. At about 17:52 he said he had changed his mind and deleted the feed Reel himself: the framing was not suitable for an Instagram feed, and Ken Burns still plates are not a professional video for a trading company. Do not remake this piece unless he asks, and only then as a proper motion video or animation, previewed before publish.
+Extra one-off (not a replacement for tonight's daily carousel + Reel). Ali approved the revised Harbour Plates cut (no VO subtitles, persistent corner logo) and said “Publish it” at about 17:35 Asia/Shanghai. Published about 17:37. At about 17:52 he said he had changed his mind and deleted the feed Reel himself: the framing was not suitable for an Instagram feed, and Ken Burns still plates are not a professional video for a trading company. At about 17:55 Asia/Shanghai he authorized a remake only if it is a proper professional motion video (not still plates): “If you can truly do it professionally and produce a very good video, then go ahead.” A remake is in progress; preview with Ali before any publish. Do not republish Harbour Plates.
 
 - DELETED / DO NOT PUBLISH THESE FILES AGAIN (including as a Story or a daily Reel):
   - Reel (`create_video_post`, share_to_feed true): media id 17991689099878154 — Ali deleted this from the feed
@@ -38,15 +38,15 @@ Extra one-off (not a replacement for tonight's daily carousel + Reel). Ali appro
 - Do NOT add a 2026-12-06 line to `posted-log.md` until the daily carousel and Reel are live (a same-date line would make the run skip). After those are live, append today's line with the daily ids PLUS the ship-deck ids (reel 17997655497061370 / story 18118472201332428), and note that the freight-rates Harbour Plates Reel 17991689099878154 (stories 18116415346881823 + 18146105377613894) was published and then deleted by Ali — do not list it as still live.
 - Music (was in the published caption): Michael Ramir C. “Close Up”, Mixkit Stock Music Free License. Voice: ElevenLabs Alden. Topic: why the same 40ft box can cost ~$1,400 one year and more than $10,000 two years later (Drewry WCI 2019 avg $1,420; Sept 2021 peak $10,377; Shanghai–Rotterdam spot $14,287 week of 9 Sep 2021).
 
-## 2026-12-06 (Sun) — ONE-OFF ALI SHIP-DECK REEL ALREADY PUBLISHED; TONIGHT STILL RUN THE NORMAL DAILY JOB
-Extra one-off (not a replacement for tonight's daily carousel + Reel). Ali approved the preview and said “Publish it” at about 17:49 Asia/Shanghai. Published about 17:51 Asia/Shanghai.
+## 2026-12-06 (Sun) — ONE-OFF ALI SHIP-DECK REEL PUBLISHED THEN DELETED BY ALI; REVISION IN PROGRESS; DO NOT REPUBLISH THE OLD CUT
+Extra one-off (not a replacement for tonight's daily carousel + Reel). Published about 17:51 Asia/Shanghai after Ali said “Publish it.” At about 17:55 he deleted the feed Reel himself. Notes: everything about the cut was good except the logo (too high, must not be red — all white with highlights like the 1 Dec ship Reel, and a bit lower) and the on-screen text (must not repeat the 1 Dec lines). A revised cut is in progress; preview with Ali before any republish.
 
-- ALREADY LIVE. DO NOT PUBLISH THESE FILES AGAIN:
-  - Reel (`create_video_post`, share_to_feed true): media id 17997655497061370
+- DELETED / DO NOT PUBLISH THESE FILES AGAIN (the 17:51 cut):
+  - Reel (`create_video_post`, share_to_feed true): media id 17997655497061370 — Ali deleted this from the feed
     `posts/2026-12-06-ali-shipdeck/2026-12-06-ali-shipdeck-race-the-sun.mp4`
     cover `...-cover.jpg`, caption `caption.txt`
-  - Story (`create_story`; 16.50 s, no split needed): media id 18118472201332428
-    `...-story.mp4`
-- Tonight's ~20:15–20:30 routine MUST still run the normal daily format: a new four-language carousel AND a new English Reel + Story on a different topic (do not reuse this live footage cut, “Race The Sun”, Harbour Plates, Close Up, or either set of one-off files). These one-offs do not replace them.
-- Do NOT add a 2026-12-06 line to `posted-log.md` until the daily carousel and Reel are live (a same-date line would make the run skip). After those are live, append today's line with the daily ids PLUS the ship-deck ids above, and note that the freight-rates Harbour Plates Reel was published and then deleted by Ali (see the other 2026-12-06 block).
-- Music (already in the published caption): Scott Buckley “Race The Sun”, CC BY 4.0, https://www.scottbuckley.com.au/library/race-the-sun/. Live deck footage from Ali; light stab + mild grade; ambient muted; Dec-1-style typography and persistent top-left seal-red mark.
+  - Story (`create_story`; 16.50 s): media id 18118472201332428 — `...-story.mp4`
+    The Story may still be on the ring; Ali deletes it himself. Do not call `delete_media`. Do not republish this cut.
+- Tonight's ~20:15–20:30 routine MUST still run the normal daily format: a new four-language carousel AND a new English Reel + Story on a different topic (do not reuse this footage cut, “Race The Sun”, Harbour Plates, Close Up, or either set of one-off files). These one-offs do not replace them.
+- Do NOT add a 2026-12-06 line to `posted-log.md` until the daily carousel and Reel are live (a same-date line would make the run skip). After those are live, append today's line with the daily ids, and note that both one-offs were published and then deleted by Ali (freight-rates Harbour Plates, and this ship-deck cut) unless a revised ship-deck cut has been approved and published by then.
+- Music (was in the published caption): Scott Buckley “Race The Sun”, CC BY 4.0, https://www.scottbuckley.com.au/library/race-the-sun/.
