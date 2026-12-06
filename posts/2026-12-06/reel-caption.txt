@@ -1,0 +1,17 @@
+How is the cargo actually released?
+
+An original bill of lading is usually issued in a set of three originals. The carrier normally releases the cargo against surrender of an original — properly endorsed if it is an order bill.
+
+A telex release is a process, not a new document: the full set of originals is surrendered, usually at origin, and the destination agent is instructed to release without collecting a paper bill. It always concerns bills of lading, never sea waybills.
+
+A sea waybill is not a document of title. The carrier delivers to the named consignee on proper identification. No original has to be surrendered.
+
+Tip: match the instrument to the control you need, and confirm the release method with your carrier or forwarder before the ship sails.
+
+Need a China freight or sourcing plan? linkwinco.com
+
+Sources: ITIC, "Guidelines for the Release of Cargoes"; TT Club, TT Talk, "Telex release by email", 2 July 2009; CMI Uniform Rules for Sea Waybills, Rule 7. Desk photo: William Warby, oak texture, CC BY 2.0.
+
+Music: "Swing is the Answer" by Diego Nava, Mixkit Stock Music Free License.
+
+#BillOfLading #SeaWaybill #TelexRelease #OceanFreight #ShippingDocuments #LinkWinTrading
