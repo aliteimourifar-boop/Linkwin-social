@@ -22,3 +22,17 @@ Set by Ali on 29 Nov 2026; music swapped (v3) after t43u; published early after 
   - Story (`create_story`, media id): 17977458960161943
 - Tonight's ~20:15 routine: publish the normal daily carousel ONLY. After the carousel is live, append today's `posted-log.md` line with the new carousel id plus the two media ids above. Do not add a 2026-12-01 line to `posted-log.md` before the carousel goes out (a same-date line would make the run skip the carousel).
 - Context only (already executed; do not run): files were `posts/2026-12-01/ali-reel/2026-12-01-ships-your-cargo-en.mp4` with cover `...-cover.jpg` and caption `caption.txt`, plus `...-story.mp4`. On-screen text is only the logo, "LinkWin ships your cargo from anywhere in China to any destination worldwide." and linkwinco.com. Music: Scott Buckley "Vanguard" (CC BY 4.0); credit line is already in the published caption. Footage is Ali's, not recoloured. Do not replace or re-upload any of this.
+
+## 2026-12-06 (Sun) — ONE-OFF FREIGHT-RATES REEL ALREADY PUBLISHED; TONIGHT STILL RUN THE NORMAL DAILY JOB
+Extra one-off (not a replacement for tonight's daily carousel + Reel). Ali approved the revised Harbour Plates cut (no VO subtitles, persistent corner logo) and said “Publish it” at about 17:35 Asia/Shanghai.
+
+- ALREADY LIVE. DO NOT PUBLISH THESE FILES AGAIN:
+  - Reel (`create_video_post`, share_to_feed true): media id 17991689099878154
+    `posts/2026-12-06-freight-rates/2026-12-06-freight-rates-harbour-plates.mp4`
+    cover `...-cover.jpg`, caption `caption.txt`
+  - Stories (`create_story`; split because Instagram Stories cap at 60s and the Reel is 69.47s):
+    part 1 (0–59.80s) media id 18116415346881823 — `...-story-1.mp4`
+    part 2 (59.80–69.47s, includes end card) media id 18146105377613894 — `...-story-2.mp4`
+- Tonight's ~20:15–20:30 routine MUST still run the normal daily format: a new four-language carousel AND a new English Reel + Story on a different topic (do not reuse utilisation/freight-rate figures or Harbour Plates, Close Up, or these files). This one-off does not replace them.
+- Do NOT add a 2026-12-06 line to `posted-log.md` until the daily carousel and Reel are live (a same-date line would make the run skip). After those are live, append today's line with the daily ids PLUS the one-off ids above.
+- Music (already in the published caption): Michael Ramir C. “Close Up”, Mixkit Stock Music Free License. Voice: ElevenLabs Alden. Topic: why the same 40ft box can cost ~$1,400 one year and more than $10,000 two years later (Drewry WCI 2019 avg $1,420; Sept 2021 peak $10,377; Shanghai–Rotterdam spot $14,287 week of 9 Sep 2021).
