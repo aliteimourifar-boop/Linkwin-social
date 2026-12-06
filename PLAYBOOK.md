@@ -127,6 +127,12 @@ charcoal + subtle gold (premium business) · clean neutrals (education) · one b
   See `brand/samples/logo-treatments.jpg` (template: `templates/_logo-treatments.html`).
 - Do not place the logo in the same position with the same treatment two days running.
 
+### Reels (updated 6 Dec 2026, from Ali's notes on published work)
+Hold onto and apply these lessons on every future Reel. The daily format and mechanics are in `AUTOMATION.md` (one English Reel + Story, not 4+4 image posts).
+- A Reel must be a proper motion video or animation, not typographic grids, primitive geometry, or still plates with Ken Burns. If it is not a professional film, do not post it.
+- One-offs preview with Ali first. Do not repeat on-screen lines from a previous Reel.
+- On Reels, use the official `linkwin_mark.py` signature as an all-white highlight (`#F6F3EC` seal and wordmark, ~66% opacity, drop-shadow, no red badge) on the 1 Dec lower-left grid (left 88 px, top 1478 px), clear of Instagram's top chrome and bottom caption zone. Full PLAYBOOK logo rules above still apply to carousels.
+
 ### Footer
 Every image carries, somewhere tasteful: a one-line LinkWin service hook, the source line, and `linkwinco.com`.
 Its style follows the day's concept (it does not have to be the old two-column footer).

@@ -19,6 +19,18 @@ Stories are a required daily step: render a 9:16 recomposition per language (not
 - Real licensed imagery or footage only, credited. Constant brand layer: subtle LinkWin mark + linkwinco.com end card styled to the concept.
 - QC: compare 6-8 frames against the previous 3 videos; redesign if it reads as a variation. Log the entry in video-log.md.
 
+## REEL VISUAL BAR AND LOGO (Ali, 6 Dec 2026) — retain and apply on every future Reel
+Ali deleted a published one-off (Harbour Plates) the same afternoon and asked that we hold onto the experience from making these posts.
+
+- A feed Reel must be a proper motion video or animation befitting a professional trading company: objects, spaces and type actually move and are staged over time. If that bar cannot be met, do not post.
+- Rejected as unprofessional (do not use as the main treatment): typographic grids, primitive geometric or clip-art animation, and cinematic still plates with Ken Burns (stringing photos or stills together).
+- One-offs always preview with Ali before publish. A QC-passed daily Reel may still go out when the daily routine is running, but only if it meets this bar.
+- Do not repeat on-screen typography from a previous Reel. The 1 Dec lines “LinkWin ships your cargo / from anywhere in China” and “To any destination / worldwide.” are retired.
+- Logo on Reels: official signature from `tools/linkwin_mark.py` only; never a pasted badge or white box. For footage and motion films, use an all-white highlighted mark (seal and wordmark both `#F6F3EC`, about 66% opacity, subtle drop-shadow, no red seal and no red glow). Place it on the 1 Dec lower-left grid: left 88 px, top 1478 px, `--lw-sig-h:50px`, clear of the 220 px Instagram Reels top chrome and the bottom caption zone. Do not put a red or any mark under the account name / “Original audio” UI (Ali deleted the 6 Dec ship-deck v1 for that). Seal red `#AC3E33` may be a restrained design accent, not a top-corner badge on live footage.
+- Music: still only a real professionally produced licensed track (Mixkit, FMA CC BY/CC0, or Scott Buckley CC BY — Pixabay returns 403 from the box). Never reuse a track already used or rejected. Cut on phrases, about −14 LUFS, true peak under −1 dBTP.
+- Keep on-screen text below the 220 px top zone (about y 262). No VO subtitles unless Ali asks. No overlapping captions or dirty typography dissolves.
+
+
 Each day publishes:
 1. **ONE carousel post** (`create_carousel_post`, params `image_urls` [2–10 JPEG URLs, 4:5, under 8 MB each] + `caption`) holding the day's topic in all four languages: one 1080x1350 slide per language (EN, FA, RU, AR), plus an optional sources/CTA slide.
    - The **first slide's language rotates at random** each day. Pick a random order with the first language differing from yesterday's first language (check posted-log.md), and log the order.
