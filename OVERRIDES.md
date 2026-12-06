@@ -53,3 +53,12 @@ Extra one-off (not a replacement for tonight's daily carousel + Reel). v1 publis
 - Tonight's ~20:15–20:30 routine MUST still run the normal daily format: a new four-language carousel AND a new English Reel + Story on a different topic (do not reuse this footage cut, “Race The Sun”, Harbour Plates, Close Up, or either set of one-off files). These one-offs do not replace them.
 - Do NOT add a 2026-12-06 line to `posted-log.md` until the daily carousel and Reel are live (a same-date line would make the run skip). After those are live, append today's line with the daily ids PLUS the ship-deck v2 ids (reel 18030110399942273 / story 18166062889557842), and note that the freight-rates Harbour Plates Reel and the ship-deck v1 cut were published and then deleted by Ali — do not list those as still live.
 - Music (already in the published caption): Scott Buckley “Race The Sun”, CC BY 4.0, https://www.scottbuckley.com.au/library/race-the-sun/. Live deck footage from Ali; light stab + mild grade; ambient muted; all-white highlighted lower-left mark (#F6F3EC, 66% opacity, 1 Dec grid); on-screen copy: “Sea freight from China / to destinations worldwide.” then “Containers, door to door. / Handled by LinkWin.” then linkwinco.com.
+
+## 2026-12-06 (Sun) — ONE-OFF WECHAT QR STORY LIVE; DO NOT REPUBLISH; DAILY JOB ALREADY COMPLETE
+Extra one-off still Story (not a feed post, not a replacement for the daily carousel / Reel / Story already live). Ali approved the cream “WeChat Invitation Plate” poster (deck “Hong Kong, China · Guangzhou”) and said “Yes, publish it to Stories.” Published about 23:27 Asia/Shanghai as a still Story only, on @linkwinco (17841478603045856).
+
+- ALREADY LIVE. DO NOT PUBLISH THIS FILE AGAIN (including as a feed post, Reel, or a second Story):
+  - Story (`create_story`, still JPEG, no caption): media id 18157655167546054
+    `posts/2026-12-06-wechat-story/linkwin-wechat-story-en.jpg`
+    hosted `https://raw.githubusercontent.com/aliteimourifar-boop/Linkwin-social/0b71b83997328332f29308a83b82ea9edfa5bc4c/posts/2026-12-06-wechat-story/linkwin-wechat-story-en.jpg`
+- The daily Pier Plate carousel (18206032954391360), Surrender Desk Reel/Story (18115545938250890 / 18122957605982437), and ship-deck v2 (reel 18030110399942273 / story 18166062889557842) are already live — do not republish them. Do not republish deleted Harbour Plates or ship-deck v1. Thai Narak was not used.
