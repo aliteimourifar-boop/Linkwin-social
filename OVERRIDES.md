@@ -33,6 +33,19 @@ Extra one-off (not a replacement for tonight's daily carousel + Reel). Ali appro
   - Stories (`create_story`; split because Instagram Stories cap at 60s and the Reel is 69.47s):
     part 1 (0–59.80s) media id 18116415346881823 — `...-story-1.mp4`
     part 2 (59.80–69.47s, includes end card) media id 18146105377613894 — `...-story-2.mp4`
-- Tonight's ~20:15–20:30 routine MUST still run the normal daily format: a new four-language carousel AND a new English Reel + Story on a different topic (do not reuse utilisation/freight-rate figures or Harbour Plates, Close Up, or these files). This one-off does not replace them.
-- Do NOT add a 2026-12-06 line to `posted-log.md` until the daily carousel and Reel are live (a same-date line would make the run skip). After those are live, append today's line with the daily ids PLUS the one-off ids above.
+- Tonight's ~20:15–20:30 routine MUST still run the normal daily format: a new four-language carousel AND a new English Reel + Story on a different topic (do not reuse utilisation/freight-rate figures, Harbour Plates, Close Up, the Ali ship-deck cut, “Race The Sun”, or either set of one-off files). These one-offs do not replace them.
+- Do NOT add a 2026-12-06 line to `posted-log.md` until the daily carousel and Reel are live (a same-date line would make the run skip). After those are live, append today's line with the daily ids PLUS both one-off id sets (freight-rates reel 17991689099878154 / stories 18116415346881823 + 18146105377613894, and ship-deck reel 17997655497061370 / story 18118472201332428).
 - Music (already in the published caption): Michael Ramir C. “Close Up”, Mixkit Stock Music Free License. Voice: ElevenLabs Alden. Topic: why the same 40ft box can cost ~$1,400 one year and more than $10,000 two years later (Drewry WCI 2019 avg $1,420; Sept 2021 peak $10,377; Shanghai–Rotterdam spot $14,287 week of 9 Sep 2021).
+
+## 2026-12-06 (Sun) — ONE-OFF ALI SHIP-DECK REEL ALREADY PUBLISHED; TONIGHT STILL RUN THE NORMAL DAILY JOB
+Extra one-off (not a replacement for tonight's daily carousel + Reel). Ali approved the preview and said “Publish it” at about 17:49 Asia/Shanghai. Published about 17:51 Asia/Shanghai.
+
+- ALREADY LIVE. DO NOT PUBLISH THESE FILES AGAIN:
+  - Reel (`create_video_post`, share_to_feed true): media id 17997655497061370
+    `posts/2026-12-06-ali-shipdeck/2026-12-06-ali-shipdeck-race-the-sun.mp4`
+    cover `...-cover.jpg`, caption `caption.txt`
+  - Story (`create_story`; 16.50 s, no split needed): media id 18118472201332428
+    `...-story.mp4`
+- Tonight's ~20:15–20:30 routine MUST still run the normal daily format: a new four-language carousel AND a new English Reel + Story on a different topic (do not reuse this live footage cut, “Race The Sun”, Harbour Plates, Close Up, or either set of one-off files). These one-offs do not replace them.
+- Do NOT add a 2026-12-06 line to `posted-log.md` until the daily carousel and Reel are live (a same-date line would make the run skip). After those are live, append today's line with the daily ids PLUS both one-off id sets listed in the two 2026-12-06 blocks above.
+- Music (already in the published caption): Scott Buckley “Race The Sun”, CC BY 4.0, https://www.scottbuckley.com.au/library/race-the-sun/. Live deck footage from Ali; light stab + mild grade; ambient muted; Dec-1-style typography and persistent top-left seal-red mark.
