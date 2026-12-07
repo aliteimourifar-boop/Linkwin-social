@@ -24,7 +24,7 @@ Set by Ali on 29 Nov 2026; music swapped (v3) after t43u; published early after 
 - Context only (already executed; do not run): files were `posts/2026-12-01/ali-reel/2026-12-01-ships-your-cargo-en.mp4` with cover `...-cover.jpg` and caption `caption.txt`, plus `...-story.mp4`. On-screen text is only the logo, "LinkWin ships your cargo from anywhere in China to any destination worldwide." and linkwinco.com. Music: Scott Buckley "Vanguard" (CC BY 4.0); credit line is already in the published caption. Footage is Ali's, not recoloured. Do not replace or re-upload any of this.
 
 ## 2026-12-06 (Sun) — ONE-OFF FREIGHT-RATES REEL PUBLISHED THEN DELETED BY ALI; DO NOT REPUBLISH; TONIGHT STILL RUN THE NORMAL DAILY JOB
-Extra one-off (not a replacement for tonight's daily carousel + Reel). Ali approved the revised Harbour Plates cut (no VO subtitles, persistent corner logo) and said “Publish it” at about 17:35 Asia/Shanghai. Published about 17:37. At about 17:52 he said he had changed his mind and deleted the feed Reel himself: the framing was not suitable for an Instagram feed, and Ken Burns still plates are not a professional video for a trading company. At about 17:55 Asia/Shanghai he authorized a remake only if it is a proper professional motion video (not still plates): “If you can truly do it professionally and produce a very good video, then go ahead.” A remake is in progress; preview with Ali before any publish. Do not republish Harbour Plates.
+Extra one-off (not a replacement for tonight's daily carousel + Reel). Ali approved the revised Harbour Plates cut (no VO subtitles, persistent corner logo) and said “Publish it” at about 17:35 Asia/Shanghai. Published about 17:37. At about 17:52 he said he had changed his mind and deleted the feed Reel himself: the framing was not suitable for an Instagram feed, and Ken Burns still plates are not a professional video for a trading company. At about 17:55 Asia/Shanghai he authorized a remake only if it is a proper professional motion video (not still plates): “If you can truly do it professionally and produce a very good video, then go ahead.” A remake (v6 “Free Slot”) was previewed on 7 Dec 2026; Ali accepted it as not perfect but acceptable, to keep and share as the 8 Dec (or 9 Dec if missed) daily Reel — see the 2026-12-08 override. Still do not republish Harbour Plates.
 
 - DELETED / DO NOT PUBLISH THESE FILES AGAIN (including as a Story or a daily Reel):
   - Reel (`create_video_post`, share_to_feed true): media id 17991689099878154 — Ali deleted this from the feed
@@ -62,3 +62,17 @@ Extra one-off still Story (not a feed post, not a replacement for the daily caro
     `posts/2026-12-06-wechat-story/linkwin-wechat-story-en.jpg`
     hosted `https://raw.githubusercontent.com/aliteimourifar-boop/Linkwin-social/0b71b83997328332f29308a83b82ea9edfa5bc4c/posts/2026-12-06-wechat-story/linkwin-wechat-story-en.jpg`
 - The daily Pier Plate carousel (18206032954391360), Surrender Desk Reel/Story (18115545938250890 / 18122957605982437), and ship-deck v2 (reel 18030110399942273 / story 18166062889557842) are already live — do not republish them. Do not republish deleted Harbour Plates or ship-deck v1. Thai Narak was not used.
+
+## 2026-12-08 (Tue) — USE THE APPROVED FREIGHT-RATES “FREE SLOT” REMAKE AS TODAY’S REEL + STORY; STILL MAKE A NEW CAROUSEL
+Set by Ali on 7 Dec 2026 ~22:30 Asia/Shanghai, after previewing the v6 live-action remake: “Not perfect but acceptable, keep it and later it share it. You can share it for tomorrow or the day after tomorrow reel.” Reserved for 8 Dec; if the 8 Dec run is missed, carry this override to 9 Dec only (do not backfill after that).
+
+- TODAY’S REEL AND STORY = the approved remake. Do NOT make a new Reel or Story. Do NOT republish Harbour Plates, ship-deck v1/v2, or the WeChat Story.
+  - Reel: `posts/reserved-freight-rates-free-slot/2026-12-07-freight-rates-free-slot.mp4`
+  - Cover: `posts/reserved-freight-rates-free-slot/2026-12-07-freight-rates-free-slot-cover.jpg`
+  - Caption: `posts/reserved-freight-rates-free-slot/caption.txt` (use verbatim)
+  - Story: `posts/reserved-freight-rates-free-slot/2026-12-07-freight-rates-free-slot-story.mp4` (55s; no split needed)
+  - Publish with commit-pinned raw.githubusercontent.com URLs after HTTP 200: `create_video_post` (share_to_feed true) then `create_story` (video, no caption) on @linkwinco (17841478603045856).
+- CAROUSEL: make and publish a new four-language carousel as usual (new topic, not freight-rate utilisation, Drewry figures, or this remake). First-slide language random and different from the last published day (7 Dec first slide was EN).
+- Ali already previewed and authorized this Reel for 8 Dec, or 9 Dec if missed. It may go out with the daily job without asking again, provided the files and caption are unchanged.
+- After publish, append today’s `posted-log.md` line with the new carousel id plus these Reel and Story media ids, and note that the reserved remake was used. Do not add a date line before publish (a same-date line would make the run skip).
+- If this override is still unused at the end of 9 Dec, stop; do not backfill later. Never publish this remake a second time, and never republish Harbour Plates (deleted).
