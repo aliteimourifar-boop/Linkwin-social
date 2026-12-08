@@ -64,7 +64,7 @@ Extra one-off still Story (not a feed post, not a replacement for the daily caro
 - The daily Pier Plate carousel (18206032954391360), Surrender Desk Reel/Story (18115545938250890 / 18122957605982437), and ship-deck v2 (reel 18030110399942273 / story 18166062889557842) are already live — do not republish them. Do not republish deleted Harbour Plates or ship-deck v1. Thai Narak was not used.
 
 ## 2026-12-08 (Tue) — USED ON 8 DEC 2026 (DONE; DO NOT PUBLISH AGAIN, DO NOT CARRY TO 9 DEC) — USE THE APPROVED FREIGHT-RATES “FREE SLOT” REMAKE AS TODAY’S REEL + STORY; STILL MAKE A NEW CAROUSEL
-- USED: published by the 8 Dec daily run, about 21:00 Asia/Shanghai: reel 18062694116649069 (share_to_feed true), story 17907246537370715, alongside carousel 18102878630233706 (“Customs Tally”). The remake is spent: never publish it again.
+- USED: published by the 8 Dec daily run, about 20:30 Asia/Shanghai: reel 18062694116649069 (share_to_feed true), story 17907246537370715, alongside carousel 18102878630233706 (“Customs Tally”). The remake is spent: never publish it again.
 Set by Ali on 7 Dec 2026 ~22:30 Asia/Shanghai, after previewing the v6 live-action remake: “Not perfect but acceptable, keep it and later it share it. You can share it for tomorrow or the day after tomorrow reel.” Reserved for 8 Dec; if the 8 Dec run is missed, carry this override to 9 Dec only (do not backfill after that).
 
 - TODAY’S REEL AND STORY = the approved remake. Do NOT make a new Reel or Story. Do NOT republish Harbour Plates, ship-deck v1/v2, or the WeChat Story.
