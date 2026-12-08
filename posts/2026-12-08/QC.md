@@ -39,3 +39,6 @@ Dark harbour-navy + copper duotone band and tally bars; Unbounded/Inter. Differs
 - `git diff 1f6388f -- posts/reserved-freight-rates-free-slot` is empty: mp4, story mp4, cover and caption.txt unchanged since the override commit 1f6388f. ✔
 - No new Reel/Story made. Harbour Plates, ship-deck v1/v2 and WeChat Story not used.
 - Reel file 70.0 s / 50.3 MB; Story file 55.07 s / 43.5 MB (under 60 s, no split).
+
+## Published (Windsor, @linkwinco 17841478603045856; commit-pinned URLs at 61545eb, all HTTP 200)
+- carousel 18102878630233706 · reel 18062694116649069 · story 17907246537370715
