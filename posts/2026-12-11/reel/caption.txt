@@ -1,0 +1,11 @@
+Light box, heavy bill? Carriers bill the greater of actual weight and volume weight.
+
+Air freight: L × W × H (cm) ÷ 6,000 = volume weight in kg (standard divisor; some couriers use 5,000). A 60 × 50 × 40 cm parcel = 120,000 cm³ ÷ 6,000 = 20 kg, so an 8 kg parcel is billed as 20 kg. Sea LCL usually counts 1 m³ as 1,000 kg and bills the greater.
+
+Tip: pack tighter and ask your forwarder which divisor they use.
+
+Planning shipments from China? linkwinco.com
+
+Music: "A Night to Remember" by Michael Ramir C., Mixkit Stock Music Free License (https://mixkit.co/free-stock-music/). Footage: Mixkit Stock Video Free License (illustrative).
+
+#Shipping #FreightForwarding #AirFreight #SupplyChain #LinkWinTrading
