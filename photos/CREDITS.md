@@ -100,3 +100,11 @@ Music 2026-12-07 (Reel + Story): “Ramp It Up” by Ahjay Stelino (rhythmic und
   - "Container reach stacker, Port of Rauma.webm" · Work With Sounds (video: Leena Ahonen; sound: Teemu Ahola), 11 Jun 2015 · https://commons.wikimedia.org/wiki/File:Container_reach_stacker,_Port_of_Rauma.webm · CC BY 3.0 · gate-out stage (picture only, sound unused)
   - Mixkit 4209 "Empty cargo ship waiting at the port" · Mixkit Free Stock Video License (https://mixkit.co/license/#videoFree), Full HD free download, licence checked on the item page 10 Dec 2026 · tip stage
   - Rejected before use: Mixkit 31011 / 31019 / 30393 / 36309 (720p only, Mixkit Restricted License = personal use only); Mixkit 4011 / 4012 / 4450 / 4445 (licence OK, but 4011/4012/4450 were already used in the 8 Dec "Free Slot" Reel)
+- Photo 2026-12-11 (carousel "Index Tape"): reel-oocl-dalian.jpg · OOCL Dalian · Bernard Spragg (NZ) · https://commons.wikimedia.org/wiki/File:OOCL_DALIAN.(Container_ship)._(48334443872).jpg · CC0 · reused 2026-12-11 (carousel, credited in caption)
+- Footage 2026-12-11 (Reel "Dock Scale", chargeable weight), all Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree), Full HD (1920×1080 / 1080×1920) free download, licence checked on each item page 11 Dec 2026 (saved in posts/2026-12-11/reel/licences/); no AI imagery; no recolouring beyond a cool grade:
+  - Mixkit 42137 "Hands of two people sealing a package with tape" (vertical) · hook + end plate
+  - Mixkit 31267 "Parcel clerk placing boxes on a loading dolly" · title scene
+  - Mixkit 31346 "Courier worker preparing boxes on a loading truck" · two-numbers scene and tip scene
+  - Mixkit 4003 "Staff preparing passenger plane for take-off" · air-freight formula scene (airport apron, illustrative)
+  - Mixkit 31998 "Man loading packages on dolly" · sea LCL scene
+- Music 2026-12-11: Michael Ramir C., "A Night to Remember" (house, ~110 BPM) · https://mixkit.co/free-stock-music/ (track 864, https://assets.mixkit.co/music/864/864.mp3) · Mixkit Stock Music Free License (https://mixkit.co/license/#musicFree; page saved in posts/2026-12-11/reel/licences/)
