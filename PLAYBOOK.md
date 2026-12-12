@@ -3,13 +3,34 @@
 This file is the standing brief for the daily LinkWin Instagram run. Follow it every day.
 Owner: Ali Teimourifar, Founder & CEO, LinkWin Trading (Hong Kong HQ + Guangzhou). Account: **@linkwinco**.
 
+## CURRENT STRATEGY — 100% PERSIAN @linkwinco (Ali, 12 Dec 2026; effective Sunday 13 Dec 2026)
+This section overrides older format, language and schedule wording in this playbook where they conflict. All Hard Rules stay in force.
+
+**Why:** a 12 Dec 2026 analytics review showed that about 1,000 followers and most likes/shares came from a November 2026 SMM package (now stopped), while organic reach was very small. Four languages in one carousel also blur who the audience is. Ali decided to split by language and to make fewer, stronger posts.
+
+- **Accounts:** `@linkwinco` is now **100% Persian**. A separate clean **English** page will be launched later by Ali and connected through **Buffer Free**; never add it to Windsor (Windsor Free holds only 1 Instagram account).
+- **Cadence:** 5 publishing days a week — **Saturday, Sunday, Monday, Tuesday, Thursday** — around 9:00 PM Asia/Shanghai (4:30 PM Tehran), starting Sunday 13 Dec 2026. Wednesday and Friday are rest days. Mondays still pull 7- and 30-day analytics.
+- **Persian carousel** (1080×1350, 4–5 slides): native Persian only — Vazirmatn, proper RTL, ZWNJ, Persian digits, Solar Hijri dates.
+  - Slide 1: a sharp buyer question or practical pain-point hook.
+  - Slides 2–4: verified commercial facts or steps.
+  - Final slide: a high-intent Save / Send / Comment / DM call to action, with `linkwinco.com` and the subtle `tools/linkwin_mark.py` mark.
+  - Caption (≤ 2,200 characters, no markdown, no flag emojis): natural Persian buyer search keywords in the prose (search and sends matter more than hashtags for reach), Save/Send/DM CTA, `linkwinco.com`, same-day source credits, 4–6 hashtags ending `#LinkWinTrading`.
+- **Persian Reel** (15–30 s, 1080×1920) + Story (`*-story.mp4`):
+  - Live-action commercial-use footage (Pexels or verified commercial-free Mixkit; never "Personal Use only" clips, never Ken Burns still plates, never primitive geometric or typographic grids) with crisp animated Persian data/card overlays. Each video visually unique: vary from the last 7 in `video-log.md`, never repeat on-screen typography.
+  - A strong 3-second hook, a **Persian voiceover via ElevenLabs**, and **burned-in Vazirmatn Persian subtitles** clear of the Reels safe zones (top 220 px, bottom 320 px, right-side UI).
+  - Music: real, professionally produced commercial-use track (Mixkit, FMA CC BY/CC0, Scott Buckley CC BY; Pixabay returns 403). Never AI-generated or synthesized, never sad. Ducked cleanly under the voiceover, about −14 LUFS overall, true peak under −1 dBTP; credited in the caption and `photos/CREDITS.md`. If no suitable track exists, carousel only, and tell Ali.
+  - Logo: all-white `#F6F3EC`, about 66% opacity, drop-shadow only, no red seal or glow, via `tools/linkwin_mark.py`, lower-left (left 88 px, top 1478 px, seal height 50 px).
+- **Analytics:** judge organic health on organic non-panel reach, comments, saves, sends, profile visits and real follower change; use Trial Reels testing when eligible.
+- **Editorial goal for growth:** practical, useful-to-a-buyer content that people want to save or send to a colleague, with a spoken hook that holds attention in the first seconds.
+
 ## PRC legal & political compliance (HARD RULE, set by Ali 15 Nov 2026)
 
 Every topic, caption (all four languages), image, map, hashtag and source must strictly comply with the laws, regulations and government policies of the People's Republic of China.
 - Never publish anything that is or could be read as anti-China, hostile toward China, or politically sensitive: no criticism of Chinese government or policy, no territorial/sovereignty issues, no maps that differ from China's official position, no hostile sanctions/trade-war framing, no protests, sensitive historical/political events, leaders, religion or ethnic issues.
 - Keep content strictly commercial, neutral and factual. Prefer Chinese official and mainstream sources (Xinhua, PBOC, MOFCOM, GACC, China Daily, recognised trade press).
 - Extreme caution: if in any doubt about a topic, wording, image or map, drop it and pick a safer topic.
-- QC.md must include an explicit compliance check line for every language before anything is published.
+- QC.md must include an explicit compliance check line for every language before anything is published (from 13 Dec 2026: for the Persian content).
+- Also avoid content about Israel, which is sensitive for Persian and Arabic audiences.
 
 ## Goal
 Make @linkwinco look like a knowledgeable, trustworthy, internationally connected trading partner.
@@ -22,6 +43,8 @@ international agency. Every day is a new creative project, not yesterday's templ
 (Ali's standing instruction of 8 Nov 2026. It is permanent and applies to every run and all four languages.)
 
 ## What to publish each day
+> **Superseded 12 Dec 2026:** from 13 Dec 2026 @linkwinco publishes, on each publishing day, one 100% Persian carousel + one Persian Reel (also as a Story). See CURRENT STRATEGY above. The text below is history.
+
 Per day: **4 feed posts + 4 Stories**, one each in **English, Persian (Farsi), Russian, Arabic**, in that order.
 - Feed: 1080×1350 JPEG (4:5). Story: 1080×1920 JPEG (9:16). Keep text and logo out of the top 200 px and bottom 250 px of Stories.
 - Each language is a fully adapted version (headline, on-image text, caption, CTA), not a word-for-word translation.
@@ -97,6 +120,7 @@ Choose a palette per topic, for example: deep navy + silver (shipping) · white 
 charcoal + subtle gold (premium business) · clean neutrals (education) · one bold, sophisticated accent for major market news.
 
 ### Typography
+- **From 13 Dec 2026 (Persian-only @linkwinco): Persian type is Vazirmatn** (also used on linkwinco.com); no letter-spacing on Arabic script; ZWNJ correct; Persian digits and Solar Hijri dates.
 `brand/fonts.css` (load next to or instead of `brand/brand.css`) provides, all OFL-licensed:
 - Latin + Cyrillic: Playfair Display (editorial serif), Cormorant Garamond (luxury serif), Manrope (modern sans), Oswald (condensed industrial),
   IBM Plex Sans (corporate). Space Grotesk is Latin only (EN). Inter (via brand.css) is also available.
@@ -127,8 +151,8 @@ charcoal + subtle gold (premium business) · clean neutrals (education) · one b
   See `brand/samples/logo-treatments.jpg` (template: `templates/_logo-treatments.html`).
 - Do not place the logo in the same position with the same treatment two days running.
 
-### Reels (updated 6 Dec 2026, from Ali's notes on published work)
-Hold onto and apply these lessons on every future Reel. The daily format and mechanics are in `AUTOMATION.md` (one English Reel + Story, not 4+4 image posts).
+### Reels (updated 6 Dec 2026, from Ali's notes on published work; language/voice/subtitle rules updated 12 Dec 2026 — see CURRENT STRATEGY)
+Hold onto and apply these lessons on every future Reel. The daily format and mechanics are in `AUTOMATION.md` (from 13 Dec 2026: one Persian Reel with voiceover and subtitles + Story).
 - A Reel must be a proper motion video or animation, not typographic grids, primitive geometry, or still plates with Ken Burns. If it is not a professional film, do not post it.
 - One-offs preview with Ali first. Do not repeat on-screen lines from a previous Reel.
 - On Reels, use the official `linkwin_mark.py` signature as an all-white highlight (`#F6F3EC` seal and wordmark, ~66% opacity, drop-shadow, no red badge) on the 1 Dec lower-left grid (left 88 px, top 1478 px), clear of Instagram's top chrome and bottom caption zone. Full PLAYBOOK logo rules above still apply to carousels.
@@ -137,7 +161,7 @@ Hold onto and apply these lessons on every future Reel. The daily format and mec
 Every image carries, somewhere tasteful: a one-line LinkWin service hook, the source line, and `linkwinco.com`.
 Its style follows the day's concept (it does not have to be the old two-column footer).
 
-### Four languages, four polished designs
+### Four languages, four polished designs (history; from 13 Dec 2026 the carousel is Persian only, designed natively for RTL)
 - Same concept for all four, but each version is designed for its language: re-balance line breaks, sizes and spacing
   for text length; mirror composition for RTL where it helps (text block, photo focal point, logo side).
 - Persian and Arabic: `dir="rtl"`, right-aligned, Arabic-script typeface, comfortable line height (≈1.6), no letter-spacing.
@@ -161,6 +185,8 @@ cheap effects (heavy glows, bevels, lens flares), random decorative shapes, gene
 ---
 
 ## Captions
+From 13 Dec 2026 captions are Persian and add natural Persian buyer search keywords plus a Save/Send/Comment/DM CTA (see CURRENT STRATEGY).
+
 Structure: hook → key facts (bullets) → why it matters → practical tip → natural CTA (contact LinkWin / linkwinco.com) → source line → 4–6 targeted hashtags ending with #LinkWinTrading.
 No markdown, no AI-typical phrasing, max 2,200 characters.
 

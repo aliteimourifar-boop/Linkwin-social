@@ -5,10 +5,50 @@ mechanics.** If they disagree on mechanics (paths, tools, commands), this file w
 
 Account: Instagram @linkwinco · Windsor connector `instagram` · account id `17841478603045856`.
 Repo: `aliteimourifar-boop/Linkwin-social` (public; raw URLs are what Instagram fetches).
-Output per day: 4 feed posts (EN → FA → RU → AR), 1080×1350 JPEG, plus 4 Stories, 1080×1920 JPEG (9:16), one topic adapted per language (not translated literally).
-Stories are a required daily step: render a 9:16 recomposition per language (not a letterboxed feed), QC them, and publish with `create_story` immediately after the four feed posts.
+**Output per publishing day (from 13 Dec 2026, per Ali's 12 Dec 2026 pivot — see the next section):** ONE 100% Persian carousel
+(4–5 slides, 1080×1350 JPEG) + ONE 100% Persian Reel (15–30 s, 1080×1920 MP4, Persian voiceover + burned-in Persian subtitles),
+plus the same Reel as a Story (`*-story.mp4`). Publishing days: Saturday, Sunday, Monday, Tuesday, Thursday.
+The older lines in this file ("4 feed posts + 4 Stories", "four-language carousel + English Reel") are history only.
 
-## DAILY FORMAT (from 18 Nov 2026, set by Ali on 17 Nov; overrides any older "4 feed posts + 4 Stories" wording below)
+## CURRENT FORMAT — 100% PERSIAN @linkwinco (Ali, 12 Dec 2026; effective Sunday 13 Dec 2026)
+This section overrides every older format, language, schedule and subtitle rule in this file, PLAYBOOK.md and HANDOFF.md where they conflict.
+All Hard Rules stay in force (PRC compliance, no Israel content, no invented facts, no editing/deleting/settings changes without Ali).
+
+### Accounts and languages
+- `@linkwinco` (Windsor connector `instagram`, account `17841478603045856`) is now **100% Persian**: every slide, on-screen text, voiceover, subtitle and caption is native Persian. The 18 Nov format (four-language carousel + English Reel) is retired.
+- A separate, clean **English** page will be launched later by Ali. When it exists, publish it through **Buffer Free** (up to 3 channels; Thai Narak uses one). **Never add it to Windsor**: the Windsor free plan holds only 1 Instagram account, and reconnecting can drop the other account. Do not create, connect or publish to the English page until Ali asks.
+
+### Schedule (from Sunday 13 Dec 2026)
+- **5 publishing days per week: Saturday, Sunday, Monday, Tuesday, Thursday.** Content live around 9:00 PM Asia/Shanghai (4:30 PM Tehran); the job starts about 8:15–8:30 PM.
+- **Wednesday and Friday are planned rest days**: no run, no post, nothing logged, and nothing backfilled later.
+- On a publishing day: if `posted-log.md` already has today's date, skip and send no message. A missed publishing day is logged `SKIPPED` and not backfilled.
+- Mondays still pull 7- and 30-day Windsor analytics (section 8), judged on organic health (see below).
+
+### 1. Persian carousel (1080×1350, 4–5 slides)
+- Native Persian only: **Vazirmatn**, `dir="rtl"`, correct ZWNJ (می‌شود، بسته‌بندی), Persian digits (۰–۹), Solar Hijri dates (13 Dec 2026 = ۲۲ آذر ۱۴۰۵), no letter-spacing.
+- **Slide 1**: a sharp buyer question or practical pain-point hook (e.g. «هزینه ارسال یک پالت از گوانگژو چقدر است؟»).
+- **Slides 2–4**: verified commercial facts / practical steps; every figure from a source fetched that day.
+- **Final slide**: a high-intent **Save / Send / Comment / DM** call to action (e.g. «ذخیره کنید برای سفارش بعدی»، «برای همکار یا ترخیص‌کارتان بفرستید»، «نام بندر مقصد را در دایرکت بنویسید») together with `linkwinco.com` and the subtle `tools/linkwin_mark.py` mark.
+- Caption (Persian, ≤ 2,200 characters, no markdown, no flag emojis): hook → facts → tip → natural Persian buyer search keywords worked into the prose (e.g. واردات از چین، باربری از چین، تأمین کالا از گوانگژو، حمل کانتینری; hashtags no longer drive reach) → Save/Send/DM CTA → `linkwinco.com` → sources fetched the same day → music/footage credits where relevant → 4–6 hashtags ending `#LinkWinTrading`.
+- Publish with `create_carousel_post` (`image_urls`, `caption`).
+
+### 2. Persian Reel (15–30 s, 1080×1920) + Story
+- **Picture**: live-action commercial-use footage (Pexels License, or Mixkit clips verified as Stock Video Free License — never "Personal Use only" clips) with crisp animated Persian data/card overlays. Never Ken Burns still plates, never primitive geometric or typographic grids. Each video must be visually unique: vary from the last 7 entries in `video-log.md` and never repeat on-screen typography or lines from a previous Reel. Credit footage in `photos/CREDITS.md`.
+- **3-second hook**: the first three seconds open on a sharp Persian buyer question or pain point, spoken and shown.
+- **Persian voiceover** via **ElevenLabs** (professional, natural Persian delivery). Save the script in `posts/YYYY-MM-DD/reel/vo-fa.txt`.
+- **Burned-in Persian subtitles** in Vazirmatn, RTL-correct, synced to the voiceover, kept clear of the Reels safe zones: below the top 220 px, above the bottom 320 px, and clear of the right-side UI column (keep subtitle text roughly within x 88–940). Subtitles are now required (this replaces the 6 Dec "no VO subtitles unless Ali asks" line).
+- **Music**: a real, professionally produced commercial-use track (Mixkit, FMA CC BY/CC0, or Scott Buckley CC BY — Pixabay returns 403). Never AI-generated or synthesized, never a sad track (rejected: Ketsa "Black Screen", Scott Buckley "Chronicle"), never a track already used or rejected. Duck it cleanly under the voiceover; overall about −14 LUFS, true peak under −1 dBTP; cut on musical phrases. Credit the track in the caption and `photos/CREDITS.md`. If no suitable track can be obtained, post the carousel only and tell Ali.
+- **Logo**: all-white `#F6F3EC` (seal and wordmark), about 66% opacity, drop-shadow only, no red seal and no red glow, via `tools/linkwin_mark.py`, lower-left: left 88 px, top 1478 px, seal height 50 px.
+- Publish with `create_video_post` (`video_url`, `cover_url`, Persian `caption`, `share_to_feed: true`), then `create_story` with the `*-story.mp4` encode (same Story encode settings as before).
+- When eligible, Trial Reels (shown to non-followers first) may be used to test Reels; that is an in-app step for Ali, not something Windsor publishes.
+
+### 3. Analytics context
+- About 1,000 of the existing `@linkwinco` followers came from a November 2026 SMM package (followers + automatic likes/shares), now stopped. Judge organic health on **organic, non-panel reach, comments, saves, sends/shares, profile visits and real follower change**, not on raw likes or the follower count. Report panel-inflated figures separately.
+
+### 4. Report to Ali (publishing days)
+Carousel topic and hook, Reel subject and art direction, voiceover voice, music track and artist, the three media ids, and any problem. Mondays add a short analytics note.
+
+## DAILY FORMAT (from 18 Nov 2026, set by Ali on 17 Nov; overrides any older "4 feed posts + 4 Stories" wording below) — SUPERSEDED on 12 Dec 2026 by the Persian format above; kept for history
 
 ## VIDEO CREATIVE DIRECTION (Ali, 23 Nov 2026), overrides "in the style approved on 17 Nov"
 "Your videos are starting to look too similar. Be much more creative and experimental with each new video. Avoid repeating the same templates, animations, transitions, music and visual styles. Explore fresh, modern graphic designs, diverse visual concepts, premium-quality animations and professional background music that matches the topic and mood. Give every video its own unique identity while maintaining a consistent, high-end corporate image for LinkWin."
@@ -28,10 +68,11 @@ Ali deleted a published one-off (Harbour Plates) the same afternoon and asked th
 - Do not repeat on-screen typography from a previous Reel. The 1 Dec lines “LinkWin ships your cargo / from anywhere in China” and “To any destination / worldwide.” are retired.
 - Logo on Reels: official signature from `tools/linkwin_mark.py` only; never a pasted badge or white box. For footage and motion films, use an all-white highlighted mark (seal and wordmark both `#F6F3EC`, about 66% opacity, subtle drop-shadow, no red seal and no red glow). Place it on the 1 Dec lower-left grid: left 88 px, top 1478 px, `--lw-sig-h:50px`, clear of the 220 px Instagram Reels top chrome and the bottom caption zone. Do not put a red or any mark under the account name / “Original audio” UI (Ali deleted the 6 Dec ship-deck v1 for that). Seal red `#AC3E33` may be a restrained design accent, not a top-corner badge on live footage.
 - Music: still only a real professionally produced licensed track (Mixkit, FMA CC BY/CC0, or Scott Buckley CC BY — Pixabay returns 403 from the box). Never reuse a track already used or rejected. Cut on phrases, about −14 LUFS, true peak under −1 dBTP.
-- Keep on-screen text below the 220 px top zone (about y 262). No VO subtitles unless Ali asks. No overlapping captions or dirty typography dissolves.
+- Keep on-screen text below the 220 px top zone (about y 262). No overlapping captions or dirty typography dissolves.
+- Subtitles (updated 12 Dec 2026): Persian Reels now carry a Persian voiceover with burned-in Vazirmatn subtitles, clear of the top 220 px, bottom 320 px and right-side UI (see CURRENT FORMAT above). The earlier "no VO subtitles unless Ali asks" line applied to the English Reels.
 
 
-Each day publishes:
+Each day published (18 Nov – 12 Dec 2026; superseded by the Persian format above):
 1. **ONE carousel post** (`create_carousel_post`, params `image_urls` [2–10 JPEG URLs, 4:5, under 8 MB each] + `caption`) holding the day's topic in all four languages: one 1080x1350 slide per language (EN, FA, RU, AR), plus an optional sources/CTA slide.
    - The **first slide's language rotates at random** each day. Pick a random order with the first language differing from yesterday's first language (check posted-log.md), and log the order.
    - **One combined caption**, at most 2200 characters total: a short, native section per language in the same order as the slides (about 400–480 characters each, each with a 1–2 line hook, key facts and source names), then the shared hashtags, CTA and linkwinco.com. Write each section natively; FA and AR are RTL.
@@ -41,11 +82,12 @@ No separate per-language feed posts and no image Stories any more.
 
 ## PRC legal & political compliance (HARD RULE, set by Ali 15 Nov 2026)
 
-Every topic, caption (all four languages), image, map, hashtag and source must strictly comply with the laws, regulations and government policies of the People's Republic of China.
+Every topic, caption (in any language), image, map, hashtag and source must strictly comply with the laws, regulations and government policies of the People's Republic of China.
 - Never publish anything that is or could be read as anti-China, hostile toward China, or politically sensitive: no criticism of Chinese government or policy, no territorial/sovereignty issues, no maps that differ from China's official position, no hostile sanctions/trade-war framing, no protests, sensitive historical/political events, leaders, religion or ethnic issues.
 - Keep content strictly commercial, neutral and factual. Prefer Chinese official and mainstream sources (Xinhua, PBOC, MOFCOM, GACC, China Daily, recognised trade press).
 - Extreme caution: if in any doubt about a topic, wording, image or map, drop it and pick a safer topic.
-- QC.md must include an explicit compliance check line for every language before anything is published.
+- QC.md must include an explicit compliance check line for every language before anything is published (from 13 Dec 2026: for the Persian content).
+- Also avoid content about Israel, which is sensitive for Persian and Arabic audiences.
 
 ## 0. Setup (once per box; skip if already done)
 ```bash
@@ -72,6 +114,7 @@ cd /workspace/Linkwin-social && gitw pull --ff-only
    that is not in a source fetched today.** If nothing verifiable and useful turned up, do an evergreen how-to instead.
 
 ## 2. Write
+- From 13 Dec 2026 everything is written in native Persian (see CURRENT FORMAT). The per-language notes below are kept for reference.
 - Per language: headline (≤10 words), ≤45 words of on-image text, caption (hook → bullets → why it matters → practical tip
   → CTA with linkwinco.com → source line → 4–6 hashtags ending `#LinkWinTrading`), ≤2,200 characters, no markdown.
 - FA: natural Persian business prose, Persian digits, Solar Hijri dates (check: 9 Nov 2026 = 18 Aban 1405).
@@ -131,18 +174,20 @@ Open every JPEG with the Read tool (also a 100 % crop of the RTL text) and tick:
 
 ## 5. Push + verify URLs
 ```bash
-git add -A && git -c user.name="Mika (Grok Bot)" -c user.email="bot@linkwinco.com" commit -m "YYYY-MM-DD: <topic> (4 feed + 4 story)"
+git add -A && git -c user.name="Mika (Grok Bot)" -c user.email="bot@linkwinco.com" commit -m "YYYY-MM-DD: <topic> (FA carousel + FA reel + story)"
 gitw push origin main
 for kind in "" "-story"; do
   for l in en fa ru ar; do u="https://raw.githubusercontent.com/aliteimourifar-boop/Linkwin-social/main/posts/YYYY-MM-DD/YYYY-MM-DD-<slug>-$l$kind.jpg"
     curl -s -o /dev/null -w "$l$kind %{http_code} %{content_type} %{size_download}\n" "$u"; done
 done
 ```
-Every URL (4 feed + 4 story) must return `200 image/jpeg`. raw.githubusercontent.com can lag ~1–5 min after a push (CDN); retry, do not publish
-until all eight pass.
+Every URL must return 200 with the right content type (carousel JPEGs `image/jpeg`; Reel, cover and Story files likewise). The 4-feed + 4-story loop above is the old format; from 13 Dec 2026 check the Persian carousel slides, the Reel MP4, its cover and the `*-story.mp4`. raw.githubusercontent.com can lag ~1–5 min after a push (CDN); retry, do not publish
+until every file for the day passes.
 
 ## 6. Publish (only when Ali has approved the run or has switched on unattended publishing)
-Windsor MCP tool `execute_action`, one call per language, in order EN → FA → RU → AR.
+**From 13 Dec 2026:** on @linkwinco (`17841478603045856`) call `create_carousel_post` (Persian carousel), then `create_video_post` (Persian Reel, `share_to_feed: true`), then `create_story` (`*-story.mp4`). Count each as live only when a media id comes back. The per-language steps below are the old format, kept for reference.
+
+Old format: Windsor MCP tool `execute_action`, one call per language, in order EN → FA → RU → AR.
 First the four feed posts:
 ```json
 {"connector": "instagram", "account": "17841478603045856", "action": "create_image_post",
@@ -161,11 +206,14 @@ Then, immediately after the four feed posts succeed, the four Stories (`create_s
   `media_id, timestamp, media_product_type, media_permalink, media_caption`, `date_preset: last_7dT`; confirm 4 new FEED items (Stories expire in 24 h and may appear as STORY).
 
 ## 7. Log (so tomorrow does not repeat)
+From 13 Dec 2026 log: `- YYYY-MM-DD · CAROUSEL (FA) · <topic, slide-1 hook> · <layout> · <sources with dates> · carousel <id> · REEL (FA) <art direction> · voice <voice> · music <track, artist, licence> · reel <id> · story <id>`.
+Old format line:
 Append one line to `posted-log.md`:
 `- YYYY-MM-DD · <topic with key facts> · <layout> · <sources with dates> · feed EN <id>, FA <id>, RU <id>, AR <id> · stories EN <id>, FA <id>, RU <id>, AR <id>`
 and one line to `design-log.md` (format at its top; replace "DRAFT" with the media ids once published). Commit + push.
 
 ## 8. Weekly analytics (Mondays)
+From 13 Dec 2026 also pull the 30-day window, and judge organic health on organic non-panel reach, comments, saves, sends/shares, profile visits and real follower change (about 1,000 followers came from the stopped Nov 2026 SMM package; see CURRENT FORMAT › 3).
 Windsor `get_data`, connector `instagram`, account `17841478603045856`, `date_preset: last_7dT`, fields such as
 `media_id, timestamp, media_caption, media_reach, media_likes, media_saved, media_shares, media_comments` (post level) and
 `reach, follower_count` (account level; follower growth only reports above 100 followers). Summarise best/worst post,
