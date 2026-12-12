@@ -1,0 +1,239 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5796 >>
+stream
+BT /F2 20 Tf 0.043 0.106 0.180 rg 48 780 Td (AQL 2.5 chart: general inspection level II) Tj ET
+BT /F1 11 Tf 0.357 0.404 0.471 rg 48 758 Td (ISO 2859-1 / ANSI/ASQ Z1.4, single sampling, normal inspection) Tj ET
+0.043 0.106 0.180 rg 48 720 499 28 re f
+BT /F2 9 Tf 1.000 1.000 1.000 rg 60 730 Td (LOT SIZE \(UNITS\)) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 250 730 Td (CODE LETTER) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 350 730 Td (SAMPLE SIZE) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 445 730 Td (ACCEPT) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 505 730 Td (REJECT) Tj ET
+0.953 0.965 0.957 rg 48 690 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 701 Td (2 to 8) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 701 Td (A) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 701 Td (5*) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 701 Td (0) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 701 Td (1) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 671 Td (9 to 15) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 671 Td (B) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 671 Td (5*) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 671 Td (0) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 671 Td (1) Tj ET
+0.953 0.965 0.957 rg 48 630 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 641 Td (16 to 25) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 641 Td (C) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 641 Td (5) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 641 Td (0) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 641 Td (1) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 611 Td (26 to 50) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 611 Td (D) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 611 Td (5*) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 611 Td (0) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 611 Td (1) Tj ET
+0.953 0.965 0.957 rg 48 570 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 581 Td (51 to 90) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 581 Td (E) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 581 Td (20*) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 581 Td (1) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 581 Td (2) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 551 Td (91 to 150) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 551 Td (F) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 551 Td (20) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 551 Td (1) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 551 Td (2) Tj ET
+0.953 0.965 0.957 rg 48 510 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 521 Td (151 to 280) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 521 Td (G) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 521 Td (32) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 521 Td (2) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 521 Td (3) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 491 Td (281 to 500) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 491 Td (H) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 491 Td (50) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 491 Td (3) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 491 Td (4) Tj ET
+0.953 0.965 0.957 rg 48 450 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 461 Td (501 to 1,200) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 461 Td (J) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 461 Td (80) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 461 Td (5) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 461 Td (6) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 431 Td (1,201 to 3,200) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 431 Td (K) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 431 Td (125) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 431 Td (7) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 431 Td (8) Tj ET
+0.953 0.965 0.957 rg 48 390 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 401 Td (3,201 to 10,000) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 401 Td (L) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 401 Td (200) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 401 Td (10) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 401 Td (11) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 371 Td (10,001 to 35,000) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 371 Td (M) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 371 Td (315) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 371 Td (14) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 371 Td (15) Tj ET
+0.953 0.965 0.957 rg 48 330 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 341 Td (35,001 to 150,000) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 341 Td (N) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 341 Td (500) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 341 Td (21) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 341 Td (22) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 311 Td (150,001 to 500,000) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 311 Td (P) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 311 Td (500*) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 311 Td (21) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 311 Td (22) Tj ET
+0.953 0.965 0.957 rg 48 270 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 281 Td (500,001 and over) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 281 Td (Q) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 281 Td (500*) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 281 Td (21) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 281 Td (22) Tj ET
+BT /F1 9 Tf 0.357 0.404 0.471 rg 48 242 Td (Accept: the lot passes this class at this many defects or fewer. Reject: it fails at this many or more.) Tj ET
+BT /F1 9 Tf 0.357 0.404 0.471 rg 48 228 Td (* The table's arrow moves the plan: use this sample size, not the code letter's.) Tj ET
+BT /F1 9 Tf 0.357 0.404 0.471 rg 48 214 Td (If the sample is as large as the lot or larger, inspect every unit. Name the ISO 2859-1 edition in your contract.) Tj ET
+BT /F1 9 Tf 0.357 0.404 0.471 rg 48 48 Td (Clear To Load  |  cleartoload.com/tools/aql-calculator/  |  cleartoload.com/guides/aql-sampling-explained/) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 5799 >>
+stream
+BT /F2 20 Tf 0.043 0.106 0.180 rg 48 780 Td (AQL 4.0 chart: general inspection level II) Tj ET
+BT /F1 11 Tf 0.357 0.404 0.471 rg 48 758 Td (ISO 2859-1 / ANSI/ASQ Z1.4, single sampling, normal inspection) Tj ET
+0.043 0.106 0.180 rg 48 720 499 28 re f
+BT /F2 9 Tf 1.000 1.000 1.000 rg 60 730 Td (LOT SIZE \(UNITS\)) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 250 730 Td (CODE LETTER) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 350 730 Td (SAMPLE SIZE) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 445 730 Td (ACCEPT) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 505 730 Td (REJECT) Tj ET
+0.953 0.965 0.957 rg 48 690 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 701 Td (2 to 8) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 701 Td (A) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 701 Td (3*) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 701 Td (0) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 701 Td (1) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 671 Td (9 to 15) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 671 Td (B) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 671 Td (3) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 671 Td (0) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 671 Td (1) Tj ET
+0.953 0.965 0.957 rg 48 630 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 641 Td (16 to 25) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 641 Td (C) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 641 Td (3*) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 641 Td (0) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 641 Td (1) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 611 Td (26 to 50) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 611 Td (D) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 611 Td (13*) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 611 Td (1) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 611 Td (2) Tj ET
+0.953 0.965 0.957 rg 48 570 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 581 Td (51 to 90) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 581 Td (E) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 581 Td (13) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 581 Td (1) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 581 Td (2) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 551 Td (91 to 150) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 551 Td (F) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 551 Td (20) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 551 Td (2) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 551 Td (3) Tj ET
+0.953 0.965 0.957 rg 48 510 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 521 Td (151 to 280) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 521 Td (G) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 521 Td (32) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 521 Td (3) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 521 Td (4) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 491 Td (281 to 500) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 491 Td (H) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 491 Td (50) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 491 Td (5) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 491 Td (6) Tj ET
+0.953 0.965 0.957 rg 48 450 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 461 Td (501 to 1,200) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 461 Td (J) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 461 Td (80) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 461 Td (7) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 461 Td (8) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 431 Td (1,201 to 3,200) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 431 Td (K) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 431 Td (125) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 431 Td (10) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 431 Td (11) Tj ET
+0.953 0.965 0.957 rg 48 390 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 401 Td (3,201 to 10,000) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 401 Td (L) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 401 Td (200) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 401 Td (14) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 401 Td (15) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 371 Td (10,001 to 35,000) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 371 Td (M) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 371 Td (315) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 371 Td (21) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 371 Td (22) Tj ET
+0.953 0.965 0.957 rg 48 330 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 341 Td (35,001 to 150,000) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 341 Td (N) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 341 Td (315*) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 341 Td (21) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 341 Td (22) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 311 Td (150,001 to 500,000) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 311 Td (P) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 311 Td (315*) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 311 Td (21) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 311 Td (22) Tj ET
+0.953 0.965 0.957 rg 48 270 499 30 re f
+BT /F1 11 Tf 0.059 0.090 0.165 rg 60 281 Td (500,001 and over) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 250 281 Td (Q) Tj ET
+BT /F1 11 Tf 0.059 0.090 0.165 rg 350 281 Td (315*) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 445 281 Td (21) Tj ET
+BT /F2 11 Tf 0.059 0.090 0.165 rg 505 281 Td (22) Tj ET
+BT /F1 9 Tf 0.357 0.404 0.471 rg 48 242 Td (Accept: the lot passes this class at this many defects or fewer. Reject: it fails at this many or more.) Tj ET
+BT /F1 9 Tf 0.357 0.404 0.471 rg 48 228 Td (* The table's arrow moves the plan: use this sample size, not the code letter's.) Tj ET
+BT /F1 9 Tf 0.357 0.404 0.471 rg 48 214 Td (If the sample is as large as the lot or larger, inspect every unit. Name the ISO 2859-1 edition in your contract.) Tj ET
+BT /F1 9 Tf 0.357 0.404 0.471 rg 48 48 Td (Clear To Load  |  cleartoload.com/tools/aql-calculator/  |  cleartoload.com/guides/aql-sampling-explained/) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Title (AQL 2.5 and AQL 4.0 charts, general inspection level II) /Author (Clear To Load) /Creator (cleartoload.com) >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000456 00000 n 
+0000006304 00000 n 
+0000006440 00000 n 
+0000012291 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R /Info 9 0 R >>
+startxref
+12428
+%%EOF
