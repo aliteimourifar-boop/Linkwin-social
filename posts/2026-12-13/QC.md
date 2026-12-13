@@ -67,3 +67,4 @@ OVERRIDES.md: no unused section for 13 Dec 2026 (latest dated override is 2026-1
 - Audio: music ducked under the voice (about −12 dB during speech, recovers in pauses); speech clearly dominant. Reel −14.1 LUFS integrated, true peak −1.6 dBTP. Story (H.264 yuv420p ~4.9 Mbps, AAC 44.1 kHz, +faststart) −14.2 LUFS, true peak −1.5 dBTP.
 - PRC compliance: script unchanged, neutral Incoterms explainer. PASS.
 - Result: **PASS** — ready to publish Reel + Story.
+- Published ~21:48 Asia/Shanghai: Reel 18079371137481483 (https://www.instagram.com/reel/Dg5BUxihCsp/), Story 17971850883233730. Carousel 18142850668679144 was not re-published.
