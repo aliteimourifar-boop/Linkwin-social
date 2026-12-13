@@ -48,6 +48,17 @@ All Hard Rules stay in force (PRC compliance, no Israel content, no invented fac
 ### 4. Report to Ali (publishing days)
 Carousel topic and hook, Reel subject and art direction, voiceover voice, music track and artist, the three media ids, and any problem. Mondays add a short analytics note.
 
+## OPERATING MODE — @linkwinco_en INTERIM MANUAL DELIVERY + ARCHIVED-TOPIC REUSE (Ali, 13 Dec 2026)
+This section adds to the 12 Dec 2026 Persian format above; it does not replace it. All Hard Rules stay in force.
+- **@linkwinco (100% Persian)** auto-publishes on **5 days a week: Saturday, Sunday, Monday, Tuesday, Thursday**, around 8:30–9:00 PM Asia/Shanghai, through Windsor (`instagram`, account `17841478603045856`): Persian carousel + Persian Reel + Story.
+- **@linkwinco_en (100% English):** the page exists, but Buffer Free OAuth is currently blocked by Instagram's restriction on new accounts (the Instagram Allow page returns "Sorry, something went wrong"). Until Buffer connects, **each scheduled publishing run also prepares the English post package** and **delivers it directly to Ali in chat** so he can upload it manually:
+  1. the finished media: 1080×1350 carousel slides (PNG/JPEG, in order) or the 1080×1920 Reel MP4;
+  2. the ready-to-paste English caption (plain text, ≤ 2,200 characters, no markdown, no flag emojis, hook → facts → tip → CTA with `linkwinco.com` → same-day sources → credits → 4–6 hashtags ending `#LinkWinTrading`);
+  3. a short manual-upload note (carousel or Reel, slide order, suggested time).
+  English content follows the same Hard Rules, QC and evergreen/educational mix. Never add @linkwinco_en to Windsor.
+- **Once Buffer connects** @linkwinco_en, switch @linkwinco_en to automated Buffer publishing and stop the manual chat delivery (confirm the switch with Ali first).
+- **Archived-topic reuse:** see `archived-reuse-backlog.md`. On each run, re-check the live @linkwinco media (Windsor `instagram` media read; Windsor Free covers only the last 30 days) against `posted-log.md`, because Ali is archiving more old posts on 13–14 Dec 2026. Add newly missing feed posts to the backlog with the audit date. Evergreen archived topics may be rebuilt fresh (never re-upload old files, refresh all figures) for both @linkwinco (Persian) and @linkwinco_en (English).
+
 ## DAILY FORMAT (from 18 Nov 2026, set by Ali on 17 Nov; overrides any older "4 feed posts + 4 Stories" wording below) — SUPERSEDED on 12 Dec 2026 by the Persian format above; kept for history
 
 ## VIDEO CREATIVE DIRECTION (Ali, 23 Nov 2026), overrides "in the style approved on 17 Nov"

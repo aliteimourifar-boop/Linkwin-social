@@ -14,6 +14,11 @@ Ali's 12 Dec 2026 pivot overrides older format, language and schedule wording in
 - **Report to Ali (publishing days):** carousel topic and hook, Reel subject and art direction, voiceover, music track and artist, media ids, any problem; Mondays add an analytics note.
 - **Hard rules preserved:** strict PRC compliance; no Israel content; no fake news or unsupported statistics; never edit/delete posts or change account settings without Ali's authorization; never print or store `GITHUB_LINKWIN_TOKEN`.
 
+## OPERATING MODE (Ali, 13 Dec 2026) — @linkwinco_en interim manual delivery + archived-topic reuse
+- **@linkwinco (100% Persian)** auto-publishes 5 days/week (Saturday, Sunday, Monday, Tuesday, Thursday) around 8:30–9:00 PM Asia/Shanghai via Windsor (`17841478603045856`).
+- **@linkwinco_en (100% English):** Buffer Free OAuth is blocked for now by Instagram's new-account restriction. Until it connects, each scheduled run also prepares the English post package (1080×1350 carousel PNGs or 1080×1920 Reel MP4 + ready-to-paste English caption + a quick manual-upload note) and delivers it to Ali in chat for manual upload. Once Buffer connects, switch @linkwinco_en to automated Buffer publishing (confirm with Ali). Never add @linkwinco_en to Windsor.
+- **Archived posts:** Ali archived some old @linkwinco posts and will archive more on 13–14 Dec. `archived-reuse-backlog.md` lists the archived posts found on 13 Dec 2026 (23 identified; the public profile shows 58 live posts). Future runs re-check live @linkwinco media against `posted-log.md`, update that file, and may draw on evergreen archived topics for both @linkwinco (Persian) and @linkwinco_en (English). The account now shows publicly as @linkwinco_fa.
+
 ## Account and stack
 - Instagram @linkwinco, LinkWin Trading Co., Ltd., https://linkwinco.com. Instagram account id 17841478603045856.
 - Publishing: Windsor.ai connector `instagram`, actions create_carousel_post, create_video_post, create_story. Count a post as live only when a media id comes back; never retry a failed call before checking it didn't go live.
