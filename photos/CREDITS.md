@@ -115,3 +115,12 @@ Music 2026-12-07 (Reel + Story): “Ramp It Up” by Ahjay Stelino (rhythmic und
   - Pexels 6766759 “A Tailor Checking on the Fabric” · Tima Miroshnichenko · https://www.pexels.com/video/a-tailor-checking-on-the-fabric-6766759/ · Pexels License · major-defect tally scene
   - Pexels 32243773 (fabric quality control) and 32243782 “Textile Factory Worker Examining Machinery” · Usman AbdulrasheedGambo · Pexels License · minor-defect and tip scenes
 - Music 2026-12-12: Eugenio Mininni, “Adone” (funk, ~114.8 BPM) · https://mixkit.co/free-stock-music/tag/funk/ (track 635, https://assets.mixkit.co/music/635/635.mp3) · Mixkit Stock Music Free License (https://mixkit.co/license/#musicFree; pages saved in posts/2026-12-12/reel/licences/)
+- legal-contract-signature-warm-blogtrepreneur.jpg · "Legal Contract & Signature - Warm Tones" · Blogtrepreneur · https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg (Flickr: https://www.flickr.com/photos/143601516@N03/28108832021) · CC BY 2.0 · resized to 3000×2250 · used 2026-12-13 (Persian carousel "Ink Desk", proforma invoice)
+- desk-documents-stamps-koppens.jpg · "Desk with Documents and Stamps" · Ylanite Koppens · https://www.pexels.com/photo/desk-with-documents-and-stamps-18687845/ · Pexels License · used 2026-12-13 (@linkwinco_en carousel "Stamp Atelier", certificate of origin)
+- Footage 2026-12-13 Reel "Horizon Ledger" (FOB/CIF risk vs cost, Persian; NOT PUBLISHABLE until Persian VO is added), notes in posts/2026-12-13/reel/licences/pexels-footage.md:
+  - Pexels 30262129 · Toàn BDS · Pexels License · hook and CTA
+  - Pexels 10391544 · K · Pexels License
+  - Pexels 30523154 · Toàn BDS · Pexels License
+  - Pexels 32747078 · Toàn BDS · Pexels License
+  - Pexels 3840442 · Tom Fisk · Pexels License
+- Music 2026-12-13: Michael Ramir C., "Turn This Up a Little Louder!" (pop, ~120 BPM) · Mixkit track 1048, https://assets.mixkit.co/music/1048/1048.mp3 · Mixkit Stock Music Free License (https://mixkit.co/license/#musicFree)

@@ -65,3 +65,8 @@ Pattern: on 13–16 Nov the Persian versions are still live and the EN/RU/AR ver
 
 ## Re-sync
 Ali plans to archive more posts on 13 and 14 Dec 2026. On later runs, pull the live @linkwinco media from Windsor again, compare it with posted-log.md, and add any newly missing feed posts to the table above with the audit date. Posts from 6–12 Nov stay unverifiable through Windsor Free.
+
+## Evening re-sync — 13 Dec 2026 evening
+- Windsor instagram read for account 17841478603045856 succeeded again (evening, Asia/Shanghai). It returned 34 live media items dated 13 Nov–12 Dec 2026 (24 FEED, 10 REELS), the same set and count as the noon audit. No 13 Dec media exists yet.
+- Live IDs not listed under the same ID in posted-log.md: 18104064959451698 (6 Dec duplicate carousel copy) and 18129972809309583 (1 Dec ship Reel repost). Both were already explained in the notes above.
+- Every logged feed post from 13 Nov to 12 Dec that is missing from the live list is already in the table above. No newly archived feed posts were found, so no rows were added. Posts from 6–12 Nov remain unverifiable through Windsor Free.

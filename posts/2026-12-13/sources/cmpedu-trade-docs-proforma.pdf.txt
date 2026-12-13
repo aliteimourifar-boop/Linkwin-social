@@ -1,0 +1,1097 @@
+      高职高专规划教材
+
+
+
+
+外贸单证实务
+主   编 金晓宸
+副主编   张丽芳
+参   编 王爱红   文妮佳   闫忠志
+
+
+
+
+    机 械 工 业 出 版 社
+   单证贯穿于外贸工作的全过程，正确地缮制单证是外贸从业人员的基本工作技能之一。
+本书共分 10 章，以国际贸易合同履行基本程序为主线，全面系统地讲解了外贸单证基本缮制
+要求和工作程序，信用证的概念，信用证的开立、审核及修改，以及备货相关单证、运输单
+据、保险单据、商检证书、原产地证书、结汇单据等合同履行环节所使用的主要单据的概念
+及不同要求下的单据缮制方法。
+   本书既可以作为高职高专经济贸易类专业的教材，也可以作为应用型本科相关专业的教
+材或参考用书，还可作为外贸从业人员的业务参考书。
+
+
+
+
+ 图书在版编目（CIP）数据
+
+ 外贸单证实务/金晓宸主编．—北京：机械工业出版社，2017.2
+
+ 高职高专规划教材
+ ISBN 978-7-111-55731-9
+
+ Ⅰ．①外… Ⅱ．①金… Ⅲ．①进出口贸易—原始凭证—高等职业教育—教材
+Ⅳ．①F740.44
+
+ 中国版本图书馆 CIP 数据核字（2016）第 306676 号
+
+ 机械工业出版社（北京市百万庄大街 22 号 邮政编码 100037）
+ 策划编辑：张 亮             责任编辑：张       亮
+ 责任校对：张 力             封面设计：鞠       杨
+ 责任印制：
+                    印刷厂印刷
+ 2017 年 1 月第 1 版第 1 次印刷
+
+ 184mm×260mm·9 印张·214 千字
+
+ 0 001—   册
+
+ 标准书号：ISBN 978-7-111-55731-9
+
+ 定价： .    元
+
+ 凡购本书，如有缺页、倒页、脱页，由本社发行部调换
+ 电话服务                          网络服务
+ 服务咨询热线：
+       （010）88379833           机 工 官 网：www.cmpbook.com
+                               机 工 官 博：weibo.com/cmp1952
+ 读者购书热线：（010）88379649
+                               教育服务网：www.cmpedu.com
+ 封面无防伪标均为盗版                    金   书   网：www.golden-book.com
+                     前        言
+  我国已逐步放开进出口经营权，越来越多的企业置身于外贸业务当中，企业对单证业务
+人员的需求也日益增多。同时，在整个对外贸易业务中，单证工作贯穿整个工作流程，正确、
+及时、完整地缮制各项单证是顺利结汇的重要前提。因此，企业对单证员的业务素质也提出
+了更高的要求。
+  为适应企业需要，结合外贸单证实践性强的特点，以培养学生职业岗位能力为核心、以
+工作任务为主线，我们组织编写了这本教材，力求实现“教、学、做”的高度结合、学生学
+习积极性的充分发挥以及学生工作技能的有效提高。本书的主要特点如下：
+  （1）主线清晰。在编排顺序上，本文以进出口交易的基本运作过程为主线，按业务顺序
+详细阐述一笔外贸业务从合同签订到货款收付所需要的单证，打破按照单据属性分类的编排
+习惯，有利于学生将各种单证与实际业务相联系，并熟悉掌握外贸业务流程。
+  （2）结构合理。采用传统经典的章节结构与实训项目相结合的编排方式，充分强调教师
+“教”和学生“做”的和谐统一，并辅以“学习目标”“技能要求”，使学生迅速了解所要学
+习的内容和要达到的要求，做到在“学”的过程中有的放矢，从而达到事半功倍的效果。
+  （3）注重实践能力的培养。在每个章节之后，都根据各项任务配以“课堂小练”和“实
+训项目”，训练内容与实际工作高度结合，使学生学会学以致用，并增加学习兴趣。同时，本
+书配备了大量的常见单据，切实缩短课堂与工作之间的距离。
+  本书由金晓宸担任主编，由张丽芳担任副主编。王爱红、文妮佳、闫忠志参与了本书的
+编写。本书在编写过程中，参阅和引用了国内外有关论著的资料和观点，书中未能一一列出，
+在此一并向有关作者表示衷心的感谢。本书的出版要感谢机械工业出版社给予的大力支持和
+帮助！也要感谢在编写过程中给予帮助的有关外贸公司领导和专家！
+  为方便教学，本书配备电子课件等教学资源。凡选用本书作为教材的教师均可索取，请
+发送邮件至 cmpgaozhi@sina.com，咨询电话：010-88379375，QQ：945379158。
+  由于编者水平所限，书中谬误和疏忽在所难免，敬请同行专家和广大读者批评指正。
+
+                                                编 者
+                                                      目                 录
+前言
+第一章       外贸单证概述 .....................................1             第六章           商检证书 ............................................ 89
+ 第一节        外贸单证的含义、分类及作用...........1                                   第一节 商品检验基本知识 ............................. 89
+ 第二节        外贸单证缮制要求及工作程序...........3                                   第二节 出境货物报检单................................. 91
+                                                                        第三节 商品检验证书..................................... 94
+第二章       信用证...................................................7
+                                                                        【实训项目九 缮制商品检验证书】 ............. 99
+ 第一节 信用证概述 ..........................................7
+ 第二节 信用证开证申请书..............................13                       第七章           原产地证书 ....................................... 101
+ 第三节 信用证的审核及修改..........................17                              第一节 原产地证书概述................................ 101
+ 【实训项目一 填写开证申请书】..................20                                    第二节 普惠制原产地证书 ............................ 102
+ 【实训项目二 审核信用证】..........................22                              第三节 一般原产地证书................................ 105
+                                                                        【实训项目十 缮制普惠制原产地证书】 .... 109
+第三章       备货相关单证 ....................................25
+ 第一节 商业发票 .............................................25           第八章           汇票......................................................111
+ 第二节 其他发票 .............................................31               第一节 汇票基本知识.....................................111
+ 第三节 包装单据 .............................................39               第二节 汇票的缮制.........................................113
+ 【实训项目三 缮制商业发票】......................43                                 【实训项目十一 缮制汇票】 .........................117
+ 【实训项目四 缮制装箱单】..........................44
+                                                                    第九章           其他单据 ............................................119
+第四章       国际货物运输单据...........................46                         第一节 装运通知单.........................................119
+ 第一节 托运单 .................................................46            第二节 受益人证明........................................ 122
+ 第二节 海运提单 .............................................52               第三节 船公司证明........................................ 124
+ 第三节 航空运单 .............................................64               【实训项目十二 缮制受益人证明】 ............ 126
+ 【实训项目五 缮制托运单】..........................70                              【实训项目十三 缮制装船通知】 ................ 127
+ 【实训项目六 缮制海运提单】......................73
+                                                                    第十章           综合实训 ........................................... 129
+ 【实训项目七 缮制航空运单】......................74
+                                                                        【实训项目十四 根据合同审核信用证】 .... 129
+第五章       保险单据 .............................................77          【实训项目十五 根据修改后的信用证及
+ 第一节 进出口货物投保单..............................77                            下列资料 制作全套结汇单据】 .................... 131
+ 第二节 国际货物运输保险单..........................81
+                                                                    参考文献 .............................................................. 137
+ 【实训项目八 缮制保险单】..........................87
+                 第三章 备货相关单证
+
+  【学习目的】
+   了解发票、包装单据的概念和种类，掌握商业发票的作用以及制作商业发票、包装单据
+应注意的问题。
+  【技能要求】
+   能根据相关资料缮制商业发票、装箱单。
+
+
+
+
+                        第一节       商 业 发 票
+
+   出口商核实信用证与贸易合同无误后，应着手进行出口流程的操作，首先是备货并制作
+相关发票、装箱单等单据。在出口贸易的结算工作中，发票根据不同的需要可划分为不同种
+类，如海关发票（Customers Invoice）、形式发票（Proforma Invoice）、领事发票（Consular
+Invoice）、银行发票（Bank’s Invoice）、联合发票（Combined Invoice）、厂商发票（Manufacturer’s
+Invoice）、商业发票（Commercial Invoice）等。其中，商业发票是最常见的一种，是出口交
+易中最重要的单据之一，是全套出口单据的核心。
+
+   一、商业发票的概念
+
+   商业发票（Commercial Invoice）
+                          ，简称发票（Invoice）
+                                       ，是卖方（出口商）向买方（进口
+商）开具的载有交易货物名称、数量、价格等内容的总清单，是装运货物的总说明。它虽不
+是物权凭证，但作为买卖双方交接货物、结算货款的主要单据，它对该笔交易作出详细的叙
+述，是国际贸易必不可缺的单据，也是信用证项下的中心单据。
+
+   二、商业发票的作用
+
+  （1）发票是交易的合法证明文件，是货运单据的中心，也是装运货物的总说明。
+  （2）发票是买卖双方收付货款和记账的依据。
+  （3）发票是买卖双方办理报关、纳税的计算依据。
+  （4）在信用证不要求提供汇票的情况下，发票代替汇票作为付款依据。
+  （5）发票是出口人缮制其他出口单据的依据。
+                     外贸单证实务
+
+
+
+    三、商业发票的内容及缮制
+
+    商业发票由企业自行拟制，没有统一的格式，但基本栏目大致相同，分首文、本文和结
+文三部分。首文部分包括发票名称、号码、出票日期和地点、抬头人、合同号、运输线路等。
+本文部分包括货物描述、唛头、单价、数量、总金额等。结文部分包括有关货物产地等各种
+证明句、制作人签章等。制单要点如下（参见样单 3-1）：
+                                       样单 3-1    商业发票
+
+                                    广东纺织品进出口集团有限公司               ①
+                        GUANGDONG TEXTILES IMP. & EXP. CORPORATION
+                                66 WULIN ROAD, GANGZHOU, CHINA
+                                     COMMERICAL INVOICE ②
+TO: BEST SELLER COMPANY ③                        INVOICE NO.: 1612888                        ④
+
+    WATERFORD BUILDING 22 FLOOR                  INVOICE DATE: NOV. 15, 2016                 ⑤
+
+    NO. 858 FINAN CIAL STREET                    CONTRACT NO.: 16ZA 0127                     ⑥
+
+    TOKYO, JAPAN                                 L/C NO.: SDW1427                            ⑦
+
+                                                 TERMS OF PAYMENT: L/C AT SIG HT             ⑧
+
+FROM GUANGZHOU TO TOKYO         ⑨
+
+SHIPPING MARKS        DESCRIPTION OF GOODS      QUANTITIES          UNIT PRICE        AMOUNT
+
+⑩                     ⑪                         ⑪                   ⑫                 ⑫
+
+ZJTEXT                DEVORE CUSHION                                FOB SHANGHAI
+
+TOKYO                 RAP-599/2016              20000PCS             USD3.00          USD60,000.00
+
+C/NO. 1-50
+
+MADE IN CHINA
+
+TOTAL:                                          20000PCS                              USD60,000.00
+
+TOTAL: SAY U.S. DOLLARS SIXTY THOUSAND ONLY ⑫
+
+WE HEREBY CERTIFY THAT THE INVOICE IS TRUE AND CORRCET. ⑬
+
+
+
+
+                                                            广东纺织品进出口集团有限公司 ⑭
+
+                                                     GUANGDONG TEXTILES IMP. & EXP. CORPORATION
+
+                                                                                 王芳
+
+    1．出口商名称与地址
+    一般情况下，出票人就是出口公司，制作时在发票的顶端必须有醒目的出口商的中英
+文名称和详细地址。大多数企业通常采用印刷空白发票，或在电脑制单时就印刷上这些内
+容，或在电脑上编入后直接打印。出票人的名称和地址应与信用证的受益人的名称和地址
+相一致。
+
+                                                26
+                                    第三章   备货相关单证
+
+
+   2．发票名称
+   发票名称必须醒目地标出“COMMERCIAL INVOICE”或“INVOICE”。
+  （1）如果信用证要求提交 INVOICE 而没有进一步要求，则提供 COMMERCIAL INVOICE、
+CUSTOMS INVOICE、TAX INVOICE、FINAL INVOICE、CONSULAR INVOICE 等发票都是有
+效的，但 PROVISIONAL INVOICE（临时发票）和 PROFORMA INVOICE（形式发票）是不能接
+受的，除非信用证授权。
+  （2）如果信用证规定提交 DETAILED INVOICE（明细发票）或 RECEIPTED INVOICE，在
+发票名称前就必须加上 DETAILED 或 RECEIPTED，同时在发票内详细列出货物名称、规格、数
+量、包装、单价等内容。
+   3．发票抬头人名称或地址（Messrs 或 To）
+   当采用信用证支付方式时，如果信用证上有指定抬头人，则根据来证要求制单，否则，
+在一般情况下抬头人填写成开证申请人（进口商）的名称和地址。如支付方式为汇款或托收
+时，发票抬头人为合同的买方的名称和地址。
+   4．发票号码（Invoice No.）
+   发票号码由出口商根据本公司的实际情况统一编制，一般采用顺序号，便于查对。
+   5．发票日期（Invoice Date）
+   在所有结汇单据中，发票是签发日期最早的单据，该日期可以早于开证日期，但不能迟
+于信用证有效期及交单日期。关于发票日期的写法，“Mar. 7, 2016”“March 7, 2016”
+“Mar.7th, 2016”“March 7th, 2016”都可以，但是不能写成“03/07/16”，因为其在美国表示
+“2016 年 3 月 7 日”，而在欧洲国家表示“2016 年 7 月 3 日”
+                                        。
+   6．合同号码（Contract No.）
+   合同是一笔业务的基础，内容较完善的发票应包括合同号。合同号应与信用证上列明的
+一致，一笔交易有几份合同的，其号码都应打在发票上。
+
+   7．信用证号码（L/C No.）
+  采用信用证支付方式时，参照信用证填写信用证号码。如采用其他支付方式时，此项不
+用填写。
+  8．支付方式（Terms of Payment）
+   填写该笔业务的付款方式，如 L/C、T/T。
+   9．起运地和目的地（From…To…）
+  该栏目为非必需栏目，可以省略。如不省略，填写货物实际的起运港（地）、目的港（地）
+以及运输方式。发票的起讫地应与提单一致。如果货物需要转运，转运地点也应明确地表示
+出来。例如：   “货物从上海经香港转船至英国伦敦”，这一栏目填写如下：
+  From Shanghai To London With Transshipment (W/T) At HongKong.
+  10．唛头（Marks）
+   发票的唛头应按信用证或合同的规定填写，并与提单中的唛头保持严格一致。凡是来证
+
+
+                               27
+              外贸单证实务
+
+
+有指定唛头的，必须逐字按照规定制唛。如无指定，出口商可自行设计唛头，唛头一般以简
+明、易于识别为原则。唛头内容包括名称的缩写、合同号（或发票号）、目的港、件号几部分
+组成。若为裸装货或散装货，可打上 N/M（No Mark 的缩写）。
+   11．货物描述（Description of Goods）
+  货物描述主要包括商品的名称、规格、数量、重量、包装及尺码等。信用证支付方式
+下，《UCP600》规定“商业发票中对货物、服务或履约行为的描述应该与信用证中的描述
+不矛盾”，但并不需要像镜子反射那样一致。如使用其他支付方式（如托收），货物描述应
+与合同相一致。如果有多种商品或规格，每种描述应当左对齐。对成交商品规格较多的，
+信用证上通常规定“AS PER S/C NO…”，制单时要按合同详细列明货物描述。如果描述中
+某个字母写错，但不影响对该词的理解时，开证行不能以此拒付。除了信用证规定的货物
+外，发票不能显示其他货物，即使注明是免费的。信用证规定了多种货名，不可盲目照抄，
+要根据实际装运情况来具体填写。
+   12．单价、总值及贸易术语（Unit Price、Total Amount & Trade Terms）
+    价格内容是发票的主要项目，在发票中分别由两个栏目表述：单价（Unit Price）和总额
+（Amount）。这两个栏目完整表示出单价的四个组成部分，即计价货币、单位价格金额、计
+量单位和贸易术语。例：USD（计价货币）155（单位价格金额）PER PC（计量单位）CIF TOKYO
+（贸易术语。    ）如果设有专门的价格术语 Price Term 一栏，应当在单价栏注明价格术语。
+    填制这两个栏目时应注意：
+   （1）如采用信用证支付方式，发票的单价必须与信用证上的单价完全一致；如采用其他
+支付方式，应与合同上规定的相一致。
+   （2）货币名称、计量单位不能遗漏。
+   （3）贸易术语关系到买卖双方风险划分、费用负担问题，同时也是海关征税的依据，应
+正确缮制。
+   （4）发票金额一般不应超过信用证金额。凡“约”“大概”“大约”或类似的词语用
+于信用证金额时，应理解为有关金额可有不超过 10%的增减幅度。
+   （5）有的来证中价格不仅含佣，还含折扣，在制作发票总金额一栏时应注意：
+    1）信用证有扣除条款，则应扣除相应折扣、佣金。例如，信用证规定“5% COMMISSION
+                                 ，发票金额为 USD10000.00，则在制作发票时应扣
+TO BE DEDUCTED FROM INVOICE VALUE”
+除相应的佣金，写成：
+                                      USD 10000.00
+                         Less commission—   500.00
+                                      USD 9500.00
+
+  2）信用证没有扣除条款，但 L/C 的总金额已扣除，则仍要扣除折扣、佣金。例如，信
+用证规定“金额为 USD950.00，共 100PCS，单价为 USD10.00 PER PC CIFC 5 LONDON”，
+则在制作发票时也应扣除相应的佣金。
+  3）L/C 没有扣除条款，L/C 的总金额未扣除，则不要扣除折扣、佣金。
+   13．发票上加注各种证明（Certification）
+   国外来证有时要求在发票上加注各种费用金额、特定号码、有关证明句，一般可将这些
+
+                                      28
+                                                      第三章       备货相关单证
+
+
+内容打在发票商品栏以下的空白处，比如“We hereby certify that the content of invoice herein
+are true and correct.”（兹证明发票的内容正确真实。）                     “We hereby certify that this invoice is true
+and correct in all particulars including value and origin.”（兹证明本发票的所有项目，包括价格
+和原产地是真实正确的。                 ）
+      有时来证要求过分苛刻，如要求卖方在列出一系列详细费用包括成本、海洋运费、内陆
+运费、包装费、银行费、外包装费、码头和港口费、转运费以后，再给出 CFR 价的总额。对
+如此要求应根据实际情况考虑是否接受，如果难以办到，就应及时要求对方修改条款。
+      14．出单人签名或盖章（Name of Beneficiary and Signature）
+   商业发票只能由信用证中规定的受益人出具。除非信用证另有规定。如果以影印、自动
+或电脑处理或复写方法制作的发票，作为正本者，应在发票上注明“正本”（ORIGINAL）字
+样，并由出单人签字。如果信用证没有规定，用于对外收汇的商业发票不需要签署（但用于
+报关、退税等国内管理环节的发票必须签署），如来证规定“SIGNED COMMERCIAL
+INVOICE…”，则必须签署。签名在无手签要求的情况下，可以使用印鉴，但若来证要求
+“MANUALLY SIGNED”，则必须手签。对墨西哥、阿根廷出口，即使信用证没有规定，也
+必须手签。
+
+     四、信用证商业发票条款解析
+
+    信用证中对商业发票条款的表述方法很多，下面就比较常见的发票条款举例解析如下：
+    1．SIGNED COMMERCIAL INVOICE IN DUPLICATE SHOWING A DEDUCTION OF
+USD 500.00 BEING COMMISSION.
+    签字商业发票一式二份，显示扣除 500 美元作为佣金。
+    2．SIGNED COMMERCIAL INVOICE, ONE ORIGINAL AND TWO COPIES.
+    签字商业发票，一正二副。
+    3．MANUALLY SIGNED INVOICE IN FIVE FOLDS CERTIFYING THAT GOODS ARE AS
+PER INDENT NO. ABC123 OF MAR. 10, 2016 QUOTING L/C NO.
+    手签发票一式五份，并在发票上显示根据 2016 年 3 月 10 日合同号 ABC123 订立，注明
+信用证号码。
+    4．SIGNED COMMERCIAL IN QUINTUPLICATE, CERTIFYING MERCHANDISE TO BE OF
+CHINESE ORIGIN.
+    签署商业发票一式五份，证明产品的原产地为中国。
+    5 ． 5% DISCOUNT SHOULD BE DEDUCTED FROM TOTAL AMOUNT OF THE
+COMMERCIAL INVOICE.
+    商业发票的总金额须扣除 5%折扣。
+    6．COMMERCIAL INVOICE IN TRIPLICATE SHOWING SEPARATELY FOB VALUE,
+FREIGHT CHARGES, INSURANCE PREMIUM, CIF VALUE AND COUNTRY OF ORIGIN.
+    商业发票一式三份，分别显示 FOB 价值、运费、保险费，CIF 总值和原产地国。
+    7．APPLICANT:××× CO.，LTD.… ALL DOCUMENTS INCLUDING INVOICE MUST
+BE IN NAME OF ABC CO., LTD.
+
+
+                                                 29
+                外贸单证实务
+
+
+    开证申请人为×××公司，但包括发票在内的所有单据必须做成以 ABC 公司为抬头。
+    8 ． MANUALLY SIGNED COMMERCIAL INVOICE IN TRIPLICATE INDICATING
+APPLICANT’S REF. NO. SCl-04-52.
+    要求手签的商业发票一式三份，并在商业发票上显示开证人的参考号码。
+    9．EACH INVOICE TO CERTIFY: CFR BREMEN LINER TERMS INCLUDING SEAWORTHY
+PACKING IN WOODEN PALLETIZED CRATES. CRATES TO BE HANDLED BY FORK LIFT,
+CONTAINER SHIPMENT ACCEPTABLE. CRATES LINED WITH PLASTIC SHEET AS A COVER
+INSIDE. GOODS ARE OF CHINESE ORIGIN, MERCHANDISE AND PACKING AS WELL TO BE
+ABSOLUTELY NEUTRAL（NO CHINESE LETTERS）  ONLY MARKING AS PRECRIBED IS ALLOWED.
+    每份发票上应证明 CFR 班轮条件包括适合航运的木板条托盘包装。要求木板托盘用
+叉车起吊，允许集装箱装运。包装使用的木板条托盘内侧用薄塑料板作衬里。另外，注明
+货物原产于中国，包装是中性，无中文字样出现。
+    10．SIGNED COMMERCIAL INVOICE IN 2-FOLD ORIGINAL OF WHICH SHOULD BE
+CERTIFIED BY CHAMBER OF COMMERCE OR CCPIT AND LEGALIZED BY UAE EMBASSY /
+CONSULATE AT BENEFICIARY’S COUNTRY.
+    签字发票一式二份，其中一份正本需由受益人所在国的商会或贸促会认证，再经阿
+拉伯联合酋长国大使馆或领事馆认证。
+    此类条款应尽可能改证取消，因为认证需时较长，且费用较高，很容易错过信用证
+的交单有效期，遭银行拒付。如不能取消，核算成本时应将认证费用考虑在内，并留足
+交单期。
+    11．COMMERCIAL INVOICE IN TRIPLICATE DULY SIGNED BY BENEFICIARY AND
+COUNTERSIGNED BY MR. JASON AS APPLICANT’S LEGAL REPRESENTIVE WHICH
+AUTOGRAPH SIGNATURE WE ARE SENDING YOU BY DHL AS AN INTEGRAL PART OF
+THIS L/C.
+    受益人签字发票一式三份，该发票需由作为申请人合法代表的杰森先生回签，我们
+正用 DHL 将他的亲笔签名快邮给你，并将其作为 L/C 不可分割的一部分。
+    该条款风险较大，因这样导致能否安全及时收汇的主动权完全掌握在回签人手里，
+大大降低了信用证的银行信用，故受益人应尽可能争取取消此类条款。
+
+
+
+      课堂小练 3-1
+
+    1．判断题
+    （1）商业发票是出口交易中最重要的单据之一，是全套出口单据的核心。
+    （2）商业发票的商品描述可以使用与信用证不相矛盾的统称。
+    （3）除非有特殊规定，否则商业发票无须签署。
+    （4）在所有单据中，商业发票的日期是最早的。
+    （5）商业发票的总金额一定和信用证的总金额相同，如信用证使用了“大约”或类似
+
+
+                                     30
+                                       第三章    备货相关单证
+
+
+文字，发票也应使用。
+   （6）L/C 没有扣除条款，L/C 的总金额未扣除，则发票总金额可以视情况扣除折扣、
+佣金。
+    2．选择题
+   （1）下列不是商业发票的作用的是（                   ）。
+        A．是进出口报关完税必不可少的单据
+        B．是全套单据的核心
+        C．是结算货款的依据
+        D．是物权凭证
+   （2）一般情况下，商业发票的金额应与（                      ）一致。
+        A．合同金额                         B．信用证金额
+        C．保险金额                         D．实际发货金额
+   （3）发票上的货物数量应与信用证一致，如信用证在数量前使用“约”“大约”字眼
+时，应理解为（         ）。
+        A．货物数量有不超过 5%的增减幅度
+        B．货物数量有不超过 10%的增减幅度
+        C．货物数量有不超过 3%的增减幅度
+        D．货物数量不得增减
+   （4）以下不属于发票类单据的是（               ）。
+        A．花色搭配单                        B．海关发票
+        C．领事发票                         D．形式发票
+
+
+
+                        第二节      其 他 发 票
+
+   一、海关发票
+   1．海关发票的概念
+  海关发票（Customs Invoice），是根据某些进口国海关的规定，由出口商填制的特定
+格式的发票，进口商凭此向海关办理进口报关、纳税等手续。简单而言，海关发票就是
+进口国海关要求提供的特制发票。海关发票由出口商填制，也称为价值与原产地联合证
+明书（Combined Certificate of Value and Origin），或证实发票（Certified Invoice）等。
+目前，要求提供海关发票的主要国家有美国、加拿大、新西兰、尼日利亚、加纳、赞比
+亚、肯尼亚和牙买加等。
+  2．海关发票的作用
+  （1）供进口商向海关办理进口报关、纳税等手续。
+  （2）供进口国海关核定货物原产地国，以采取不同的国别政策。
+
+                                  31
+                              外贸单证实务
+
+
+  （3）供进口国海关掌握进口商品在出口国市场的价格情况，以便确定该商品是否属于低
+价倾销，以便征收反倾销税。
+  （4）供进口国海关作为统计的依据。
+  3．海关发票的内容及缮制
+  海关发票格式及其内容因国而异，有许多种。这里主要介绍常见的加拿大海关发票（见
+样单 3-2）。
+
+                                                   样单 3-2 加拿大海关发票
+                                                CANADA CUSTOMS INVOICE                                                                    Page
+
+                                     LACTURIOCS DOUANIS CANADICNNCS                                                                       of
+
+1. Vendor (Name and Address)                                                 2. Date of Direct Shipment to Canada
+
+
+                                                                             3. Other References (include Purchaser’s Order No.)
+
+
+4. Consignee (Name and Address)                                              5. Purchaser’s Name and Address(if other than Consignee)
+
+
+                                                                             6. Country of Transshipment
+
+
+                                                                             7. Country of Origin of Goods
+
+
+8. Transportation: Give Mode and Place of Direct Shipment to                 9. Conditions of Sale and Terms of Payment (i.e. Sale, Consignment
+   Canada                                                                       Shipment, Leased Goods, etc.)
+
+
+                                                                             10. Currency of Settlement
+
+
+11. No. of Packages      12. Specification of Commodities (Kind of           13. Quantity                              Selling Price
+                             Packages, Marks, and Numbers, General
+                                                                             (State Unit)                  14. Unit Price        15. Total
+                             Description and Characteristics, i.e. Grade,
+                             Quality)
+18. If any of fields 1 to 17 are included on an attached Commercial          16. Total Weight              17. Invoice Total
+Invoice, check this box□. Commercial Invoice No.
+                                                                             Net            Gross
+
+19. Exporter's Name and Address (if other than Vendor)                       20. Originator (Name and Address)
+
+
+21. Departmental Ruling (if applicable)                                      22. If fields 23 to 25 are not applicable, check this box□
+
+
+23. if included in field 17, indicate amount:     24. If not included in field 17, indicate amount   25. Check (if applicable)
+(Ⅰ) Transportation charges, expenses and          (Ⅰ) Transportation charges, expenses and           (Ⅰ) Royalty payments or subsequent proceeds
+    insurance from the place of direct                insurance to the place of direct                   are paid or payable by the purchaser.
+    shipment to Canada                 $              shipment to Canada
+                                                                                                          □
+(Ⅱ) Costs for construction, erection and                 $
+    assembly incurred after importation                                                              (Ⅱ) The purchaser has supplied goods or
+    into Canada                                   (Ⅱ) Amounts for commissions other than                 services for use in the production of
+                                                      buying commissions                                 these goods.
+      $
+                                                         $
+                                                                                                          □
+(Ⅲ) Export packing                                (Ⅲ) Export packing
+      $                                                  $
+
+
+
+
+                                                                        32
+                                                   第三章      备货相关单证
+
+
+    （1）卖方的名称及地址[Vendor（Name and Address）]：填写出口方的名称和详细地址，
+以信用证作为支付方式时，此栏填写受益人（Beneficiary）的名称和地址。
+    （2）直接运往加拿大的装运日期（Date of Direct Shipment to Canada）                        ：填写运往加拿大
+的装运日期，此日期须与提单日期相一致。如单据送银行预审，可请银行按正本提单日期代
+为加注。有时也可填写“AS PER B/L DATE”。
+    （3）其他参考事项（包括买方订单号）[Other References（Include Purchaser’s Order No.）]：
+应填写有关的合同号码，或订单号码，或信用证号码，或商业发票号码。
+    （4）收货人名称和地址[Consignee（Name and Address）]：填写收货人的名称和详细地
+址以及联系方式。信用证项下为信用证的开证人。
+    （5）买方的名称和地址（Purchaser’s Name and Address）：填写实际购货人的名称和地址。
+若买方与第 4 栏的收货人为同一人时，就可填写“SAME AS CONSIGNEE”。
+    （6）转运国家（Country of Transshipment）：应填写途中转运国家的名称，如在香港转船，
+可填写“FROM SHANGHAI TO VANCOUVER WITH TRANSHIPMENT AT HONGKONG BY
+VESSEL”。如果是直接运输，则填写“N/A”（NOT APPLICABLE）。
+    （7）原产地国（Country of Origin of Goods）             ：如果为我国产的商品，填写“CHINA”。如
+果有来自多个国家的产品，则应在第 12 栏内详细列明各自的原产地国名（IF SHIPMENT
+INCLUDES GOODS OF DIFFERENT ORIGINS ENTER ORIGINS AGAINST ITEM IN 12）                         。
+    （8）运输方式及直接运往加拿大的起运地点（Transportation: Give Mode and Place of Direct
+Shipment to Canada）  ：只要货物不在国外加工，无论是否转船，均应填写起运地和目的地名称
+以及所用运载工具，如“FROM SHANGHAI TO MONTREAL BY VESSEL”                               。
+    （9）销售条件和支付方式（如销售、委托发运、租赁商品等）[Conditions of Sale and Terms
+of Payment（i.e. Sale, Consignment Shipment, Leased Goods, etc.）]：按商业发票的价格术语及
+支付方式填写，如“CIF VANCOUVER D/P AT SIGHT”或“CFR MONTREAL BY L/C AT
+SIGHT”。
+    （10）结算货币名称（Currency of Settlement）：结算时所使用的货币名称，应与商业发票
+中的货币名称一致。
+    （11）件数（No. of Packages）：填写这批货物外包装的总件数。
+    （12）商品描述[Specification of Commodities （Kind of Packages, Marks and Numbers,
+General Description and Characteristics, i.e. Grade, Quality）：按商业发票的描述填写，并将包装
+情况及唛头填写在此栏，包括种类、唛头、品名和特性，即等级、品质。
+    （13）数量（Quantity）        ：填写这批货物详细的单位数量，而不是包装的件数。
+    （14）单价（Unit Price）       ：根据商业发票的单价情况填写。
+    （15）总价值（Total）        ：按照商业发票的总价填写。
+    （16）总重量（Total Weight）         ：要分别填写货物的净重、毛重，应与装箱单、重量单、提
+单等有关单据一致。
+    （17）发票总价值（Invoice Total）：按商业发票的总金额填写。
+    （18）If any of fields 1 to 17 are included on an attached Commercial Invoice, check this box□.
+Commercial Invoice No.
+     如果第 1 至第 17 栏的内容包含在所附的商业发票中，则在此方格内打上“√”记号并
+
+                                              33
+                    外贸单证实务
+
+
+将商业发票的号码填写在横线上。
+   （19）出口商名称和地址（如果不是买方）[Exporter’s Name and Address （if other than
+Vender）]：如果出口商与第 1 栏的卖方是同一个人，则填写“THE SAME AS VENDER”；如
+果不是同一个人，则填写出口商名称。
+   （20）原产国负责人名称和地址[Originator（Name and Address）]：先填写签发商业发票
+的出口公司的名称和地址，后填写负责人（制单经办人）的签名。
+   （21）管理当局的规定（如适用者）[Departmental Ruling（if applicable）]：这是指加拿
+大海关和税务机关对该批货物的有关进口方面的规定。如果有，则按要求填写；如无，则填
+“N/A”。
+   （22）If field 23 to 25 are not applicable, check this box□：如果第 23 至 25 栏不适用，则
+在此方格内打上“√”           。
+   （23）如果以下金额已包括在第 17 栏目内（If included in field 17, indicate amount）：
+    1）Transportation charges, expenses and insurance from the place of direct shipment to Canada
+    从装运港直接运往加拿大的运费和保险费：可以填写运费和保费的总金额，允许以支付
+的货币填写。如果不适用，则填写“N/A”。
+    2）Costs for construction, erection and assembly incurred after importation into Canada
+    货物运抵加拿大后由于建造、安置和组装而产生的费用：按实际产生的费用填写；如果
+不适用，则填写“N/A”           。
+    3）出口包装费用（Export packing）
+    按实际产生的费用填写；如果不适用，则填写“N/A”。
+   （24）如果以下金额不包括在第 17 栏目内（If not included in field 17, indicate amount）                  ：
+    1）Transportation charges, expenses and insurance to the place of direct shipment to Canada
+    从装运港直接运往加拿大的运费和保险费：可以填写运费和保费的总金额，允许以支付
+的货币填写。如果不适用，则填写“N/A”。
+    2）Amounts for commissions other than buying commissions
+    除买方佣金之外的其他佣金金额。
+    3）Export packing
+    出口包装费用：按实际产生的费用填写；如果不适用，则填写“N/A”                                           。
+   （25）Check（If applicable）
+    如果适用的话，在方格内打上“√”                      。
+    1）Royalty payments or subsequent proceeds are paid or payable by the purchaser.
+    专利权税（或使用费）或随之而产生的货款由买方承担。
+    2）The purchaser has supplied goods or services for use in the production of these goods.
+    买方已提供用于生产这批货物的物品和服务、与补偿贸易、来料加工、产品专卖等业务
+有关。一般出口业务不适用，这两栏均可打“N/A”。
+    4．海关发票填写的注意事项
+  （1）海关发票格式不一，不同国家或地区有其本国或本地区规定的专门格式，来证内一
+般有规定，切勿用错格式。
+  （2）凡是商业发票上和海关发票上共有的项目和内容，必须与商业发票保持一致，不得
+
+                                              34
+                             第三章   备货相关单证
+
+
+相互矛盾。
+  （3）关于海关发票价格构成的填写，海关发票一般均要求列明构成该价格的各项费用，
+若按 CIF 价格条件成交，则应分别列明运费、保险费和 FOB 价格，这三者的总和应与 CIF
+货值相等。此外，尚应列明包装费、打包费、货物运至装运港码头的搬运费等费用。    “出口国
+当地市场价格”以本国人民币表示。但该栏价值应比 FOB 价格低 4%～5%，否则会被认为是
+低价倾销。
+  （4）有些国家的表格有“费用”栏，填写时应尽量填全。如果有“是否包括在国内市场
+价内”的要求，也应注明。如果填“不包括”或“包括”都直接影响“国内市场价”的计算
+额，应注意计算的正确性。
+  （5）关于海关发票的签署，要求以个人名义用手签方式签署的海关发票，则不盖公章；
+如需要监签人（证明人），也要手签。海关发票的签字人或其他单据的签字人不得作为监签人。
+海关发票如有涂改，须由原缮制人用钢笔小签，不能加盖校对印章，也不得由监签人代理。
+  （6）海关发票的“原产地”一项应填“中国”字样，切勿漏掉。
+  （7）海关发票是用外文印制的，填写时一般要用相应的外文进行，要求文字简略。
+  （8）西非海关发票中，有以个人名义签字的，要求填写见证人，则该见证人不能出现在
+其他出口单据上，即签字人与见证人必须是 2 个独立的身份。
+
+  二、领事发票
+  1．领事发票概念
+  领事发票（Consular Invoice）是由进口国驻出口国的领事出具的一种特别印就的发票，是出
+口商根据进口国驻在出口地领事所提供的特定格式填制，并经领事签证的发票。这种发票证明出
+口货物的详细情况，为进口国用于防止外国商品的低价倾销，同时可用作进口税计算的依据，有
+助于货物顺利通过进口国海关。对于领事发票各国有不同的规定，如允许出口商在商业发票上由
+进口国驻出口地的领事签证（Consular Visa） ，即“领事签证发票”
+                                     。出具领事发票时，领事馆一般
+要根据进口货物价值收取一定费用。这种发票主要为拉美国家所采用。
+  2．领事发票（包括领事签证发票）的作用
+  （1）拉丁美洲一些国家、菲律宾等国，以领事发票代替产地证，用来核定产品的原产地，
+据以针对不同来源地的商品实行差别关税待遇。
+  （2）某些国家还以领事发票代替进口许可证，对于没有领事发票的进口货物课以最高税
+率，或完全禁止进口。
+  （3）通过领事发票查核该商品出口价格，防止进口商品倾销。
+  （4）增加领事馆的收入（因签证时领事馆要计收签证费用）。
+  如果进口商在出口地没有设立领事馆，出口商则无法提供此项单据，这样只能要求开证
+人取消信用证所规定的领事发票或领事签证发票的条款；或者要求开证人同意接受由出口地
+商会签证的发票。
+  3．领事发票与海关发票的区别
+  虽然领事发票的作用与海关发票相似，都可作为估价完税、征收差别待遇关税、征收
+反倾销税的依据，还可作为统计之用，但两者又有所区别，主要表现在两个方面：①在签
+发手续方面有些不同。海关发票上签证的方式，必须由出口商向进口国大使馆或领事馆领
+
+
+                        35
+                        外贸单证实务
+
+
+取固定格式。②海关发票由出口商即受益人签字发出，有时要求其他个人签字见证，出口
+商不需要支付费用；领事发票应由出口商向进口国领事馆申请由其领事签证发出，出口商
+必须支付费用。
+     4．领事发票的主要内容
+     各国领事馆签发的领事发票（见样单 3-3）格式不一，但其内容主要包括以下几项：
+
+                                       样单 3-3 领事发票
+
+                                         Consular Invoice
+                                    THE GOVERNMENT OF BRAZIL
+                                                          Port of Loading
+
+Date:                                                     Port of Discharge
+
+Invoice No.:                                              Date of Departure
+
+Issued At:                                                Carrier
+
+EXPORTER                                            CONSIGNEE
+
+Marks and Numbers        Quantity                   Description of Goods      Value of Shipment
+
+
+
+                                                    Total (FOB, CFR or CIF)
+
+Other Charge                                        Amount of Charge
+
+Certified Correct by:                               Total US$
+
+Witnessed by
+
+Fee Paid: US$
+
+   （1）出口商与出口商的名称、地址；
+   （2）出口地（港）；
+   （3）目的地（港）；
+   （4）运输方式；
+   （5）品名、唛头与包号；
+   （6）包装的数量、种类
+   （7）货物的毛重、净重；
+   （8）货物的品质规格；
+   （9）货物价值与产地。
+     5．填制领事发票应注意的问题
+  （1）单证规定要提供这种发票时，当事人要考虑是否能做到，签证费用由何方负担，然
+后再决定是否接受。
+  （2）填制领事发票时，注意有关内容应与商业发票、提单等单据相符。
+  （3）发票内必须注明所装运的货物系由中国制造（或出产）。
+  （4）注意核发的领事馆是否与来证要求相符。
+  （5）领事发票的日期不应迟于汇票和提单的日期。
+
+
+                                               36
+                            第三章   备货相关单证
+
+
+
+  三、形式发票
+
+  1．形式发票的概念
+  形式发票（Proforma Invoice）是一种非正式发票，是卖方对潜在的买方报价的一种形式。
+买方常常需要形式发票，以作为申请进口和批准外汇之用。
+                         “Proforma”是拉丁文，它的意思
+是“纯为形式的”，所以单从字面来理解，
+                  “Proforma Invoice”是指纯为形式的、无实际意义
+的发票。这种发票本来是卖方在推销货物时，为了供买方估计进口成本，假定交易已经成立
+所签发的一种发票，实际上并没有发出货物的事实，正因为如此，这种发票也被称为“试算
+发票”。形式发票不是一种正式发票，不能用于托收和议付，它所列的单价等，也仅仅是出口
+商根据当时情况所做出的估计，对双方都无最终的约束力，所以说形式发票只是一种估价单，
+正式成交发货后还要另外重新缮制商业发票。
+  2．形式发票的作用
+ （1）作为数量化的报价。
+ （2）作为销售确认。
+ （3）买方申请办理输入许可、外汇许可和开立信用证的凭证。
+  3．形式发票与商业发票的区别
+  形式发票与商业发票不同的是在发票上有“形式”字样。这种发票可以用作邀请买方发
+出确定的订单。发票上一般注明价格和销售条件，所以一旦买方接受此条件，就能按形式发
+票内容签订合约。
+  由于形式发票上详细载明了进口货价及有关费用，所以有些国家规定可以凭形式发票申
+请进口许可证，或作为向海关申报货物价格之用。
+  4．形式发票的内容
+  形式发票（见样单 3-4）最主要的要列清楚以下几个要约：
+ （1）货物品名；
+ （2）数量；
+ （3）成交价格方式（是 FOB、CFR，还是 CIF 等？这一点很重要，关系到费用及风险分
+担的问题）
+    ；
+ （4）装运期；
+ （5）运输方式；
+ （6）付款方式；
+ （7）公司详细的银行资料。
+  以上所列的几点只是一些基本要约，一般小额贸易国外客户是很少签正式出口合同的，
+形式发票往往就起着约定合同基本内容以实现交易的作用，所以有必要的话要将可能产生分
+歧的条款一一详列清楚，要买方签署确认条款，以后真正执行合同时便可有所依据。如果是
+形式发票被利用来做信用证，信用证上的条款便应与形式发票上的一致。
+
+
+                       37
+                           外贸单证实务
+
+
+
+                                                   样单 3-4 形式发票
+                                                  PROFORMA INVOICE
+To: ××××                                                                   Invoice No.:            2
+                                                                           Date:                   2
+                                                                           Order No.:              2222
+From: NINGBO                                            To: KOREA
+    Item            Commodity& Specification              Quantity    Unit Price          Total Amount
+                                                                     FOB NINGBO
+    ××××                                                 10000 PCS   USD 0.8640           USD 8640.00
+                                                               PCS   USD                  USD     0.00
+                                                               PCS   USD                  USD     0.00
+
+                                                                           TOTAL AMOUNT: USD 8640.00
+
+
+Terms and Condition: FOB
+Insurance: BY BUYER
+Delivery: We will finish the goods on Mar.10th, 2016.
+Pls pay us by L/C in the following way:
+Beneficiary: ××× TEL: 2354546
+             ×××××
+             A/C: 12324444
+Beneficiary bank: BANK OF CHINA, YUYAO SUB-BRANCH
+                 58 SHUNSHUI SOUTH ROAD, YUYAO, ZHEJIANG, CHINA
+                 SWIFT BIC: BKCHCNBJ910
+            BUYER(SIGNATURE)                                                SELLER(SIGNATURE)
+
+
+
+
+         课堂小练 3-2
+       在 2016 年 7 月，深圳出口商 A 公司向印度进口商 B 公司出运一批电子元器件，货值
+10 万美元。买方要求 A 公司出具形式发票（Proforma Invoice，PI），以作为申请进口和批
+准外汇之用。经多次洽谈后，A 公司制作了形式发票，简单规定了货物的要求、金额、数
+量和支付方式等。业务员在形式发票上约定支付方式为“30% T/T deposit，70% paid against
+copy of B/L”，运输方式是“By Sea”。但 B 公司所需货物较急，要求 A 公司把海运改为
+空运。在 B 开来信用证后，A 公司修改了运输方式，并将简单的形式发票发出。空运后，
+空运单随货物一起通过航空公司寄给了 B 公司。空运 3 天后货物已到达目的机场，但仍未
+见 B 公司支付余下的货物款项，A 公司再三催促依然没有结果，后来进口商就失去了联系。
+在此情况下，出口公司立即联系货物承运人在新德里机场的货运代理，结果代理告诉出口
+公司该批货物早已被收货人直接提走。试分析在此次交易中出口方存在哪些过失，并回答
+形式发票和商业发票有哪些区别？
+
+
+
+                                                            38
+                                        第三章   备货相关单证
+
+
+
+                        第三节       包 装 单 据
+
+   一、包装单据的概念
+  包装单据（Packing Document）是指一切记载或描述商品包装情况的单据，是商业发票
+的附属单据，也是货运单据中的一项重要单据。国际贸易交易中的货物，除了一小部分货物
+属于散装货物或裸装货物外，绝大多数货物都需要包装。因此，在通常情况下，包装单据是
+必不可少的文件之一。进口地海关验货、公证行检验、进口商核对货物时，都以包装单据为
+依据，从而了解包装内的具体内容，以便其接收、销售。
+
+   二、包装单据的种类
+    在国际贸易实务中，常用的包装单据主要有装箱单、重量单和尺码单。
+   （1）装箱单（Packing List），又称包装单，俗称花色码单，是表明出口货物的包装形式、
+包装内容、数量、重量、体积或件数的单据。其主要用途是作为海关验货、公证行核对进口
+商提货点数的凭证。装箱单还可作为商业发票补充文件，用以补充说明各种不同规格货物所
+装之箱号及各箱的重量、体积、尺寸等内容。
+    装箱单并无固定的格式和内容，只能由出口人根据货物的种类和进口商的要求而仿照商
+业发票的大体格式来制作，但在一般情况下，装箱单除有合同编号、发票号码外，还应包括
+商品的名称、唛头、装箱编号、包装类型、颜色与尺寸搭配、货物数量、包装数量、重量、
+体积等。若要求提供详细包装单，则必须提供尽可能详细的装箱内容，描述每件包装的细节，
+包括商品的货号、色号、尺寸搭配、毛净重及包装尺码。
+   （2）重量单（Weight List），又称磅码单，是用于计量重量、计价的商品清单。一般列明
+每件包装商品的毛重和净重、整批货物的总毛重和总净重；有的还须增列皮重；按公量计量、
+计价的商品，则须列明公量及计算公量的有关数据。凡提供重量单的商品，一般不须提供包
+装单。
+   （3）尺码单（Measurement List），又称体积单，是着重记载货物的包装件的长、宽、高
+及总体积的清单。供买方及承运人了解货物的尺码，以便合理运输、储存及计算运费。
+    此外，常用的包装单据还有：详细装箱单（Detailed Packing List）、包装明细单（Packing
+             、包装提要（Packing Memo）、磅码单（Weight Memo）、规格单（Specification List）、
+Specification）
+花色搭配单（Assortment List）等。
+   三、包装单据的作用
+  （1）包装单据是出口商缮制商业发票及其他单据时计量、计价的基础资料。
+  （2）包装单据是进口商清点数量或重量以及销售货物的依据。
+  （3）包装单据是海关查验货物的凭证。
+  （4）包装单据是公证或商检机构查验货物的参考资料。
+   四、包装单据的内容及缮制注意事项
+   包装单据并无统一固定的格式内容，制作时一般都由各公司根据信用证或合同的要
+求和货物的特点自行设计，但基本内容大致相同。这里着重介绍装箱单的缮制（见样单
+3-5、3-6）。
+
+
+                                   39
+                        外贸单证实务
+
+
+                                            样单 3-5        装箱单
+                                           广州大华进出口有限公司(1)
+                            GUANGZHOU DAHUA IMP. AND EXP. CO., LTD.
+                               331 TIANHE ROAD, GUANGZHOU, CHINA
+                                             P A C K I N G L I S T(2)
+To: (3)                                                                  Date                 (4)
+                                                                         Invoice No.          (5)
+                                                                         Contract No.         (6)
+Transport Detail: (7)
+          Marks (8)      Description (9)         Quantity (10)               G.W.(KGS) (11)         Measurement (12)
+
+
+
+
+TOTAL(13) :
+
+
+SAY TOTAL: (14)
+
+
+                                                                 Signature (15)
+
+     1．出口公司中文、英文名称和地址
+  在单据最顶部按合同中出口商信息填写出口商英文名称和地址，此项内容不是必备项
+目，也可以省略。
+  2．单据名称
+  本栏填写装箱单、重量单和尺码单的英文字样，填写时应符合信用证规定。如信用证要
+求提供重量单，则名称应写为“WEIGHT LIST”
+                         ；如信用证要求提供尺码单，则名称应写为
+“MEASUREMENT LIST”
+                 。
+  3．受单方（To）
+  多数情况下本栏填写进口商的名称和地址，并与信用证开证申请人的名称和地址保持一致。
+在某些情况下也可不填，或填写“To whom it may concern”
+                                     （致有关人）
+                                          。
+  4．日期（Date）
+  日期即装箱单填制日期，一般与发票相同。如信用证未做规定，也可不注明出单日，但
+不能迟于信用证有效期和提单日期。
+  5．发票号码（Invoice No.）
+     本栏填写发票号码。
+     6．合同号码（Contract No.）
+     本栏填写合同号码或销售确认书号码。
+     7．运输细节（Transport Detail）
+    本栏填写运输的装运港、目的港和中转港名称以及运输方式和船名，如“FROM SHANGHAI
+                     。此栏可以参照发票上的这一栏填写。
+TO NEW YORK BY VESSEL”
+    8．唛头（Marks）
+     本栏填写唛头，且必须与发票、信用证及实物印刷完全一致；如无唛头，填“N/M”。有
+
+
+                                                     40
+                                      第三章   备货相关单证
+
+
+时也可以只注“as per invoice No.×××”。
+  9．商品的名称（Description）
+  本栏填写商品的名称，货名如有总称，应先注明总称，然后逐项列明每一包装件的货名、
+规格、品种等内容。
+  10．数量（Quantity）
+
+                         样单 3-6       装箱单
+
+
+
+
+   填写商品的数量，该数量为运输包装单位的数量，而不是计价单位的数量。填写每种货
+
+                                 41
+                外贸单证实务
+
+
+物的包装件数，最后在合计栏处注明外包装总件数。
+  11．毛重（G.W.）
+  本栏注明每个包装件的毛重和此包装件内不同规格、品种、花色货物各自的总毛重，最
+后在合计栏处注明总毛重。信用证或合同未要求，不注明亦可。
+    12．体积（Measurement）
+    本栏填写商品的体积，单位是立方米，且保留三位小数。
+    13．合计、总计数（TOTAL）
+    本栏填写各项的合计数。
+    14．大写的数量（SAY TOTAL）
+    本栏填写包装数量的大写数量。
+    15．签署（Signature）
+    本栏填出口公司名称及法定代表签名。
+
+    五、制作装箱单据的注意事项
+  装箱单主要栏目的填制可参照商业发票，在制作时应注意下列问题：
+  （1）装箱单上的总件数和总重量，应与发票上总件数或总重量相一致。
+  （2）单据名称必须与信用证或合同规定相符，来证要求提供什么包装单据，就按规
+定照填。
+  （3）在装箱单上一般不注明货物的单价、总价等，只需列明货物的名称、数量及重量等，
+因为进口商把商品转售给第三者时只要交付装箱单和货物，不愿泄露其购买成本。
+  （4）信用证的特殊规定，必须在单据中充分体现出来，如信用证规定“每件装一袋，每
+打装一盒，每 20 打装一箱”，则在填制装箱单时必须注明：
+  Packing：Each in a bag, each dozen in a carton box, then 20 dozens in a carton.
+  （5）装箱单的日期应与发票日期相同或略迟而不能早于发票上的日期。
+  （6）装箱单的最末一份一般应由出口商加盖公章。
+  （7）包装单据通常不需要签署，但当包装单据含有证明文句时则应签署。
+  （8）如来证要求提供“中性包装清单（Neutral Packing List）                       ”时，不要注明受益人的名
+字，不能暴露出口商及出口国。
+
+    六、信用证中有关装箱单据条款举例
+  （1）PACKING LIST IN TRIPLICATE.
+   装箱单一式三份。
+  （2）DETAILED WEIGHT AND MEASUREMENT LIST SHOWING IN DETAILED THE
+COLORS, SIZES AND QUANTITIES IN EACH CARTON AND ALSO NT. WT. AND GR. WT.
+   要求明细重量和尺码单，详细注明每箱货物的颜色、尺寸和数量以及毛重和净重。
+  （3）MANUALLY SIGNED PACKING LIST IN QUADRUPLICATE DETAILING THE
+COMPLETE INNER PACKING SPECIFICATIONS AND CONTENTS OF EACH PACKAGE.
+
+
+                                      42
+                                           第三章    备货相关单证
+
+
+    手签装箱单一式四份，详细注明每件货物内部包装的规格和内容。
+   （4）DETAILED PACKING LIST IN TRIPLICATE SHOWING GROSS WEIGHT, NET WEIGHT,
+NET NET WEIGHT, MEASUREMENT, COLOR, SIZE AND QUANTITY BREAKDOWN FOR EACH
+PACKAGE, IF ANY APPLICABLE.
+    详细装箱单一式三份，如适用，请标明每个包装的毛重、净重、净净重、尺码、颜色、
+尺寸和数量。
+   （5）PACKING LIST IN TRIPLICATE SHOWING THAT ONE SET INTO ONE PLASTIC
+BAG, 12 SETS INTO ONE EXPORT CARTON.
+    装箱单一式三份，注明一套装一个塑料袋，12 套装一个出口纸箱。
+   （ 6 ） ORIGINAL PACKING LIST PLUS THREE COPIES INDICATING DETAILED
+PACKING OF EACH CARTON.
+    装箱单一份正本加三份副本，注明每一箱的详细内容。
+
+
+
+      课堂小练 3-3
+   1．判断题
+   （1）装箱单除要标明货物的包装情况外，还应注明货物的总价，以便进口商对账。
+   （2）包装单据通常不需要签署，但当包装单据含有证明文句时则应签署。
+   （3）装箱单的日期应与发票日期相同，或略迟而不能早于发票上的日期。
+   （4）装箱单中的“quantity”要求与发票中的“quantity”的数量及包装单位相同。
+   2．翻译题
+   Packing List      Consular Invoice   Packing Document
+   Customers Invoice Commercial Invoice Measurement List
+   Proforma Invoice Specification List
+
+
+
+                        【实训项目三         缮制商业发票】
+
+    根据下列资料缮制商业发票
+ISSUING BANK: TOKYO BANK LTD., TOKYO
+L/C NO.: XS65490
+DATE OF ISSUE: 160315
+APPLICANT: SAKA INTERNATIONAL FOOD CO.
+            26 TORIMI-CHO NISHI - PU, TOKYO 546, JAPAN
+BENEFICIARY: GUANGZHOU DAHUA IMP. AND EXP. CO., LTD.
+              331 TIANHE ROAD, GUANGZHOU, CHINA
+LOADING IN CHARGE: HUANGPU, CHINA
+FOR TRANSPORTION TO: TOKYO, JAPAN
+
+
+                                      43
+                         外贸单证实务
+
+
+DESCRIPTION OF GOODS:
+               20M/T FRESH BAMBOO SHOOTS AT CIF TOKYO USD 1180.00 PER M/T AND
+       30 M/T FRESH ASPARAGUS AT CIF TOKYO USD1600.00 PER M/T AS PER
+       CONTRACT NO. ST5588
+DOCUMENTS REQUIRED:
+      +SIGNED COMMERCIAL INVOICE IN TRIPLICATE DATED THE SAME DATE AS THAT
+      OF L/C ISSUING DATE AND CERTIFY THAT THE GOODS ARE CHINESE ORIGIN.
+      INDICATING S/C NO. AND L/C NO.
+……….
+
+
+附加信息：
+        SHIPPING MARKS: N/M
+        发票号：ABC123
+        有权签字人：张丹
+
+
+                                      COMMERCIAL              INVOICE
+
+
+To:                                                       Date:
+
+                                                          Invoice No.：
+
+                                                          Contract No.：
+
+                                                        Letter of Credit No.：
+      From:        To:                      Term of Payment:
+
+ Marks & Numbers           Quantities and Descriptions                           Unit Price                       Amount
+
+
+SAY TOTAL:
+
+
+
+                                                                  -----------------------------------------------------------------------
+
+
+
+                           【实训项目四                             缮制装箱单】
+    根据下列资料缮制装箱单：
+ISSUING BANK: THE HONGKONG BANKING CORPORATION, HONGKONG
+L/C NO.: 6699
+APPLICANT: HONGKONG XYZ COMPANY
+              NO. 602 BUILDING BROAD STONE STREET, HONGKONG, CHINA
+BENEFICIARY: GUANGZHOU DAGUA IMP. AND EXP. CO., LTD.
+               331 TIANHE ROAD, GUANGZHOU, CHINA
+DESCRIPTION OF GOODS:
+
+                                                         44
+                                                                   第三章           备货相关单证
+
+
+(1) 160PCS LADIES’ JACKETS STYTLE NO. 70019 PO NO. D42067 AT USD31.00 EACH
+    25 CARTONS, NET WEIGHT 150KGS, GROSS WEIGHT 230KGS, MEASUREMENT 1.500CBM
+(2) 320PCS LADIES’ JACKETS STYTLE NO. 70016 PO NO. D42067 AT USD30.00 EACH
+    50 CARTONS, NET WEIGHT 300KGS, GROSS WEIGHT 420KGS, MEASUREMENT 3.000CBM
+(3) 320PCS LADIES’ JACKETS STYTLE NO. 70094 PO NO. D42067 AT USD32.50 EACH
+    50 CARTONS, NET WEIGHT 300KGS, GROSS WEIGHT 420KGS SHANGHAI CHINA,
+    MEASUREMENT 3.000CBM
+INVOICE NO. AND DATE: TS4233; 20160201
+PACKING: IN SEAWORTHY CARTONS
+SHIPPING MARK: XYZ/HONGKONG/TS4233/1-UP
+DOCUMENTS REQUIRED:
+      +THREE COPIES OF ORIGINAL PACKING LIST
+      +THREE COPIES OF ORIGINAL COMMERCIAL INVOICE
+      +COPY FORMA CERTIFICATE OF CHINESE ORIGIN
+                                                     PACKING LIST
+To:                                                                               Invoice No.:
+                                                                                  Invoice Date:
+                                                                                  S/C No.:
+                                                                                  S/C Date:
+From:                                                        To:
+Letter of Credit No.:                                        Date of Shipment:
+
+
+ Marks and              Number and Kind of Package
+                                                       Quantity      Package          G.W.        N.W.   Meas.
+ Numbers                   Description of Goods
+
+
+
+
+TOTAL:
+SAY TOTAL:
+
+
+
+
+                                                           45
+

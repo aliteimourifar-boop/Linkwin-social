@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+<script>
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+</script>
+
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<title>CFR &amp; CIF Incoterms® 2020 explained: Key differences</title><link rel="preload" href="https://academy.iccwbo.org/wp-content/uploads/2024/08/logo.svg" as="image" fetchpriority="high"><link rel="preload" href="https://academy.iccwbo.org/wp-content/uploads/2024/08/incoterms-cfr-or-cif.jpg" as="image" imagesrcset="https://academy.iccwbo.org/wp-content/uploads/2024/08/incoterms-cfr-or-cif.jpg.webp 1000w, https://academy.iccwbo.org/wp-content/uploads/2024/08/incoterms-cfr-or-cif-300x168.jpg.webp 300w, https://academy.iccwbo.org/wp-content/uploads/2024/08/incoterms-cfr-or-cif-768x431.jpg.webp 768w" imagesizes="(max-width: 1000px) 100vw, 1000px" fetchpriority="high"><link rel="preload" href="https://academy.iccwbo.org/wp-content/uploads/2024/11/Incoterms-v2.jpg" as="image" imagesrcset="https://academy.iccwbo.org/wp-content/uploads/2024/11/Incoterms-v2.jpg.webp" fetchpriority="high"><link rel="preload" href="https://academy.iccwbo.org/wp-content/cache/perfmatters/academy.iccwbo.org/css/article.used.css?ver=1792580567" as="style" /><link rel="stylesheet" id="perfmatters-used-css" href="https://academy.iccwbo.org/wp-content/cache/perfmatters/academy.iccwbo.org/css/article.used.css?ver=1792580567" media="all" />
+<link rel='preconnect' href='//js.hs-scripts.com' >
+<link rel='preconnect' href='//www.googletagmanager.com' >
+<link rel='preconnect' href='//static.hotjar.com' >
+<link rel='preconnect' href='//static.hotjar.com' >
+<link rel='preconnect' href='//snap.licdn.com' >
+<meta name="dc.title" content="CFR &amp; CIF Incoterms® 2020 explained: Key differences">
+<meta name="dc.description" content="CFR and CIF under Incoterms® 2020 both apply to sea shipments — the difference is insurance. CIF requires it; CFR does not.">
+<meta name="dc.relation" content="https://academy.iccwbo.org/incoterms/article/incoterms-2020-cfr-or-cif/">
+<meta name="dc.source" content="https://academy.iccwbo.org/">
+<meta name="dc.language" content="en_US">
+<meta name="description" content="CFR and CIF under Incoterms® 2020 both apply to sea shipments — the difference is insurance. CIF requires it; CFR does not.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://academy.iccwbo.org/incoterms/article/incoterms-2020-cfr-or-cif/">
+<meta property="og:url" content="https://academy.iccwbo.org/incoterms/article/incoterms-2020-cfr-or-cif/">
+<meta property="og:site_name" content="ICC Academy - Learn online with the International Chamber of Commerce">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CFR &amp; CIF Incoterms® 2020 explained: Key differences">
+<meta property="og:description" content="CFR and CIF under Incoterms® 2020 both apply to sea shipments — the difference is insurance. CIF requires it; CFR does not.">
+<meta property="og:image" content="https://academy.iccwbo.org/wp-content/uploads/2024/08/incoterms-cfr-or-cif.jpg">
+<meta property="og:image:secure_url" content="https://academy.iccwbo.org/wp-content/uploads/2024/08/incoterms-cfr-or-cif.jpg">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="561">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@TheICCAcademy">
+<meta name="twitter:creator" content="@TheICCAcademy">
+<meta name="twitter:title" content="CFR &amp; CIF Incoterms® 2020 explained: Key differences">
+<meta name="twitter:description" content="CFR and CIF under Incoterms® 2020 both apply to sea shipments — the difference is insurance. CIF requires it; CFR does not.">
+<meta name="twitter:image" content="https://academy.iccwbo.org/wp-content/uploads/2024/08/incoterms-cfr-or-cif.jpg">
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Breadcrumb","@type":"BreadcrumbList","@id":"https://academy.iccwbo.org/incoterms/article/incoterms-2020-cfr-or-cif/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"WebPage","@id":"https://academy.iccwbo.org","url":"https://academy.iccwbo.org","name":"Home"}},{"@type":"ListItem","position":2,"item":{"@type":"WebPage","@id":"https://academy.iccwbo.org/incoterms/article/incoterms-2020-cfr-or-cif/","url":"https://academy.iccwbo.org/incoterms/article/incoterms-2020-cfr-or-cif/","name":"CFR \u0026 CIF Incoterms® 2020 explained: Key differences "}}]}</script>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://academy.iccwbo.org/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://academy.iccwbo.org/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id="wp-block-columns-inline-css">
+.wp-block-columns{box-sizing:border-box;display:flex;flex-wrap:wrap!important}@media (min-width:782px){.wp-block-columns{flex-wrap:nowrap!important}}.wp-block-columns{align-items:normal!important}.wp-block-columns.are-vertically-aligned-top{align-items:flex-start}.wp-block-columns.are-vertically-aligned-center{align-items:center}.wp-block-columns.are-vertically-aligned-bottom{align-items:flex-end}@media (max-width:781px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:100%!important}}@media (min-width:782px){.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns:not(.is-not-stacked-on-mobile)>.wp-block-column[style*=flex-basis]{flex-grow:0}}.wp-block-columns.is-not-stacked-on-mobile{flex-wrap:nowrap!important}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column{flex-basis:0;flex-grow:1}.wp-block-columns.is-not-stacked-on-mobile>.wp-block-column[style*=flex-basis]{flex-grow:0}:where(.wp-block-columns){margin-bottom:1.75em}:where(.wp-block-columns.has-background){padding:1.25em 2.375em}.wp-block-column{flex-grow:1;min-width:0;overflow-wrap:break-word;word-break:break-word}.wp-block-column.is-vertically-aligned-top{align-self:flex-start}.wp-block-column.is-vertically-aligned-center{align-self:center}.wp-block-column.is-vertically-aligned-bottom{align-self:flex-end}.wp-block-column.is-vertically-aligned-stretch{align-self:stretch}.wp-block-column.is-vertically-aligned-bottom,.wp-block-column.is-vertically-aligned-center,.wp-block-column.is-vertically-aligned-top{width:100%}
+/*# sourceURL=https://academy.iccwbo.org/wp-includes/blocks/columns/style.min.css */
+</style>
+<style id="wp-block-quote-inline-css">
+.wp-block-quote{box-sizing:border-box;overflow-wrap:break-word}.wp-block-quote.is-large:where(:not(.is-style-plain)),.wp-block-quote.is-style-large:where(:not(.is-style-plain)){margin-bottom:1em;padding:0 1em}.wp-block-quote.is-large:where(:not(.is-style-plain)) p,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) p{font-size:1.5em;font-style:italic;line-height:1.6}.wp-block-quote.is-large:where(:not(.is-style-plain)) cite,.wp-block-quote.is-large:where(:not(.is-style-plain)) footer,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) cite,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) footer{font-size:1.125em;text-align:right}.wp-block-quote>cite{display:block}
+/*# sourceURL=https://academy.iccwbo.org/wp-includes/blocks/quote/style.min.css */
+</style>
+<style id="wp-block-separator-inline-css">
+@charset "UTF-8";.wp-block-separator{border:none;border-top:2px solid}:root :where(.wp-block-separator.is-style-dots){height:auto;line-height:1;text-align:center}:root :where(.wp-block-separator.is-style-dots):before{color:currentColor;content:"···";font-family:serif;font-size:1.5em;letter-spacing:2em;padding-left:2em}.wp-block-separator.is-style-dots{background:none!important;border:none!important}
+/*# sourceURL=https://academy.iccwbo.org/wp-includes/blocks/separator/style.min.css */
+</style>
+
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<link rel="stylesheet" id="style-css" href="https://academy.iccwbo.org/wp-content/cache/perfmatters/academy.iccwbo.org/minify/9f70a8d1cf93.style.min.css?ver=3.5.3" media="print" onload="this.media='all';this.onload=null;">
+<link rel="stylesheet" id="main-css" href="https://academy.iccwbo.org/wp-content/themes/cb-icc-academy/build/main.css?ver=1794922682" media="print" onload="this.media='all';this.onload=null;">
+<link rel="stylesheet" id="ubermenu-css" href="https://academy.iccwbo.org/wp-content/plugins/ubermenu/pro/assets/css/ubermenu.min.css?ver=3.8.5" media="print" onload="this.media='all';this.onload=null;">
+<script id="jquery-core-js" src="https://academy.iccwbo.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<meta name="generator" content="Site Kit by Google 1.193.0" /><!-- Stream WordPress user activity plugin v4.5.1 -->
+<style id="ubermenu-custom-generated-css">
+/** UberMenu Responsive Styles (Breakpoint Setting) **/
+@media screen and (min-width: 992px){
+  .ubermenu{ display:block !important; } .ubermenu-responsive .ubermenu-item.ubermenu-hide-desktop{ display:none !important; } .ubermenu-responsive.ubermenu-retractors-responsive .ubermenu-retractor-mobile{ display:none; }  /* Top level items full height */ .ubermenu.ubermenu-horizontal.ubermenu-items-vstretch .ubermenu-nav{   display:flex;   align-items:stretch; } .ubermenu.ubermenu-horizontal.ubermenu-items-vstretch .ubermenu-item.ubermenu-item-level-0{   display:flex;   flex-direction:column; } .ubermenu.ubermenu-horizontal.ubermenu-items-vstretch .ubermenu-item.ubermenu-item-level-0 > .ubermenu-target{   flex:1;   display:flex;   align-items:center; flex-wrap:wrap; } .ubermenu.ubermenu-horizontal.ubermenu-items-vstretch .ubermenu-item.ubermenu-item-level-0 > .ubermenu-target > .ubermenu-target-divider{ position:static; flex-basis:100%; } .ubermenu.ubermenu-horizontal.ubermenu-items-vstretch .ubermenu-item.ubermenu-item-level-0 > .ubermenu-target.ubermenu-item-layout-image_left > .ubermenu-target-text{ padding-left:1em; } .ubermenu.ubermenu-horizontal.ubermenu-items-vstretch .ubermenu-item.ubermenu-item-level-0 > .ubermenu-target.ubermenu-item-layout-image_right > .ubermenu-target-text{ padding-right:1em; } .ubermenu.ubermenu-horizontal.ubermenu-items-vstretch .ubermenu-item.ubermenu-item-level-0 > .ubermenu-target.ubermenu-item-layout-image_above, .ubermenu.ubermenu-horizontal.ubermenu-items-vstretch .ubermenu-item.ubermenu-item-level-0 > .ubermenu-target.ubermenu-item-layout-image_below{ flex-direction:column; } .ubermenu.ubermenu-horizontal.ubermenu-items-vstretch .ubermenu-item.ubermenu-item-level-0 > .ubermenu-submenu-drop{   top:100%; } .ubermenu.ubermenu-horizontal.ubermenu-items-vstretch .ubermenu-item-level-0:not(.ubermenu-align-right) + .ubermenu-item.ubermenu-align-right{ margin-left:auto; } .ubermenu.ubermenu-horizontal.ubermenu-items-vstretch .ubermenu-item.ubermenu-item-level-0 > .ubermenu-target.ubermenu-content-align-left{   justify-content:flex-start; } .ubermenu.ubermenu-horizontal.ubermenu-items-vstretch .ubermenu-item.ubermenu-item-level-0 > .ubermenu-target.ubermenu-content-align-center{   justify-content:center; } .ubermenu.ubermenu-horizontal.ubermenu-items-vstretch .ubermenu-item.ubermenu-item-level-0 > .ubermenu-target.ubermenu-content-align-right{   justify-content:flex-end; }  /* Force current submenu always open but below others */ .ubermenu-force-current-submenu .ubermenu-item-level-0.ubermenu-current-menu-item > .ubermenu-submenu-drop, .ubermenu-force-current-submenu .ubermenu-item-level-0.ubermenu-current-menu-ancestor > .ubermenu-submenu-drop {     display: block!important;     opacity: 1!important;     visibility: visible!important;     margin: 0!important;     top: auto!important;     height: auto;     z-index:19; }   /* Invert Horizontal menu to make subs go up */ .ubermenu-invert.ubermenu-horizontal .ubermenu-item-level-0 > .ubermenu-submenu-drop, .ubermenu-invert.ubermenu-horizontal.ubermenu-items-vstretch .ubermenu-item.ubermenu-item-level-0>.ubermenu-submenu-drop{  top:auto;  bottom:100%; } .ubermenu-invert.ubermenu-horizontal.ubermenu-sub-indicators .ubermenu-item-level-0.ubermenu-has-submenu-drop > .ubermenu-target > .ubermenu-sub-indicator{ transform:rotate(180deg); } /* Make second level flyouts fly up */ .ubermenu-invert.ubermenu-horizontal .ubermenu-submenu .ubermenu-item.ubermenu-active > .ubermenu-submenu-type-flyout{     top:auto;     bottom:0; } /* Clip the submenus properly when inverted */ .ubermenu-invert.ubermenu-horizontal .ubermenu-item-level-0 > .ubermenu-submenu-drop{     clip: rect(-5000px,5000px,auto,-5000px); }    /* Invert Vertical menu to make subs go left */ .ubermenu-invert.ubermenu-vertical .ubermenu-item-level-0 > .ubermenu-submenu-drop{   right:100%;   left:auto; } .ubermenu-invert.ubermenu-vertical.ubermenu-sub-indicators .ubermenu-item-level-0.ubermenu-item-has-children > .ubermenu-target > .ubermenu-sub-indicator{   right:auto;   left:10px; transform:rotate(90deg); } .ubermenu-vertical.ubermenu-invert .ubermenu-item > .ubermenu-submenu-drop {   clip: rect(-5000px,5000px,5000px,-5000px); } /* Vertical Flyout > Flyout */ .ubermenu-vertical.ubermenu-invert.ubermenu-sub-indicators .ubermenu-has-submenu-drop > .ubermenu-target{   padding-left:25px; } .ubermenu-vertical.ubermenu-invert .ubermenu-item > .ubermenu-target > .ubermenu-sub-indicator {   right:auto;   left:10px;   transform:rotate(90deg); } .ubermenu-vertical.ubermenu-invert .ubermenu-item > .ubermenu-submenu-drop.ubermenu-submenu-type-flyout, .ubermenu-vertical.ubermenu-invert .ubermenu-submenu-type-flyout > .ubermenu-item > .ubermenu-submenu-drop {   right: 100%;   left: auto; }  .ubermenu-responsive-toggle{ display:none; }
+}
+@media screen and (max-width: 991px){
+   .ubermenu-responsive-toggle, .ubermenu-sticky-toggle-wrapper { display: block; }  .ubermenu-responsive{ width:100%; max-height:600px; visibility:visible; overflow:visible;  -webkit-transition:max-height 1s ease-in; transition:max-height .3s ease-in; } .ubermenu-responsive.ubermenu-mobile-accordion:not(.ubermenu-mobile-modal):not(.ubermenu-in-transition):not(.ubermenu-responsive-collapse){ max-height:none; } .ubermenu-responsive.ubermenu-items-align-center{   text-align:left; } .ubermenu-responsive.ubermenu{ margin:0; } .ubermenu-responsive.ubermenu .ubermenu-nav{ display:block; }  .ubermenu-responsive.ubermenu-responsive-nocollapse, .ubermenu-repsonsive.ubermenu-no-transitions{ display:block; max-height:none; }  .ubermenu-responsive.ubermenu-responsive-collapse{ max-height:none; visibility:visible; overflow:visible; } .ubermenu-responsive.ubermenu-responsive-collapse{ max-height:0; overflow:hidden !important; visibility:hidden; } .ubermenu-responsive.ubermenu-in-transition, .ubermenu-responsive.ubermenu-in-transition .ubermenu-nav{ overflow:hidden !important; visibility:visible; } .ubermenu-responsive.ubermenu-responsive-collapse:not(.ubermenu-in-transition){ border-top-width:0; border-bottom-width:0; } .ubermenu-responsive.ubermenu-responsive-collapse .ubermenu-item .ubermenu-submenu{ display:none; }  .ubermenu-responsive .ubermenu-item-level-0{ width:50%; } .ubermenu-responsive.ubermenu-responsive-single-column .ubermenu-item-level-0{ float:none; clear:both; width:100%; } .ubermenu-responsive .ubermenu-item.ubermenu-item-level-0 > .ubermenu-target{ border:none; box-shadow:none; } .ubermenu-responsive .ubermenu-item.ubermenu-has-submenu-flyout{ position:static; } .ubermenu-responsive.ubermenu-sub-indicators .ubermenu-submenu-type-flyout .ubermenu-has-submenu-drop > .ubermenu-target > .ubermenu-sub-indicator{ transform:rotate(0); right:10px; left:auto; } .ubermenu-responsive .ubermenu-nav .ubermenu-item .ubermenu-submenu.ubermenu-submenu-drop{ width:100%; min-width:100%; max-width:100%; top:auto; left:0 !important; } .ubermenu-responsive.ubermenu-has-border .ubermenu-nav .ubermenu-item .ubermenu-submenu.ubermenu-submenu-drop{ left: -1px !important; /* For borders */ } .ubermenu-responsive .ubermenu-submenu.ubermenu-submenu-type-mega > .ubermenu-item.ubermenu-column{ min-height:0; border-left:none;  float:left; /* override left/center/right content alignment */ display:block; } .ubermenu-responsive .ubermenu-item.ubermenu-active > .ubermenu-submenu.ubermenu-submenu-type-mega{     max-height:none;     height:auto;/*prevent overflow scrolling since android is still finicky*/     overflow:visible; } .ubermenu-responsive.ubermenu-transition-slide .ubermenu-item.ubermenu-in-transition > .ubermenu-submenu-drop{ max-height:1000px; /* because of slide transition */ } .ubermenu .ubermenu-submenu-type-flyout .ubermenu-submenu-type-mega{ min-height:0; } .ubermenu.ubermenu-responsive .ubermenu-column, .ubermenu.ubermenu-responsive .ubermenu-column-auto{ min-width:50%; } .ubermenu.ubermenu-responsive .ubermenu-autoclear > .ubermenu-column{ clear:none; } .ubermenu.ubermenu-responsive .ubermenu-column:nth-of-type(2n+1){ clear:both; } .ubermenu.ubermenu-responsive .ubermenu-submenu-retractor-top:not(.ubermenu-submenu-retractor-top-2) .ubermenu-column:nth-of-type(2n+1){ clear:none; } .ubermenu.ubermenu-responsive .ubermenu-submenu-retractor-top:not(.ubermenu-submenu-retractor-top-2) .ubermenu-column:nth-of-type(2n+2){ clear:both; }  .ubermenu-responsive-single-column-subs .ubermenu-submenu .ubermenu-item { float: none; clear: both; width: 100%; min-width: 100%; }  /* Submenu footer content */ .ubermenu .ubermenu-submenu-footer{     position:relative; clear:both;     bottom:auto;     right:auto; }   .ubermenu.ubermenu-responsive .ubermenu-tabs, .ubermenu.ubermenu-responsive .ubermenu-tabs-group, .ubermenu.ubermenu-responsive .ubermenu-tab, .ubermenu.ubermenu-responsive .ubermenu-tab-content-panel{ /** TABS SHOULD BE 100%  ACCORDION */ width:100%; min-width:100%; max-width:100%; left:0; } .ubermenu.ubermenu-responsive .ubermenu-tabs, .ubermenu.ubermenu-responsive .ubermenu-tab-content-panel{ min-height:0 !important;/* Override Inline Style from JS */ } .ubermenu.ubermenu-responsive .ubermenu-tabs{ z-index:15; } .ubermenu.ubermenu-responsive .ubermenu-tab-content-panel{ z-index:20; } /* Tab Layering */ .ubermenu-responsive .ubermenu-tab{ position:relative; } .ubermenu-responsive .ubermenu-tab.ubermenu-active{ position:relative; z-index:20; } .ubermenu-responsive .ubermenu-tab > .ubermenu-target{ border-width:0 0 1px 0; } .ubermenu-responsive.ubermenu-sub-indicators .ubermenu-tabs > .ubermenu-tabs-group > .ubermenu-tab.ubermenu-has-submenu-drop > .ubermenu-target > .ubermenu-sub-indicator{ transform:rotate(0); right:10px; left:auto; }  .ubermenu-responsive .ubermenu-tabs > .ubermenu-tabs-group > .ubermenu-tab > .ubermenu-tab-content-panel{ top:auto; border-width:1px; } .ubermenu-responsive .ubermenu-tab-layout-bottom > .ubermenu-tabs-group{ /*position:relative;*/ }   .ubermenu-reponsive .ubermenu-item-level-0 > .ubermenu-submenu-type-stack{ /* Top Level Stack Columns */ position:relative; }  .ubermenu-responsive .ubermenu-submenu-type-stack .ubermenu-column, .ubermenu-responsive .ubermenu-submenu-type-stack .ubermenu-column-auto{ /* Stack Columns */ width:100%; max-width:100%; }   .ubermenu-responsive .ubermenu-item-mini{ /* Mini items */ min-width:0; width:auto; float:left; clear:none !important; } .ubermenu-responsive .ubermenu-item.ubermenu-item-mini > a.ubermenu-target{ padding-left:20px; padding-right:20px; }   .ubermenu-responsive .ubermenu-item.ubermenu-hide-mobile{ /* Hiding items */ display:none !important; }  .ubermenu-responsive.ubermenu-hide-bkgs .ubermenu-submenu.ubermenu-submenu-bkg-img{ /** Hide Background Images in Submenu */ background-image:none; } .ubermenu.ubermenu-responsive .ubermenu-item-level-0.ubermenu-item-mini{ min-width:0; width:auto; } .ubermenu-vertical .ubermenu-item.ubermenu-item-level-0{ width:100%; } .ubermenu-vertical.ubermenu-sub-indicators .ubermenu-item-level-0.ubermenu-item-has-children > .ubermenu-target > .ubermenu-sub-indicator{ right:10px; left:auto; transform:rotate(0); } .ubermenu-vertical .ubermenu-item.ubermenu-item-level-0.ubermenu-relative.ubermenu-active > .ubermenu-submenu-drop.ubermenu-submenu-align-vertical_parent_item{     top:auto; }   .ubermenu.ubermenu-responsive .ubermenu-tabs{     position:static; } /* Tabs on Mobile with mouse (but not click) - leave space to hover off */ .ubermenu:not(.ubermenu-is-mobile):not(.ubermenu-submenu-indicator-closes) .ubermenu-submenu .ubermenu-tab[data-ubermenu-trigger="mouseover"] .ubermenu-tab-content-panel, .ubermenu:not(.ubermenu-is-mobile):not(.ubermenu-submenu-indicator-closes) .ubermenu-submenu .ubermenu-tab[data-ubermenu-trigger="hover_intent"] .ubermenu-tab-content-panel{     margin-left:6%; width:94%; min-width:94%; }  /* Sub indicator close visibility */ .ubermenu.ubermenu-submenu-indicator-closes .ubermenu-active > .ubermenu-target > .ubermenu-sub-indicator-close{ display:block; display: flex; align-items: center; justify-content: center; } .ubermenu.ubermenu-submenu-indicator-closes .ubermenu-active > .ubermenu-target > .ubermenu-sub-indicator{ display:none; }  .ubermenu .ubermenu-tabs .ubermenu-tab-content-panel{     box-shadow: 0 5px 10px rgba(0,0,0,.075); }  /* When submenus and items go full width, move items back to appropriate positioning */ .ubermenu .ubermenu-submenu-rtl {     direction: ltr; }   /* Fixed position mobile menu */ .ubermenu.ubermenu-mobile-modal{   position:fixed;   z-index:9999999; opacity:1;   top:0;   left:0;   width:100%;   width:100vw;   max-width:100%;   max-width:100vw; height:100%; height:calc(100vh - calc(100vh - 100%)); height:-webkit-fill-available; max-height:calc(100vh - calc(100vh - 100%)); max-height:-webkit-fill-available;   border:none; box-sizing:border-box;    display:flex;   flex-direction:column;   justify-content:flex-start; overflow-y:auto !important; /* for non-accordion mode */ overflow-x:hidden !important; overscroll-behavior: contain; transform:scale(1); transition-duration:.1s; transition-property: all; } .ubermenu.ubermenu-mobile-modal.ubermenu-mobile-accordion.ubermenu-interaction-press{ overflow-y:hidden !important; } .ubermenu.ubermenu-mobile-modal.ubermenu-responsive-collapse{ overflow:hidden !important; opacity:0; transform:scale(.9); visibility:hidden; } .ubermenu.ubermenu-mobile-modal .ubermenu-nav{   flex:1;   overflow-y:auto !important; overscroll-behavior: contain; } .ubermenu.ubermenu-mobile-modal .ubermenu-item-level-0{ margin:0; } .ubermenu.ubermenu-mobile-modal .ubermenu-mobile-close-button{ border:none; background:none; border-radius:0; padding:1em; color:inherit; display:inline-block; text-align:center; font-size:14px; } .ubermenu.ubermenu-mobile-modal .ubermenu-mobile-footer .ubermenu-mobile-close-button{ width: 100%; display: flex; align-items: center; justify-content: center; } .ubermenu.ubermenu-mobile-modal .ubermenu-mobile-footer .ubermenu-mobile-close-button .ubermenu-icon-essential, .ubermenu.ubermenu-mobile-modal .ubermenu-mobile-footer .ubermenu-mobile-close-button .fas.fa-times{ margin-right:.2em; }  /* Header/Footer Mobile content */ .ubermenu .ubermenu-mobile-header, .ubermenu .ubermenu-mobile-footer{ display:block; text-align:center; color:inherit; }  /* Accordion submenus mobile (single column tablet) */ .ubermenu.ubermenu-responsive-single-column.ubermenu-mobile-accordion.ubermenu-interaction-press .ubermenu-item > .ubermenu-submenu-drop, .ubermenu.ubermenu-responsive-single-column.ubermenu-mobile-accordion.ubermenu-interaction-press .ubermenu-tab > .ubermenu-tab-content-panel{ box-sizing:border-box; border-left:none; border-right:none; box-shadow:none; } .ubermenu.ubermenu-responsive-single-column.ubermenu-mobile-accordion.ubermenu-interaction-press .ubermenu-item.ubermenu-active > .ubermenu-submenu-drop, .ubermenu.ubermenu-responsive-single-column.ubermenu-mobile-accordion.ubermenu-interaction-press .ubermenu-tab.ubermenu-active > .ubermenu-tab-content-panel{   position:static; }   /* Accordion indented - remove borders and extra spacing from headers */ .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu.ubermenu-submenu-drop, .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu .ubermenu-item-header.ubermenu-has-submenu-stack > .ubermenu-target{   border:none; } .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu .ubermenu-item-header.ubermenu-has-submenu-stack > .ubermenu-submenu-type-stack{   padding-top:0; } /* Accordion dropdown indentation padding */ .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu-drop .ubermenu-submenu-drop .ubermenu-item > .ubermenu-target, .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu-drop .ubermenu-tab-content-panel .ubermenu-item > .ubermenu-target{   padding-left:calc( var(--ubermenu-accordion-indent) * 2 ); } .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu-drop .ubermenu-submenu-drop .ubermenu-submenu-drop .ubermenu-item > .ubermenu-target, .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu-drop .ubermenu-tab-content-panel .ubermenu-tab-content-panel .ubermenu-item > .ubermenu-target{   padding-left:calc( var(--ubermenu-accordion-indent) * 3 ); } .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu-drop .ubermenu-submenu-drop .ubermenu-submenu-drop .ubermenu-submenu-drop .ubermenu-item > .ubermenu-target, .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu-drop .ubermenu-tab-content-panel .ubermenu-tab-content-panel .ubermenu-tab-content-panel .ubermenu-item > .ubermenu-target{   padding-left:calc( var(--ubermenu-accordion-indent) * 4 ); } /* Reverse Accordion dropdown indentation padding */ .rtl .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu-drop .ubermenu-submenu-drop .ubermenu-item > .ubermenu-target, .rtl .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu-drop .ubermenu-tab-content-panel .ubermenu-item > .ubermenu-target{ padding-left:0;   padding-right:calc( var(--ubermenu-accordion-indent) * 2 ); } .rtl .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu-drop .ubermenu-submenu-drop .ubermenu-submenu-drop .ubermenu-item > .ubermenu-target, .rtl .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu-drop .ubermenu-tab-content-panel .ubermenu-tab-content-panel .ubermenu-item > .ubermenu-target{ padding-left:0; padding-right:calc( var(--ubermenu-accordion-indent) * 3 ); } .rtl .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu-drop .ubermenu-submenu-drop .ubermenu-submenu-drop .ubermenu-submenu-drop .ubermenu-item > .ubermenu-target, .rtl .ubermenu.ubermenu-mobile-accordion-indent .ubermenu-submenu-drop .ubermenu-tab-content-panel .ubermenu-tab-content-panel .ubermenu-tab-content-panel .ubermenu-item > .ubermenu-target{ padding-left:0; padding-right:calc( var(--ubermenu-accordion-indent) * 4 ); }  .ubermenu-responsive-toggle{ display:block; }
+}
+@media screen and (max-width: 480px){
+  .ubermenu.ubermenu-responsive .ubermenu-item-level-0{ width:100%; } .ubermenu.ubermenu-responsive .ubermenu-column, .ubermenu.ubermenu-responsive .ubermenu-column-auto{ min-width:100%; } .ubermenu .ubermenu-autocolumn:not(:first-child), .ubermenu .ubermenu-autocolumn:not(:first-child) .ubermenu-submenu-type-stack{     padding-top:0; } .ubermenu .ubermenu-autocolumn:not(:last-child), .ubermenu .ubermenu-autocolumn:not(:last-child) .ubermenu-submenu-type-stack{     padding-bottom:0; } .ubermenu .ubermenu-autocolumn > .ubermenu-submenu-type-stack > .ubermenu-item-normal:first-child{     margin-top:0; }     /* Accordion submenus mobile */ .ubermenu.ubermenu-responsive.ubermenu-mobile-accordion.ubermenu-interaction-press .ubermenu-item > .ubermenu-submenu-drop, .ubermenu.ubermenu-responsive.ubermenu-mobile-accordion.ubermenu-interaction-press .ubermenu-tab > .ubermenu-tab-content-panel{     box-shadow:none; box-sizing:border-box; border-left:none; border-right:none; } .ubermenu.ubermenu-responsive.ubermenu-mobile-accordion.ubermenu-interaction-press .ubermenu-item.ubermenu-active > .ubermenu-submenu-drop, .ubermenu.ubermenu-responsive.ubermenu-mobile-accordion.ubermenu-interaction-press .ubermenu-tab.ubermenu-active > .ubermenu-tab-content-panel{     position:static; } 
+}
+
+
+/** UberMenu Custom Menu Styles (Customizer) **/
+/* main */
+ .ubermenu-main.ubermenu-transition-fade .ubermenu-item .ubermenu-submenu-drop { margin-top:0; }
+
+
+/* Status: Loaded from Transient */
+
+</style>    <script>function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script"); o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0, o.onload=function(){window.trackingFunctions.onLoad({appId:"69f19c8a65afad000dd63b0c"})}, document.head.appendChild(o)}initApollo();</script>
+
+<!-- Google Tag Manager snippet added by Site Kit -->
+<script>
+			( function( w, d, s, l, i ) {
+				w[l] = w[l] || [];
+				w[l].push( {'gtm.start': new Date().getTime(), event: 'gtm.js'} );
+				var f = d.getElementsByTagName( s )[0],
+					j = d.createElement( s ), dl = l != 'dataLayer' ? '&l=' + l : '';
+				j.async = true;
+				j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+				f.parentNode.insertBefore( j, f );
+			} )( window, document, 'script', 'dataLayer', 'GTM-WVWSHWG' );
+			
+</script>
+
+<!-- End Google Tag Manager snippet added by Site Kit -->
+<style>.breadcrumb {list-style:none;margin:0;padding-inline-start:0;}.breadcrumb li {margin:0;display:inline-block;position:relative;}.breadcrumb li::after{content:' - ';margin-left:5px;margin-right:5px;}.breadcrumb li:last-child::after{display:none}</style><style id="wp-custom-css">
+.bg-blue-override {background-color:#007dff;}
+.section-fulltxt.bg-blue-override {}
+.bg-blue-override .force-white {color:#fff;}
+.bg-white-override {background-color:#fff;}
+.section-headshot-wrapper img {border-radius:50%;max-width:450px;height:auto;width:100%;}
+.bg-blue-override .btn.btn-outline {border-color:#fff;color:#fff;}
+.bg-blue-override .btn.btn-outline:after {background:#fff;}
+.bg-royal {background-color:#007dff;}
+
+
+#wpfront-notification-bar{
+	background:#007dff;width:100%;}
+
+#wpfront-notification-bar table {margin:auto;}
+
+#wpfront-notification-bar .wpfront-message strong {color:#fff;}
+
+.icc-notification-bar {
+  padding: 10px 24px;
+}
+
+.icc-notification-bar div.wpfront-message {
+  padding: 0
+}
+
+.icc-notification-bar strong {
+  display: inline-block;
+  margin-right: 2rem;
+  color: #ffffff;
+}
+
+.add-to-calendar::part(atcb-button), .wpfront-button {
+  background-color: #fff;
+  color: #007dff;
+  padding: 18px 58px;
+  box-shadow: none;
+  border: 0;
+  border-radius: 0;
+  margin: 0;
+  font-weight: 400;
+}
+
+.add-to-calendar::part(atcb-button:hover), .wpfront-button:hover {
+  box-shadow: none;
+  border: 0;
+}
+
+.wpfront-button {
+  color: #fff !important;
+    padding: 21px 58px !important;
+    box-shadow: none !important;
+    border: 0;
+    border-radius: 0 !important;
+    margin: 0;
+    font-weight: 400 !important;
+    background: #ff5869 !important;
+    font-size: 18px !important;
+    text-shadow: none !important;
+}
+
+@media (max-width:575px) {
+	.hs-cta-embed__loaded,
+	.hs-cta-embed__loaded iframe {
+			height: 210px!important;
+	}
+}
+
+.section-management h2 {
+	display: none;
+}
+
+.section-sticky-menu.bg-white {
+	--bs-bg-opacity: 1;
+	--bs-white-rgb: 255,255,255;
+	background: #fff;	
+}
+</style>
+<style>.perfmatters-lazy-video{position:relative;width:100%;max-width:100%;height:0;padding-bottom:56.23%;overflow:hidden}.perfmatters-lazy-video img{position:absolute;top:0;right:0;bottom:0;left:0;display:block;width:100%;height:100%;max-width:none;margin:0;object-fit:cover;object-position:center;border:none;cursor:pointer;transition:.5s all;-webkit-transition:.5s all;-moz-transition:.5s all}.perfmatters-lazy-video img:hover{-webkit-filter:brightness(75%)}.perfmatters-lazy-video .play{position:absolute;top:50%;left:50%;right:auto;width:68px;height:48px;margin-left:-34px;margin-top:-24px;background:url(https://academy.iccwbo.org/wp-content/plugins/perfmatters/img/youtube.svg) no-repeat;background-position:center;background-size:cover;pointer-events:none;filter:grayscale(1)}.perfmatters-lazy-video:hover .play,.perfmatters-lazy-video:focus-visible .play{filter:grayscale(0)}.perfmatters-lazy-video iframe{position:absolute;top:0;left:0;width:100%;height:100%;z-index:99}</style>	<link rel="icon" type="image/png" href="https://academy.iccwbo.org/wp-content/themes/cb-icc-academy/assets/images/favicons/favicon-96x96.png" sizes="96x96" />
+	<link rel="icon" type="image/svg+xml" href="https://academy.iccwbo.org/wp-content/themes/cb-icc-academy/assets/images/favicons/favicon.svg" />
+	<link rel="shortcut icon" href="https://academy.iccwbo.org/wp-content/themes/cb-icc-academy/assets/images/favicons/favicon.ico" />
+	<link rel="apple-touch-icon" sizes="180x180" href="https://academy.iccwbo.org/wp-content/themes/cb-icc-academy/assets/images/favicons/apple-touch-icon.png" />
+	<link rel="manifest" href="https://academy.iccwbo.org/wp-content/themes/cb-icc-academy/assets/images/favicons/site.webmanifest" />
+	<link rel="stylesheet" id="blocks-css-css" href="https://academy.iccwbo.org/wp-content/cache/perfmatters/academy.iccwbo.org/minify/b12e77e4b361.blocks.min.css?ver=7.1.5" media="print" onload="this.media='all';this.onload=null;">
+<link rel="stylesheet" id="gravity_forms_theme_reset-css" href="https://academy.iccwbo.org/wp-content/plugins/gravityforms/assets/css/dist/gravity-forms-theme-reset.min.css?ver=3.2.3.1" media="print" onload="this.media='all';this.onload=null;">
+<link rel="stylesheet" id="gravity_forms_theme_foundation-css" href="https://academy.iccwbo.org/wp-content/plugins/gravityforms/assets/css/dist/gravity-forms-theme-foundation.min.css?ver=3.2.3.1" media="print" onload="this.media='all';this.onload=null;">
+<link rel="stylesheet" id="gravity_forms_theme_framework-css" href="https://academy.iccwbo.org/wp-content/plugins/gravityforms/assets/css/dist/gravity-forms-theme-framework.min.css?ver=3.2.3.1" media="print" onload="this.media='all';this.onload=null;">
+<link rel="stylesheet" id="gravity_forms_orbital_theme-css" href="https://academy.iccwbo.org/wp-content/plugins/gravityforms/assets/css/dist/gravity-forms-orbital-theme.min.css?ver=3.2.3.1" media="print" onload="this.media='all';this.onload=null;">
+<style id="core-block-supports-inline-css">
+.wp-container-core-columns-is-layout-8f761849{flex-wrap:nowrap;}.wp-elements-1 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-elements-2 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-3 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-4 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-5 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-elements-6 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-7 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-8 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-9 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-10 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-11 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-12 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-13 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-elements-14 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-15 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-16 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-elements-17 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-18 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-19 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-elements-20 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-21 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-22 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-23 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-elements-24 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-25 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-26 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-27 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-28 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-29 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-30 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-31 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-elements-32 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-33 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-34 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--black);}.wp-elements-35 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-36 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-37 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-elements-38 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-39 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-40 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-elements-41 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-42 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-43 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-elements-44 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-45 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-elements-46 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-47 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-48 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-elements-49 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-50 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-51 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-52 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-elements-53 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-54 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-55 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-elements-56 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-57 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-58 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-elements-59 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-60 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-61 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-elements-62 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-63 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-elements-64 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-65 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-66 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-elements-67 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-68 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-69 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-70 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--white);}.wp-elements-71 a:where(:not(.wp-element-button)){color:#007dff;}.wp-elements-72 a:where(:not(.wp-element-button)){color:#007dff;}
+/*# sourceURL=core-block-supports-inline-css */
+</style>
+<link rel="stylesheet" id="shared-counts-css" href="https://academy.iccwbo.org/wp-content/plugins/shared-counts/assets/css/shared-counts.min.css?ver=1.5.0" media="print" onload="this.media='all';this.onload=null;">
+
+</head>
+
+
+<body class="wp-singular article-template-default single single-article postid-2505 wp-theme-cb-icc-academy page-incoterms-2020-cfr-or-cif page-parent-incoterms-2020-cfr-or-cif">
+
+		<!-- Google Tag Manager (noscript) snippet added by Site Kit -->
+		<noscript>
+			<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WVWSHWG" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+		</noscript>
+		<!-- End Google Tag Manager (noscript) snippet added by Site Kit -->
+		
+<a href="#main" class="d-none visually-hidden-focusable">Skip to main content</a>
+
+<div id="wrapper">
+	<header>
+		<div class="container-fluid">
+			<div class="d-flex justify-content-lg-between align-items-center">
+				<div class="col-logo">
+					<a class="navbar-brand" href="https://academy.iccwbo.org" title="ICC Academy &#8211; Learn online with the International Chamber of Commerce" rel="home">
+													<img data-perfmatters-preload src="https://academy.iccwbo.org/wp-content/uploads/2024/08/logo.svg" alt="ICC Academy – Learn online with the International Chamber of Commerce" fetchpriority="high">
+											</a>
+				</div>
+
+				<div class="col-menu">
+					<div id="navbar" class="navbar collapse navbar-collapse">
+						
+<!-- UberMenu [Configuration:main] [Theme Loc:main-menu] [Integration:auto] -->
+<button class="ubermenu-responsive-toggle ubermenu-responsive-toggle-main ubermenu-skin-none ubermenu-loc-main-menu ubermenu-responsive-toggle-content-align-left ubermenu-responsive-toggle-align-full ubermenu-responsive-toggle-icon-only ubermenu-responsive-toggle-close-icon-times " tabindex="0" data-ubermenu-target="ubermenu-main-3-main-menu-2"   aria-label="Toggle Header Menu"><i class="fas fa-bars" ></i></button><nav id="ubermenu-main-3-main-menu-2" class="ubermenu ubermenu-nojs ubermenu-main ubermenu-menu-3 ubermenu-loc-main-menu ubermenu-responsive ubermenu-responsive-991 ubermenu-responsive-collapse ubermenu-horizontal ubermenu-transition-shift ubermenu-trigger-hover ubermenu-skin-none  ubermenu-bar-align-full ubermenu-items-align-auto ubermenu-bound-inner ubermenu-disable-submenu-scroll ubermenu-retractors-responsive ubermenu-submenu-indicator-closes"><ul id="ubermenu-nav-main-3-main-menu" class="ubermenu-nav" data-title="Header Menu"><li id="menu-item-643" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-has-children ubermenu-item-643 ubermenu-item-level-0 ubermenu-column ubermenu-column-auto ubermenu-has-submenu-drop ubermenu-has-submenu-flyout" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/about-us/" tabindex="0"><span class="ubermenu-target-title ubermenu-target-text">About us</span></a><ul  class="ubermenu-submenu ubermenu-submenu-id-643 ubermenu-submenu-type-flyout ubermenu-submenu-drop ubermenu-submenu-align-left_edge_item"  ><li id="menu-item-2270" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-2270 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/about-us/our-clients/"><span class="ubermenu-target-title ubermenu-target-text">Our clients</span></a></li><li id="menu-item-2273" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-2273 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/about-us/our-alumni/"><span class="ubermenu-target-title ubermenu-target-text">Our alumni</span></a></li><li id="menu-item-3123" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-3123 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/about-us/our-course-authors/"><span class="ubermenu-target-title ubermenu-target-text">Our course authors</span></a></li><li id="menu-item-2269" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-2269 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/about-us/our-partners/"><span class="ubermenu-target-title ubermenu-target-text">Our partners</span></a></li><li id="menu-item-13984" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-13984 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/about-us/icc-academy-team/"><span class="ubermenu-target-title ubermenu-target-text">Our team</span></a></li><li id="menu-item-11578" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-11578 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/careers/"><span class="ubermenu-target-title ubermenu-target-text">Careers</span></a></li><li id="menu-item-2271" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-2271 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/about-us/contact-us/"><span class="ubermenu-target-title ubermenu-target-text">Contact us</span></a></li></ul></li><li id="menu-item-1402" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-has-children ubermenu-item-1402 ubermenu-item-level-0 ubermenu-column ubermenu-column-auto ubermenu-has-submenu-drop ubermenu-has-submenu-flyout" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/knowledge-hub/" tabindex="0"><span class="ubermenu-target-title ubermenu-target-text">Knowledge hub</span></a><ul  class="ubermenu-submenu ubermenu-submenu-id-1402 ubermenu-submenu-type-flyout ubermenu-submenu-drop ubermenu-submenu-align-left_edge_item"  ><li id="menu-item-3028" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-3028 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/knowledge-hub/trade-finance/"><span class="ubermenu-target-title ubermenu-target-text">Trade finance</span></a></li><li id="menu-item-3029" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-3029 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/knowledge-hub/incoterms/"><span class="ubermenu-target-title ubermenu-target-text">Incoterms</span></a></li><li id="menu-item-3030" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-3030 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/knowledge-hub/international-trade/"><span class="ubermenu-target-title ubermenu-target-text">International trade</span></a></li><li id="menu-item-3031" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-3031 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/knowledge-hub/digital-trade/"><span class="ubermenu-target-title ubermenu-target-text">Digital trade</span></a></li><li id="menu-item-15560" class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-custom ubermenu-item-15560 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/knowledge-hub/arbitration/"><span class="ubermenu-target-title ubermenu-target-text">Arbitration</span></a></li><li id="menu-item-3032" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-3032 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/knowledge-hub/sustainability/"><span class="ubermenu-target-title ubermenu-target-text">Sustainability</span></a></li><li id="menu-item-12369" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-12369 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/digital-library/"><span class="ubermenu-target-title ubermenu-target-text">ICC Digital Library</span></a></li></ul></li><li id="menu-item-1403" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-has-children ubermenu-item-1403 ubermenu-item-level-0 ubermenu-column ubermenu-column-auto ubermenu-has-submenu-drop ubermenu-has-submenu-mega" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/" tabindex="0"><span class="ubermenu-target-title ubermenu-target-text">Certifications &#038; courses</span></a><ul  class="ubermenu-submenu ubermenu-submenu-id-1403 ubermenu-submenu-type-auto ubermenu-submenu-type-mega ubermenu-submenu-drop ubermenu-submenu-align-full_width"  ><li class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-ubermenu-custom ubermenu-item-has-children ubermenu-item-2848 ubermenu-item-level-1 ubermenu-column ubermenu-column-1-3 ubermenu-has-submenu-stack ubermenu-item-type-column ubermenu-column-id-2848"><ul  class="ubermenu-submenu ubermenu-submenu-id-2848 ubermenu-submenu-type-stack"  ><li id="menu-item-2284" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-has-children ubermenu-item-2284 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-2 ubermenu-column ubermenu-column-auto ubermenu-has-submenu-stack" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/courses/"><span class="ubermenu-target-title ubermenu-target-text">Take a course</span></a><ul  class="ubermenu-submenu ubermenu-submenu-id-2284 ubermenu-submenu-type-auto ubermenu-submenu-type-stack"  ><li id="menu-item-16848" class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-custom ubermenu-item-16848 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-3 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/arbitration/courses/icc-arbitration-practice-and-procedure/"><span class="ubermenu-target-title ubermenu-target-text">Arbitration</span></a></li><li id="menu-item-3098" class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-custom ubermenu-item-3098 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-3 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/courses/?_topic=trade-finance"><span class="ubermenu-target-title ubermenu-target-text">Trade finance</span></a></li><li id="menu-item-3099" class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-custom ubermenu-item-3099 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-3 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/courses/?_topic=incoterms"><span class="ubermenu-target-title ubermenu-target-text">Incoterms</span></a></li><li id="menu-item-3100" class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-custom ubermenu-item-3100 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-3 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/courses/?_topic=international-trade"><span class="ubermenu-target-title ubermenu-target-text">International trade</span></a></li><li id="menu-item-3101" class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-custom ubermenu-item-3101 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-3 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/courses/?_topic=digital-trade"><span class="ubermenu-target-title ubermenu-target-text">Digital trade</span></a></li><li id="menu-item-3102" class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-custom ubermenu-item-3102 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-3 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/courses/?_topic=sustainability"><span class="ubermenu-target-title ubermenu-target-text">Sustainability</span></a></li></ul></li></ul></li><li class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-ubermenu-custom ubermenu-item-has-children ubermenu-item-3097 ubermenu-item-level-1 ubermenu-column ubermenu-column-1-3 ubermenu-has-submenu-stack ubermenu-item-type-column ubermenu-column-id-3097"><ul  class="ubermenu-submenu ubermenu-submenu-id-3097 ubermenu-submenu-type-stack"  ><li id="menu-item-2283" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-has-children ubermenu-item-2283 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-2 ubermenu-column ubermenu-column-auto ubermenu-has-submenu-stack" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/certifications/"><span class="ubermenu-target-title ubermenu-target-text">Earn a certification</span></a><ul  class="ubermenu-submenu ubermenu-submenu-id-2283 ubermenu-submenu-type-auto ubermenu-submenu-type-stack"  ><li id="menu-item-16769" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-16769 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-3 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/end-of-year-sale/"><span class="ubermenu-target-title ubermenu-target-text">End of Year Sale &#8211; Now Live</span></a></li><li id="menu-item-2964" class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-custom ubermenu-item-2964 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-3 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/certifications/?_topics=trade-finance"><span class="ubermenu-target-title ubermenu-target-text">Trade finance</span></a><div class="ubermenu-content-block ubermenu-custom-content ubermenu-custom-content-padded"><div class="featured-certificate">
+				<button class="featured-certificate-btn d-xl-none">+</button>
+				<ul class="featured-certificate-menu"><li><a href="https://academy.iccwbo.org/trade-finance/certifications/certified-trade-finance-professional-ctfp/">
+								Certified Trade Finance Professional (CTFP)
+							</a></li><li><a href="https://academy.iccwbo.org/trade-finance/certifications/certified-urdg-758-specialist-curdg/">
+								Certified URDG 758 Specialist (CURDG)
+							</a></li><li><a href="https://academy.iccwbo.org/trade-finance/certifications/certified-ucp-600-specialist-cucp/">
+								Certified UCP 600 Specialist (CUCP)
+							</a></li><li><a href="https://academy.iccwbo.org/trade-finance/certifications/global-trade-certificate-gtc/">
+								Global Trade Certificate (GTC)
+							</a></li><li><a href="https://academy.iccwbo.org/trade-finance/certifications/certified-factoring-professional-cfap/">
+								Certified Factoring Professional (CFaP)
+							</a></li><li><a href="https://academy.iccwbo.org/digital-trade/certifications/certificate-in-digital-trade-strategy-cdts/">
+								Certificate in Digital Trade Strategy (CDTS)
+							</a></li><li><a href="https://academy.iccwbo.org/trade-finance/certifications/certified-documentary-credits-expert-cdce/">
+								Certified Documentary Credits Expert (CDCE)
+							</a></li><li><a href="https://academy.iccwbo.org/trade-finance/certifications/ctfp-for-cdcs-csdg/">
+								Certified Trade Finance Professional for CDCS &amp; CSDG holders (Core CTFP)
+							</a></li></ul>
+			</div></div></li><li id="menu-item-2965" class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-custom ubermenu-item-2965 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-3 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/certifications/?_topics=incoterms"><span class="ubermenu-target-title ubermenu-target-text">Incoterms</span></a><div class="ubermenu-content-block ubermenu-custom-content ubermenu-custom-content-padded"><div class="featured-certificate">
+				<button class="featured-certificate-btn d-xl-none">+</button>
+				<ul class="featured-certificate-menu"><li><a href="https://academy.iccwbo.org/incoterms/certifications/incoterms-2020-certificate/">
+								Incoterms® 2020 Certificate
+							</a></li><li><a href="https://academy.iccwbo.org/incoterms/certifications/certificado-incoterms-2020/">
+								Certificado de Incoterms® 2020
+							</a></li><li><a href="https://academy.iccwbo.org/incoterms/certifications/certificat-incoterms-2020/">
+								Certificat Incoterms® 2020
+							</a></li><li><a href="https://academy.iccwbo.org/incoterms/certifications/incoterms-2020-zertifikat/">
+								Incoterms® 2020 Zertifikat
+							</a></li><li><a href="https://academy.iccwbo.org/incoterms/certifications/incoterms-2020-%e8%af%81%e4%b9%a6/">
+								Incoterms® 2020 证书
+							</a></li></ul>
+			</div></div></li><li id="menu-item-2966" class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-custom ubermenu-item-2966 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-3 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/certifications/?_topics=international-trade"><span class="ubermenu-target-title ubermenu-target-text">International trade</span></a><div class="ubermenu-content-block ubermenu-custom-content ubermenu-custom-content-padded"><div class="featured-certificate">
+				<button class="featured-certificate-btn d-xl-none">+</button>
+				<ul class="featured-certificate-menu"><li><a href="https://academy.iccwbo.org/incoterms/certifications/incoterms-2020-certificate/">
+								Incoterms® 2020 Certificate
+							</a></li><li><a href="https://academy.iccwbo.org/international-trade/certifications/export-import-certificate-eic/">
+								Export/Import Certificate (EIC)
+							</a></li><li><a href="https://academy.iccwbo.org/incoterms/certifications/certificado-incoterms-2020/">
+								Certificado de Incoterms® 2020
+							</a></li><li><a href="https://academy.iccwbo.org/international-trade/certifications/imb-nvocc-bill-of-lading-certificate-nbl/">
+								IMB NVOCC Bill of Lading Certificate (NBL)
+							</a></li><li><a href="https://academy.iccwbo.org/international-trade/certifications/certificate-on-the-common-reporting-standard-ccrs/">
+								Certificate on the Common Reporting Standard (CCRS)
+							</a></li><li><a href="https://academy.iccwbo.org/international-trade/certifications/free-trade-agreement-certificate-ftac/">
+								Free Trade Agreement Certificate (FTAC)
+							</a></li><li><a href="https://academy.iccwbo.org/international-trade/certifications/certificado-de-exportacion-importacion-eic/">
+								Certificado de Exportación / Importación (EIC)
+							</a></li><li><a href="https://academy.iccwbo.org/incoterms/certifications/certificat-incoterms-2020/">
+								Certificat Incoterms® 2020
+							</a></li><li><a href="https://academy.iccwbo.org/incoterms/certifications/incoterms-2020-zertifikat/">
+								Incoterms® 2020 Zertifikat
+							</a></li><li><a href="https://academy.iccwbo.org/incoterms/certifications/incoterms-2020-%e8%af%81%e4%b9%a6/">
+								Incoterms® 2020 证书
+							</a></li></ul>
+			</div></div></li><li id="menu-item-2967" class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-custom ubermenu-item-2967 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-3 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/certifications/?_topics=digital-trade"><span class="ubermenu-target-title ubermenu-target-text">Digital trade</span></a><div class="ubermenu-content-block ubermenu-custom-content ubermenu-custom-content-padded"><div class="featured-certificate">
+				<button class="featured-certificate-btn d-xl-none">+</button>
+				<ul class="featured-certificate-menu"><li><a href="https://academy.iccwbo.org/digital-trade/certifications/certificate-in-digital-trade-strategy-cdts/">
+								Certificate in Digital Trade Strategy (CDTS)
+							</a></li></ul>
+			</div></div></li><li id="menu-item-2968" class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-custom ubermenu-item-2968 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-3 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/certifications/?_topics=sustainability"><span class="ubermenu-target-title ubermenu-target-text">Sustainability</span></a><div class="ubermenu-content-block ubermenu-custom-content ubermenu-custom-content-padded"><div class="featured-certificate">
+				<button class="featured-certificate-btn d-xl-none">+</button>
+				<ul class="featured-certificate-menu"><li><a href="https://academy.iccwbo.org/sustainability/certifications/icc-code-for-ethical-marketing-advertising-ema/">
+								ICC Code for Ethical Marketing &amp; Advertising (EMA)
+							</a></li><li><a href="https://academy.iccwbo.org/sustainability/certifications/certificate-in-responsible-green-marketing-communications-rgmc/">
+								Certificate in Responsible Green Marketing Communications (RGMC)
+							</a></li></ul>
+			</div></div></li></ul></li></ul></li><li class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-ubermenu-custom ubermenu-item-has-children ubermenu-item-2849 ubermenu-item-level-1 ubermenu-column ubermenu-column-1-3 ubermenu-has-submenu-stack ubermenu-item-type-column ubermenu-column-id-2849"><ul  class="ubermenu-submenu ubermenu-submenu-id-2849 ubermenu-submenu-type-stack"  ><li id="menu-item-13638" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-13638 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-2 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/digital-library/"><span class="ubermenu-target-title ubermenu-target-text">ICC Digital Library</span></a></li><li id="menu-item-2285" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-2285 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-2 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/ebooks/"><span class="ubermenu-target-title ubermenu-target-text">Buy an eBook</span></a></li><li id="menu-item-2286" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-2286 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-2 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/certifications-courses/explore-the-catalogue/"><span class="ubermenu-target-title ubermenu-target-text">Full catalogue</span></a></li><li id="menu-item-15857" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-15857 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-2 ubermenu-column ubermenu-column-auto" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/partner-certifications-courses/"><span class="ubermenu-target-title ubermenu-target-text">Partner certifications &amp; courses</span></a></li></ul></li></ul></li><li id="menu-item-1433" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-has-children ubermenu-item-1433 ubermenu-item-level-0 ubermenu-column ubermenu-column-auto ubermenu-has-submenu-drop ubermenu-has-submenu-flyout" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/for-organisations/" tabindex="0"><span class="ubermenu-target-title ubermenu-target-text">For organisations</span></a><ul  class="ubermenu-submenu ubermenu-submenu-id-1433 ubermenu-submenu-type-flyout ubermenu-submenu-drop ubermenu-submenu-align-left_edge_item"  ><li id="menu-item-9517" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-9517 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/for-organisations/bespoke-training/"><span class="ubermenu-target-title ubermenu-target-text">Bespoke training</span></a></li><li id="menu-item-2281" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-2281 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/for-organisations/certifications/"><span class="ubermenu-target-title ubermenu-target-text">Certifications</span></a></li><li id="menu-item-2282" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-2282 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/for-organisations/partner-with-us/"><span class="ubermenu-target-title ubermenu-target-text">Partner with us</span></a></li><li id="menu-item-12370" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-12370 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/digital-library/"><span class="ubermenu-target-title ubermenu-target-text">ICC Digital Library</span></a></li><li id="menu-item-16018" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-16018 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/trade-finance-jobs/"><span class="ubermenu-target-title ubermenu-target-text">Trade Finance Jobs</span></a></li></ul></li><li id="menu-item-1492" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-has-children ubermenu-item-1492 ubermenu-item-level-0 ubermenu-column ubermenu-column-auto ubermenu-has-submenu-drop ubermenu-has-submenu-flyout" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/learning-support/" tabindex="0"><span class="ubermenu-target-title ubermenu-target-text">Learning support</span></a><ul  class="ubermenu-submenu ubermenu-submenu-id-1492 ubermenu-submenu-type-flyout ubermenu-submenu-drop ubermenu-submenu-align-left_edge_item"  ><li id="menu-item-2274" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-2274 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/learning-support/recertification/"><span class="ubermenu-target-title ubermenu-target-text">Recertification</span></a></li><li id="menu-item-2275" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-2275 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/learning-support/examination/"><span class="ubermenu-target-title ubermenu-target-text">Examination</span></a></li><li id="menu-item-12664" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-has-children ubermenu-item-12664 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1 ubermenu-has-submenu-drop ubermenu-has-submenu-flyout" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/learning-support/ibf-funding/"><span class="ubermenu-target-title ubermenu-target-text">IBF Funding and SkillsFuture Credit</span></a><ul  class="ubermenu-submenu ubermenu-submenu-id-12664 ubermenu-submenu-type-auto ubermenu-submenu-type-flyout ubermenu-submenu-drop ubermenu-submenu-align-left_edge_item"  ><li id="menu-item-15017" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-15017 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-2" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/learning-support/ibf-funding/"><span class="ubermenu-target-title ubermenu-target-text">CTFP for Singaporeans and PRs</span></a></li><li id="menu-item-15029" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-15029 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-2" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/learning-support/ibf-funding-cfap/"><span class="ubermenu-target-title ubermenu-target-text">CFaP for Singaporeans and PRs</span></a></li></ul></li><li id="menu-item-14269" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-14269 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/learning-support/hrd-corp-registered-training-provider/"><span class="ubermenu-target-title ubermenu-target-text">HRD Corp Registered Training Provider</span></a></li><li id="menu-item-2276" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-2276 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/learning-support/cdcs-csdg-holders/"><span class="ubermenu-target-title ubermenu-target-text">CDCS and CSDG holders</span></a></li><li id="menu-item-2278" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-2278 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/learning-support/faq/"><span class="ubermenu-target-title ubermenu-target-text">Frequently asked questions</span></a></li><li id="menu-item-16017" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-16017 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/trade-finance-jobs/"><span class="ubermenu-target-title ubermenu-target-text">Trade Finance Jobs</span></a></li></ul></li><li id="menu-item-12059" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-has-children ubermenu-item-12059 ubermenu-item-level-0 ubermenu-column ubermenu-column-auto ubermenu-has-submenu-drop ubermenu-has-submenu-flyout" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/about-us/contact-us/" tabindex="0"><span class="ubermenu-target-title ubermenu-target-text">Contact us</span></a><ul  class="ubermenu-submenu ubermenu-submenu-id-12059 ubermenu-submenu-type-flyout ubermenu-submenu-drop ubermenu-submenu-align-left_edge_item"  ><li id="menu-item-12060" class="ubermenu-item ubermenu-item-type-post_type ubermenu-item-object-page ubermenu-item-12060 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="https://academy.iccwbo.org/sales-enquiry/"><span class="ubermenu-target-title ubermenu-target-text">Training enquiry</span></a></li><li id="menu-item-12061" class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-custom ubermenu-item-12061 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="mailto:helpdesk@iccacademy.com.sg"><span class="ubermenu-target-title ubermenu-target-text">Helpdesk assistance</span></a></li><li id="menu-item-12062" class="ubermenu-item ubermenu-item-type-custom ubermenu-item-object-custom ubermenu-item-12062 ubermenu-item-auto ubermenu-item-normal ubermenu-item-level-1" ><a class="ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only" href="mailto:info@iccacademy.com.sg"><span class="ubermenu-target-title ubermenu-target-text">General enquiry</span></a></li></ul></li></ul></nav>
+<!-- End UberMenu -->
+					</div>
+				</div>
+
+				<div class="col-login">
+											<a class="section-link d-lg-block d-none" target="_blank" href="https://learn.academy.iccwbo.org/">
+							<span>Login</span> <i class="bi bi-arrow-up-right"></i>
+						</a>
+					
+											<div class="btn-search"><i class="bi bi-search"></i></div>
+						<form class="search-form my-2 my-lg-0" role="search" method="get" action="https://academy.iccwbo.org/search/">
+							<div class="input-group">
+								<input type="text" name="_s" class="form-control" placeholder="Search" title="Search" />
+								<button type="submit" name="submit" class="d-none btn btn-outline-secondary">Search</button>
+							</div>
+						</form>
+									</div>
+			</div>
+		</div><!-- /.container -->
+	</header>
+
+	<main id="main" >
+<section class="section-hero d-block">
+    <div class="container-fluid">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-5 d-flex align-items-center">
+                    <div class="hero-content">
+                        <div class="hero-date h6">21 August 2024</div>
+                        <h1 class="hero-title">CFR &amp; CIF Incoterms® 2020 explained: Key differences </h1>
+                        <div class="hero-text d-none">In this article, guest contributor Peng Xianwei, a partner at Beijing DeHeng Law Offices and a member of the ICC Commission on Arbitration and ADR discuss the key differences between the Incoterms® rules, CFR, and CIF. The views and opinions expressed in this article are those of the authors and do not necessarily reflect the [&hellip;]</div>
+                    </div>
+                </div>
+
+                <div class="col-xl-6 offset-xl-1 col-md-7">
+                    <div class="hero-img img-container h-100">
+                        <picture data-perfmatters-preload class="attachment-full size-full wp-post-image" decoding="async" fetchpriority="high">
+<source type="image/webp" srcset="https://academy.iccwbo.org/wp-content/uploads/2024/08/incoterms-cfr-or-cif.jpg.webp 1000w, https://academy.iccwbo.org/wp-content/uploads/2024/08/incoterms-cfr-or-cif-300x168.jpg.webp 300w, https://academy.iccwbo.org/wp-content/uploads/2024/08/incoterms-cfr-or-cif-768x431.jpg.webp 768w" sizes="(max-width: 1000px) 100vw, 1000px"/>
+<img data-perfmatters-preload width="1000" height="561" src="https://academy.iccwbo.org/wp-content/uploads/2024/08/incoterms-cfr-or-cif.jpg" alt decoding="async" fetchpriority="high" srcset="https://academy.iccwbo.org/wp-content/uploads/2024/08/incoterms-cfr-or-cif.jpg 1000w, https://academy.iccwbo.org/wp-content/uploads/2024/08/incoterms-cfr-or-cif-300x168.jpg 300w, https://academy.iccwbo.org/wp-content/uploads/2024/08/incoterms-cfr-or-cif-768x431.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" class="no-lazy" />
+</picture>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="post-2505" class="d-block section-article post-2505 article type-article status-publish has-post-thumbnail topic-incoterms topic-international-trade kh-type-guide">
+	<div class="entry-content container">
+		<div class="row article-row">
+			<div class="col-xl-9 col-lg-8 article-content">
+				<div class="article-meta d-flex justify-content-between align-items-center">
+					<span>
+						<b>Written by: Peng Xianwei</b>					</span>
+					<span>
+						Incoterms					</span>
+				</div>
+
+				
+<p class="wp-block-paragraph"><em>In this article, guest contributor Peng Xianwei, a partner at Beijing DeHeng Law Offices and a member of the ICC Commission on Arbitration and ADR discuss the key differences between the Incoterms® rules, CFR, and CIF.</em></p>
+
+
+
+<p class="wp-block-paragraph"><em>The views and opinions expressed in this article are those of the authors and do not necessarily reflect the official policy or position of ICC Academy or ICC.</em></p>
+
+
+
+<h2 class="wp-block-heading">Incoterms® rules</h2>
+
+
+
+<p class="wp-block-paragraph">Incoterms® rules are collection of standard contract terms developed by the&nbsp;<a href="https://iccwbo.org/" target="_blank" rel="noopener">International Chamber of Commerce</a>&nbsp;(ICC) to facilitate international transactions, and to make clear the respective duties and obligations of buyers and sellers in facilitating international trade.</p>
+
+
+
+<p class="wp-block-paragraph">The&nbsp;<a href="https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/" target="_blank" rel="noopener">main purpose of Incoterms® rules</a>&nbsp;is to provide a legal framework that makes contracts in international trade clearer and easier to understand and perform, reducing the likelihood of disputes and legal action and boosting the efficiency of trade agreements and negotiations[1].</p>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:100%">
+<p class="wp-block-paragraph"><em>[1] Carr, I. (2009). International Trade Law (4th ed). Routledge-Cavendish, p. 5</em></p>
+</div>
+</div>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<div class="cta-block">
+	<div class="row align-items-center">
+		<div class="col-md-6">
+							<div class="img-container">
+					<picture data-perfmatters-preload decoding="async">
+<source type="image/webp" srcset="https://academy.iccwbo.org/wp-content/uploads/2024/11/Incoterms-v2.jpg.webp"/>
+<img data-perfmatters-preload width="1280" height="1280" decoding="async" src="https://academy.iccwbo.org/wp-content/uploads/2024/11/Incoterms-v2.jpg" fetchpriority="high" class="no-lazy" />
+</picture>
+
+				</div>
+					</div>
+		<div class="col-md-5 offset-md-1">
+							<h3 class="cta-text">Incoterms® 2020 Certificate</h3>
+			
+							<div class="cta-description">
+					Get certified on the Incoterms® 2020 Rules directly from the organisation that created them, the ICC.				</div>
+			
+							<a class="btn" href="https://academy.iccwbo.org/incoterms/certifications/incoterms-2020-certificate/">
+					Learn more				</a>
+					</div>
+	</div>
+</div>
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<h2 class="wp-block-heading">Incoterms® CFR and Incoterms® CIF </h2>
+
+
+
+<p class="wp-block-paragraph">In this article, we will focus on two maritime shipping terms CFR (Cost and Freight) and CIF (Cost, Insurance, and Freight), which are widely used in international trade [2].</p>
+
+
+
+<p class="wp-block-paragraph">Maritime transport, where these two terms are applied, is a crucial mode of transport in international trade and involves a large amount of goods and financial flows [3]. The choice of using either CFR and CIF directly affects the cost structure and risk management of the transactions.</p>
+
+
+
+<p class="wp-block-paragraph">It is therefore essential to have a thorough comprehension and correct application of these two maritime shipping terms to safeguard the interests of both transaction parties, preventing disputes during the execution and performance of contracts and expediting the progress of international trade.</p>
+
+
+
+<p class="wp-block-paragraph"><em>[2] Murray, C., Holloway, D., &amp; Timson-Hunt, D. (2007). Schmitthoff’s Export Trade: The Law and Practice of International Trade (11th ed.). Sweet&amp;Maxwell Ltd, p. 34</em><br><em>[3] Notteboom, T., Pallis, A., &amp; Rodrigue, J. P. (2022b).Chapter 1.1 Maritime Shipping and International Trade, Port Economics, Management and Policy. Routledge.; Carr, I. (2009). International Trade Law (4th ed.). Routledge-Cavendish, p. 5</em></p>
+
+
+
+<h2 class="wp-block-heading">What is CFR Incoterms® (Cost and Freight)?</h2>
+
+
+
+<p class="wp-block-paragraph">Under CFR Incoterms®, the seller must bear the cost and freight from the port of shipment to the port of destination. This term only applies to sea or inland waterway transport. ICC clarifies the responsibilities of sellers and buyers in the interpretation of CFR in the Incoterms® 2020 ICC rules for the use of domestic and international trade terms (ICC Publication: 723E, published by ICC in 2019), and guides each party regarding proper understanding of its role to play and to ensure the transaction is conducted smoothly.</p>
+
+
+
+<h3 class="wp-block-heading">Basic obligations of the seller under CFR</h3>
+
+
+
+<p class="wp-block-paragraph">(1) To provide the goods stipulated in the contract and the official and valid bills of lading, invoices and other relevant documents in conformity with the contract</p>
+
+
+
+<p class="wp-block-paragraph">(2) To deliver the goods either by placing them on board the vessel, on the date or within the period agreed in the contract, in the manner customary at the port, as well as pay the costs of those checking operations necessary for delivery of the goods and the costs of the packaging of the goods [4] in a manner appropriate for the transport</p>
+
+
+
+<p class="wp-block-paragraph">(3) To bear all costs and risks until the goods reach the port of shipment and are delivered as above</p>
+
+
+
+<p class="wp-block-paragraph">(4) To be responsible for chartering and booking and paying the freight and all other costs resulting from such carriage, including the costs of loading the goods on board and transport-related security costs, on the usual routes. It is worth noting that, under CFR, the seller arranges transportation, and the buyer handles cargo insurance. Therefore, the seller must give notice of loading to the buyer in a timely manner after loading; otherwise, the seller may bear the risk of loss of goods in transit [5];</p>
+
+
+
+<p class="wp-block-paragraph">(5) To handle the export clearance formalities and pay for all export clearance formalities required by the country of export.</p>
+
+
+
+<p class="wp-block-paragraph"><em>[4] Kouladis, N. (2006a). Chapter 9 Introduction to F.O.B. and C.I.F. Sales. In Principles of Law Relating to International Trade (4th ed.,). Springer US, pp. 201–202.</em><br><em>[5] Murray, C., Holloway, D., &amp; Timson-Hunt, D. (2007). Schmitthoff’s Export Trade: The Law and Practice of International Trade (11th ed). Sweet&amp;Maxwell Ltd, p. 53.</em></p>
+
+
+
+<h3 class="wp-block-heading">Basic obligations of the buyer under CFR</h3>
+
+
+
+<p class="wp-block-paragraph">(1) To receive all agreed documents provided by the seller</p>
+
+
+
+<p class="wp-block-paragraph">(2) To take delivery of the goods when they have been delivered at the port of shipment and receive them from the carrier at the port of destination specified in the contract</p>
+
+
+
+<p class="wp-block-paragraph">(3) To bear the risk of loss of or damage to the goods from the time when the goods are delivered on board the vessel at the port of shipment</p>
+
+
+
+<p class="wp-block-paragraph">(4) Since the seller owes no obligation to the buyer to purchase insurance cover, the buyer would be well-advised therefore to purchase some cover for itself</p>
+
+
+
+<p class="wp-block-paragraph">(5) To go through the import customs clearance procedures and pay the duties, taxes and any other costs related to import clearance.</p>
+
+
+
+<h2 class="wp-block-heading">When do you use CFR Incoterms®?</h2>
+
+
+
+<p class="wp-block-paragraph">Use of this rule is limited to goods transported by sea or inland waterway. CFR is suitable when the goods do not require high insurance and the seller has direct access to the vessel. Therefore, CFR is suitable for bulk or non-containerized goods or raw materials[6]. Meanwhile, the buyer may prefer CFR if they can better understand the local insurance practice and can obtain the insurance cover at lower premiums[7].</p>
+
+
+
+<p class="wp-block-paragraph">By choosing CFR, sellers can limit the risks during transportation, while buyers can better control their shipments at a lower cost.</p>
+
+
+
+<p class="wp-block-paragraph"><em>[6] Noah, D. (2021, October 6). Incoterms 2020 CFR: Spotlight on Cost and Freight. Shipping Solutions.<br>[7] Carr, I. (2009). International Trade Law (4th ed.). Routledge-Cavendish, p. 35</em></p>
+
+
+
+<h2 class="wp-block-heading">What is CIF Incoterms® (Cost, Insurance, and Freight)?</h2>
+
+
+
+<h3 class="wp-block-heading">Basic obligations of the buyer and seller under CFR</h3>
+
+
+
+<p class="wp-block-paragraph">The obligations of the seller and the buyer under CIF are essentially the same as those under CFR. Similarly, the mode of transport is limited to sea or inland waterway transportation.</p>
+
+
+
+<p class="wp-block-paragraph">The difference is that unlike CFR, under CIF, the seller must contract for insurance cover for the buyer against the risk of loss of or damage to the goods from the port of shipment to the port of destination [8].</p>
+
+
+
+<p class="wp-block-paragraph">It is important to note that under CIF, the seller can, subject to the sales contract, choose to obtain limited insurance cover with Institute Cargo Clauses (C) or similar clause, rather than with the more extensive cover under Institute Cargo Clauses (A).</p>
+
+
+
+<p class="wp-block-paragraph">Under CIF, if a claim later occurs within the insurance coverage, the buyer can make a claim directly to the insurance company through the insurance policy, and the seller is not responsible for whether the claim is successful [9]. Under CIF, although the seller is responsible for freight and cargo insurance, it does not promise to ensure that the goods arrive at the destination intact, in the specified quantity, or at all [10].</p>
+
+
+
+<p class="wp-block-paragraph"><em>[8] Murray, C., Holloway, D., &amp; Timson-Hunt, D. (2007). Schmitthoff’s Export Trade: The Law and Practice of International Trade (11th ed.). Sweet&amp;Maxwell Ltd., p. 53; Carr, I. (2009). International Trade Law (4th ed.). Routledge-Cavendish, p. 35</em><br><em>[9] Murray, C., Holloway, D., &amp; Timson-Hunt, D. (2007). Schmitthoff’s Export Trade: The Law and Practice of International Trade (11th ed.). Sweet&amp;Maxwell Ltd., p. 50</em><br><em>[10] Murray, C., Holloway, D., &amp; Timson-Hunt, D. (2007). Schmitthoff’s Export Trade: The Law and Practice of International Trade (11th ed.). Sweet&amp;Maxwell Ltd., p. 44.</em></p>
+
+
+
+<h2 class="wp-block-heading">When do you use CIF Incoterms®?</h2>
+
+
+
+<p class="wp-block-paragraph">CIF, like CFR, is designed for sea and inland waterway transport and is suitable where the sellers have direct access to the vessel for loading, such as bulk or non-containerised goods or raw materials, and CIF may be considered if the buyer does not have its own cargo insurance.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Read the article:</strong>&nbsp;<a href="https://academy.iccwbo.org/incoterms-2020-vs-2010-whats-changed/">Incoterms® 2020 vs 2010: What’s changed?</a></p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<div class="cta-block">
+	<div class="row align-items-center">
+		<div class="col-md-6">
+							<div class="img-container">
+					<picture decoding="async">
+<source type="image/webp" data-srcset="https://academy.iccwbo.org/wp-content/uploads/2024/11/icc-handbook-on-transport-and-the-incoterms-2020-rules.jpg.webp"/>
+<img width="1080" height="1080" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1080'%20height='1080'%20viewBox='0%200%201080%201080'%3E%3C/svg%3E" class="perfmatters-lazy" data-src="https://academy.iccwbo.org/wp-content/uploads/2024/11/icc-handbook-on-transport-and-the-incoterms-2020-rules.jpg" />
+</picture>
+
+				</div>
+					</div>
+		<div class="col-md-5 offset-md-1">
+							<h3 class="cta-text">ICC Handbook on Transport and the Incoterms® 2020 Rules</h3>
+			
+							<div class="cta-description">
+					A new publication providing clarity and practical support to those in the transport sector working on transactions involving the Incoterms® rules.
+				</div>
+			
+							<a class="btn" href="https://academy.iccwbo.org/incoterms/e-books/handbook-on-transport-and-the-incoterms-2020-rules/">
+					Learn more				</a>
+					</div>
+	</div>
+</div>
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<h2 class="wp-block-heading">Comparative analysis of Incoterms® CFR and Incoterms® CIF</h2>
+
+
+
+<h3 class="wp-block-heading">Main similarities and differences between the usage of CFR and CIF</h3>
+
+
+
+<p class="wp-block-paragraph">Both Incoterms® CIF and Incoterms® CFR are used for sea or inland waterway transportation only. Under both terms, the seller is responsible for transporting the goods to the port of shipment and paying the freight to the port of destination.</p>
+
+
+
+<p class="wp-block-paragraph">The risk of loss of or damage to the goods transfers when the goods are placed on board the vessel at the port of shipment and the seller is deemed to have performed its obligation to deliver the goods, regardless of whether the goods arrive at their destination in sound condition, in the specified quantity, or at all.</p>
+
+
+
+<p class="wp-block-paragraph">Under CFR, however, the seller owes no obligation to the buyer to purchase insurance coverage. In contrast, CIF requires the seller to contract for insurance cover against the buyer’s risk of losing or damaging the goods, in addition to the seller’s obligation to pay for freight.</p>
+
+
+
+<p class="wp-block-paragraph">If the goods are lost or damaged during shipping, the insurer will cover the damages under the insurance policy, giving the buyer additional protection against transportation risks under CIF.</p>
+
+
+
+<h3 class="wp-block-heading">Potential costs and benefits associated with these two Incoterms®</h3>
+
+
+
+<p class="wp-block-paragraph">Because the insurance fees are not included, CFR may have a lower price than CIF, which is its primary cost benefit. It works if the buyer is willing to take on greater risk in exchange for lower costs. This implies, however, that the buyer assumes the risk of loss or damage during transit, which potentially leads to higher overall costs should a claim need to be made.</p>
+
+
+
+<p class="wp-block-paragraph">CIF is a safer alternative for high-value items and where the seller is willing to, incur additional expenses as a result of having to pay insurance premiums[11]. Furthermore, the total cost may increase if the buyer decides to acquire additional insurance beyond CIF.</p>
+
+
+
+<p class="wp-block-paragraph"><em>[11] Carr, I. (2009). International Trade Law (4th ed.). Routledge-Cavendish, p. 6</em></p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<div class="cta-block">
+	<div class="row align-items-center">
+		<div class="col-md-6">
+							<div class="img-container">
+					<picture decoding="async">
+<source type="image/webp" data-srcset="https://academy.iccwbo.org/wp-content/uploads/2024/11/incoterms-2020-english.png.webp"/>
+<img width="2250" height="2250" decoding="async" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='2250'%20height='2250'%20viewBox='0%200%202250%202250'%3E%3C/svg%3E" class="perfmatters-lazy" data-src="https://academy.iccwbo.org/wp-content/uploads/2024/11/incoterms-2020-english.png" />
+</picture>
+
+				</div>
+					</div>
+		<div class="col-md-5 offset-md-1">
+							<h3 class="cta-text">Incoterms® 2020 English</h3>
+			
+							<div class="cta-description">
+					The latest edition of the authoritative ICC rules that define responsibilities of buyers and sellers for the delivery of goods under sales contracts.
+				</div>
+			
+							<a class="btn" href="https://academy.iccwbo.org/incoterms/e-books/incoterms-2020-english/">
+					Learn more				</a>
+					</div>
+	</div>
+</div>
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<h3 class="wp-block-heading">Case study illustration</h3>
+
+
+
+<p class="wp-block-paragraph">Consider a hypothetical scenario where a seller concluded an export contract with buyer under CFR terms and the contract stipulates that the shipment time is before March 1.</p>
+
+
+
+<p class="wp-block-paragraph">The seller prepared the goods and finished loading on March 1, which is Friday. Due to the weekend, the seller’s salesperson did not send a freight notice to the buyer in time, and in the middle night of March 1, a fire accident happened on the vessel and the cargo was damaged. Unfortunately, the buyer did not finish purchasing insurance till after the weekend. Who should be responsible for the cargo damage?</p>
+
+
+
+<p class="wp-block-paragraph">From our perspective, the seller is required by CFR to give the buyer sufficient notice that the goods have been delivered at the port of shipment within the agreed time, as well as any other notice necessary to enable the buyer to take the measures normally required for receiving the goods.</p>
+
+
+
+<p class="wp-block-paragraph">In this case, the risk of the goods in transit under CFR may still be carried by the seller because the seller had not properly informed the buyer of the vessel’s name after sailing and the buyer had not yet received enough information for insurance.</p>
+
+
+
+<h3 class="wp-block-heading">Choosing the right Incoterms® rule</h3>
+
+
+
+<p class="wp-block-paragraph">Selecting the appropriate Incoterms® rule is essential for seamless completion of the contract. CFR and CIF are two widely used trade terms that have some significant distinctions but also many similarities.</p>
+
+
+
+<p class="wp-block-paragraph">Both Incoterms® CFR and Incoterms® CIF require the seller to organise the products’ transportation to the port of destination. This implies that the cost of freight of the goods to the port of destination will be covered entirely by the seller. Another feature shared by CFR and CIF, is that risk is transferred from the seller to the buyer upon the placement of the goods on board the vessel at the port of shipment.</p>
+
+
+
+<p class="wp-block-paragraph">However, under CFR, the seller is only liable for the cost of freight to the port of destination; under CIF, on the other hand, the seller is also required to contract for specific insurance for the goods and to pay the premiums for that insurance, which could lead to a higher CIF price than under CFR price.</p>
+
+
+
+<p class="wp-block-paragraph">It is important to note that there is no one-size-fits-all answer as to whether CIF or CFR is suitable for your business and both parties should carefully consider their needs and the proper choice of sales terms.</p>
+
+
+
+<p class="wp-block-paragraph">For instance, if the seller chooses CFR and the buyer fails to contract for insurance, the buyer will be responsible for any loss or damage sustained during transportation, which could make it challenging for the buyer to pursue compensation. On the other hand, the seller may incur unnecessary financial risk if CIF is selected, but insurance is not properly arranged.</p>
+
+
+
+<p class="wp-block-paragraph">Therefore, both parties should carefully consider the suitable trade term based on their needs before concluding an international trade contract. Potential legal issues can be successfully reduced by understanding the precise language and responsibilities assigned under CFR and CIF, which will facilitate the smooth performance of international sales contracts.</p>
+
+
+
+<div class="cta-block">
+	<div class="row align-items-center">
+		<div class="col-md-6">
+							<div class="img-container">
+					<picture data-perfmatters-preload decoding="async">
+<source type="image/webp" srcset="https://academy.iccwbo.org/wp-content/uploads/2024/11/Incoterms-v2.jpg.webp"/>
+<img data-perfmatters-preload width="1280" height="1280" decoding="async" src="https://academy.iccwbo.org/wp-content/uploads/2024/11/Incoterms-v2.jpg" fetchpriority="high" class="no-lazy" />
+</picture>
+
+				</div>
+					</div>
+		<div class="col-md-5 offset-md-1">
+							<h3 class="cta-text">Incoterms® 2020 Certificate</h3>
+			
+							<div class="cta-description">
+					Get certified on the Incoterms® 2020 Rules directly from the organisation that created them, the ICC.				</div>
+			
+							<a class="btn" href="https://academy.iccwbo.org/incoterms/certifications/incoterms-2020-certificate/">
+					Learn more				</a>
+					</div>
+	</div>
+</div>
+
+
+<p class="wp-block-paragraph"></p>
+			</div>
+			<div class="col-xl-3 col-lg-4 article-sidebar">
+				<div class="row article-action">
+					<div class="col-md-8">
+						Share<br />article
+						<div class="shared-counts-wrap shortcode style-buttons"><a href="https://www.linkedin.com/shareArticle?mini=true&#038;url=https://academy.iccwbo.org/incoterms/article/incoterms-2020-cfr-or-cif/" title="Share on LinkedIn"  target="_blank"  rel="nofollow noopener noreferrer"  class="shared-counts-button linkedin shared-counts-no-count" data-postid="2505" data-social-network="LinkedIn" data-social-action="Share" data-social-target="https://academy.iccwbo.org/incoterms/article/incoterms-2020-cfr-or-cif/"><span class="shared-counts-icon-label"><span class="shared-counts-icon"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="27.4375" height="32" viewBox="0 0 878 1024"><path d="M199.429 357.143v566.286h-188.571v-566.286h188.571zM211.429 182.286q0.571 41.714-28.857 69.714t-77.429 28h-1.143q-46.857 0-75.429-28t-28.571-69.714q0-42.286 29.429-70t76.857-27.714 76 27.714 29.143 70zM877.714 598.857v324.571h-188v-302.857q0-60-23.143-94t-72.286-34q-36 0-60.286 19.714t-36.286 48.857q-6.286 17.143-6.286 46.286v316h-188q1.143-228 1.143-369.714t-0.571-169.143l-0.571-27.429h188v82.286h-1.143q11.429-18.286 23.429-32t32.286-29.714 49.714-24.857 65.429-8.857q97.714 0 157.143 64.857t59.429 190z"></path></svg></span><span class="shared-counts-label">LinkedIn</span></span></a><a href="https://twitter.com/share?url=https://academy.iccwbo.org/incoterms/article/incoterms-2020-cfr-or-cif/&#038;text=CFR%20%26%20CIF%20Incoterms%C2%AE%202020%20explained%3A%20Key%20differences%C2%A0" title="Share on Twitter"  target="_blank"  rel="nofollow noopener noreferrer"  class="shared-counts-button twitter shared-counts-no-count" data-postid="2505" data-social-network="Twitter" data-social-action="Tweet" data-social-target="https://academy.iccwbo.org/incoterms/article/incoterms-2020-cfr-or-cif/"><span class="shared-counts-icon-label"><span class="shared-counts-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.8944 10.4695L21.3345 2H19.5716L13.1085 9.35244L7.95022 2H1.99936L9.80147 13.1192L1.99936 22H3.76218L10.5832 14.2338L16.0318 22H21.9827L13.8944 10.4695ZM11.4792 13.2168L10.6875 12.1089L4.39789 3.30146H7.10594L12.1833 10.412L12.9717 11.5199L19.5708 20.7619H16.8628L11.4792 13.2168Z" /></svg></span><span class="shared-counts-label">Tweet</span></span></a><a href="mailto:?subject=Your%20friend%20has%20shared%20an%20article%20with%20you.&#038;body=CFR%20%26%20CIF%20Incoterms%C2%AE%202020%20explained%3A%20Key%20differences%C2%A0%0D%0Ahttps%3A%2F%2Facademy.iccwbo.org%2Fincoterms%2Farticle%2Fincoterms-2020-cfr-or-cif%2F%0D%0A" title="Share via Email"  class="shared-counts-button email no-scroll shared-counts-no-count" data-postid="2505" data-social-network="Email" data-social-action="Emailed" data-social-target="https://academy.iccwbo.org/incoterms/article/incoterms-2020-cfr-or-cif/"><span class="shared-counts-icon-label"><span class="shared-counts-icon"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024"><path d="M1024 405.714v453.714q0 37.714-26.857 64.571t-64.571 26.857h-841.143q-37.714 0-64.571-26.857t-26.857-64.571v-453.714q25.143 28 57.714 49.714 206.857 140.571 284 197.143 32.571 24 52.857 37.429t54 27.429 62.857 14h1.143q29.143 0 62.857-14t54-27.429 52.857-37.429q97.143-70.286 284.571-197.143 32.571-22.286 57.143-49.714zM1024 237.714q0 45.143-28 86.286t-69.714 70.286q-214.857 149.143-267.429 185.714-5.714 4-24.286 17.429t-30.857 21.714-29.714 18.571-32.857 15.429-28.571 5.143h-1.143q-13.143 0-28.571-5.143t-32.857-15.429-29.714-18.571-30.857-21.714-24.286-17.429q-52-36.571-149.714-104.286t-117.143-81.429q-35.429-24-66.857-66t-31.429-78q0-44.571 23.714-74.286t67.714-29.714h841.143q37.143 0 64.286 26.857t27.143 64.571z"></path></svg></span><span class="shared-counts-label">Email</span></span></a></div>					</div>
+									</div>
+				<div class="article-popular">
+					Most popular insights
+											<ol>
+																<li><a class="d-inline text-link" href="https://academy.iccwbo.org/incoterms/article/international-arbitration-career-josephine-chahine/">
+										International arbitration career | Joséphine Hage Chahine									</a></li>
+																<li><a class="d-inline text-link" href="https://academy.iccwbo.org/incoterms/article/incoterms-and-contract-of-sale/">
+										What Incoterms® don&#8217;t cover and why the contract of sale matters									</a></li>
+																<li><a class="d-inline text-link" href="https://academy.iccwbo.org/incoterms/article/inside-trade-finance-operations-career-story/">
+										Inside trade finance operations | From documentary credits to digital trade									</a></li>
+																<li><a class="d-inline text-link" href="https://academy.iccwbo.org/incoterms/article/inside-export-operations/">
+										Inside export operations | A practitioner&#8217;s view from the front line									</a></li>
+																<li><a class="d-inline text-link" href="https://academy.iccwbo.org/incoterms/article/incoterms-2020-c-or-d-rules/">
+										Incoterms® 2020 C rules vs D rules: Risk transfer explained									</a></li>
+													</ol>
+									</div>
+									<div class="article-cta">
+													<h3 class="h4">Further your knowledge with ICC certifications</h3>
+												Authored by industry-leading ICC experts, our trade finance resources support both introductory and advanced learning, all accessible online.													<a href="https://academy.iccwbo.org/certifications-courses/" class="btn btn-sm d-block">Learn more</a>
+											</div>
+							</div>
+		</div>
+	</div>
+	<!-- /.entry-content -->
+</section><!-- /#post-2505 -->
+
+<div class="section-author">
+	<div class="container-fluid">
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-md-6 offset-md-1">
+					<div class="d-flex">
+						<div class="author-img">
+							<div class="img-container p-0 rounded-circle">
+																	<picture>
+<source type="image/webp" data-srcset="https://academy.iccwbo.org/wp-content/uploads/2024/12/philip-peng-xianwei.png.webp"/>
+<img width="174" height="237" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='174'%20height='237'%20viewBox='0%200%20174%20237'%3E%3C/svg%3E" alt="author" class="perfmatters-lazy" data-src="https://academy.iccwbo.org/wp-content/uploads/2024/12/philip-peng-xianwei.png" />
+</picture>
+
+															</div>
+						</div>
+						<div class="author-description">
+							<b>About the author</b>
+							<div>
+								Peng Xianwei is a partner at Beijing DeHeng Law Offices and a member of the ICC Commission on Arbitration and ADR.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4 text-end">
+									</div>
+			</div>
+		</div>
+	</div>
+</div><section class="section-knowledge-hub d-block">
+    <div class="container">
+        <div class="section-title text-center">
+            <h2>Related articles</h2>
+        </div>
+
+                    <div class="row">
+                                    <div class="col-lg-4 col-md-6">
+                        <div class="hub-col">
+                            <div class="hub-img img-container">
+                                <picture class="attachment-large size-large" decoding="async">
+<source type="image/webp" data-srcset="https://academy.iccwbo.org/wp-content/uploads/2026/11/alumni-josephine-chahine-1024x683.jpg.webp 1024w, https://academy.iccwbo.org/wp-content/uploads/2026/11/alumni-josephine-chahine-300x200.jpg.webp 300w, https://academy.iccwbo.org/wp-content/uploads/2026/11/alumni-josephine-chahine-768x512.jpg.webp 768w, https://academy.iccwbo.org/wp-content/uploads/2026/11/alumni-josephine-chahine.jpg.webp 1920w" data-sizes="(max-width: 800px) 100vw, 800px"/>
+<img width="800" height="534" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='534'%20viewBox='0%200%20800%20534'%3E%3C/svg%3E" alt="Some working professionals discussing their experiences at a roundtable." decoding="async" class="perfmatters-lazy" data-src="https://academy.iccwbo.org/wp-content/uploads/2026/11/alumni-josephine-chahine-1024x683.jpg" data-srcset="https://academy.iccwbo.org/wp-content/uploads/2026/11/alumni-josephine-chahine-1024x683.jpg 1024w, https://academy.iccwbo.org/wp-content/uploads/2026/11/alumni-josephine-chahine-300x200.jpg 300w, https://academy.iccwbo.org/wp-content/uploads/2026/11/alumni-josephine-chahine-768x512.jpg 768w, https://academy.iccwbo.org/wp-content/uploads/2026/11/alumni-josephine-chahine-1536x1024.jpg 1536w, https://academy.iccwbo.org/wp-content/uploads/2026/11/alumni-josephine-chahine.jpg 1920w" data-sizes="(max-width: 800px) 100vw, 800px" />
+</picture>
+                            </div>
+                            <div class="hub-content">
+                                <div class="hub-date">
+                                    24 November 2026                                </div>
+                                <h3 class="h4 hub-title">
+                                    International arbitration career | Joséphine Hage Chahine                                </h3>
+                                <div class="hub-text">
+                                    The views and opinions expressed in this interview are those of the interviewee and do not necessari...                                </div>
+                            </div>
+                            <a href="https://academy.iccwbo.org/incoterms/article/international-arbitration-career-josephine-chahine/"></a>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6">
+                        <div class="hub-col">
+                            <div class="hub-img img-container">
+                                <picture class="attachment-large size-large" decoding="async">
+<source type="image/webp" data-srcset="https://academy.iccwbo.org/wp-content/uploads/2026/11/incoterms-contract-of-sale-1024x576.jpg.webp 1024w, https://academy.iccwbo.org/wp-content/uploads/2026/11/incoterms-contract-of-sale-300x169.jpg.webp 300w, https://academy.iccwbo.org/wp-content/uploads/2026/11/incoterms-contract-of-sale-768x432.jpg.webp 768w, https://academy.iccwbo.org/wp-content/uploads/2026/11/incoterms-contract-of-sale.jpg.webp 1920w" data-sizes="(max-width: 800px) 100vw, 800px"/>
+<img width="800" height="450" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='450'%20viewBox='0%200%20800%20450'%3E%3C/svg%3E" alt="An image depicting global trade and Incoterms® rules." decoding="async" class="perfmatters-lazy" data-src="https://academy.iccwbo.org/wp-content/uploads/2026/11/incoterms-contract-of-sale-1024x576.jpg" data-srcset="https://academy.iccwbo.org/wp-content/uploads/2026/11/incoterms-contract-of-sale-1024x576.jpg 1024w, https://academy.iccwbo.org/wp-content/uploads/2026/11/incoterms-contract-of-sale-300x169.jpg 300w, https://academy.iccwbo.org/wp-content/uploads/2026/11/incoterms-contract-of-sale-768x432.jpg 768w, https://academy.iccwbo.org/wp-content/uploads/2026/11/incoterms-contract-of-sale-1536x864.jpg 1536w, https://academy.iccwbo.org/wp-content/uploads/2026/11/incoterms-contract-of-sale.jpg 1920w" data-sizes="(max-width: 800px) 100vw, 800px" />
+</picture>
+                            </div>
+                            <div class="hub-content">
+                                <div class="hub-date">
+                                    10 November 2026                                </div>
+                                <h3 class="h4 hub-title">
+                                    What Incoterms® don&#8217;t cover and why the contract of sale matters                                </h3>
+                                <div class="hub-text">
+                                    International trade professionals live and breathe the Incoterms® rules &#8211; terms like FCA, CPT...                                </div>
+                            </div>
+                            <a href="https://academy.iccwbo.org/incoterms/article/incoterms-and-contract-of-sale/"></a>
+                        </div>
+                    </div>
+                                    <div class="col-lg-4 col-md-6">
+                        <div class="hub-col">
+                            <div class="hub-img img-container">
+                                <picture class="attachment-large size-large" decoding="async">
+<source type="image/webp" data-srcset="https://academy.iccwbo.org/wp-content/uploads/2026/08/trade-finance-operations-career-1024x580.jpg.webp 1024w, https://academy.iccwbo.org/wp-content/uploads/2026/08/trade-finance-operations-career-300x170.jpg.webp 300w, https://academy.iccwbo.org/wp-content/uploads/2026/08/trade-finance-operations-career-768x435.jpg.webp 768w, https://academy.iccwbo.org/wp-content/uploads/2026/08/trade-finance-operations-career.jpg.webp 1920w" data-sizes="(max-width: 800px) 100vw, 800px"/>
+<img width="800" height="453" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='453'%20viewBox='0%200%20800%20453'%3E%3C/svg%3E" alt="Alumni career story in trade finance" decoding="async" class="perfmatters-lazy" data-src="https://academy.iccwbo.org/wp-content/uploads/2026/08/trade-finance-operations-career-1024x580.jpg" data-srcset="https://academy.iccwbo.org/wp-content/uploads/2026/08/trade-finance-operations-career-1024x580.jpg 1024w, https://academy.iccwbo.org/wp-content/uploads/2026/08/trade-finance-operations-career-300x170.jpg 300w, https://academy.iccwbo.org/wp-content/uploads/2026/08/trade-finance-operations-career-768x435.jpg 768w, https://academy.iccwbo.org/wp-content/uploads/2026/08/trade-finance-operations-career-1536x870.jpg 1536w, https://academy.iccwbo.org/wp-content/uploads/2026/08/trade-finance-operations-career.jpg 1920w" data-sizes="(max-width: 800px) 100vw, 800px" />
+</picture>
+                            </div>
+                            <div class="hub-content">
+                                <div class="hub-date">
+                                    7 August 2026                                </div>
+                                <h3 class="h4 hub-title">
+                                    Inside trade finance operations | From documentary credits to digital trade                                </h3>
+                                <div class="hub-text">
+                                    The views and opinions expressed in this interview are those of the interviewee and do not necessari...                                </div>
+                            </div>
+                            <a href="https://academy.iccwbo.org/incoterms/article/inside-trade-finance-operations-career-story/"></a>
+                        </div>
+                    </div>
+                            </div>
+            </div>
+</section><section class="section-cta d-block">
+    <div class="container-fluid">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-xl-8 col-lg-10">
+                    <h2 class="section-title text-center">Access ICC's insights and expertise direct to your inbox</h2>
+
+                    <div class="cta-form">
+                        
+                <div class='gf_browser_gecko gform_wrapper gform-theme gform-theme--foundation gform-theme--framework gform-theme--orbital' data-form-theme='orbital' data-form-index='0' id='gform_wrapper_1' ><style>#gform_wrapper_1[data-form-index="0"].gform-theme{--gf-color-primary: #204ce5;--gf-color-primary-rgb: 32, 76, 229;--gf-color-primary-contrast: #fff;--gf-color-primary-contrast-rgb: 255, 255, 255;--gf-color-primary-darker: #001AB3;--gf-color-primary-lighter: #527EFF;--gf-color-secondary: #fff;--gf-color-secondary-rgb: 255, 255, 255;--gf-color-secondary-contrast: #112337;--gf-color-secondary-contrast-rgb: 17, 35, 55;--gf-color-secondary-darker: #F5F5F5;--gf-color-secondary-lighter: #FFFFFF;--gf-color-out-ctrl-light: rgba(17, 35, 55, 0.1);--gf-color-out-ctrl-light-rgb: 17, 35, 55;--gf-color-out-ctrl-light-darker: rgba(104, 110, 119, 0.35);--gf-color-out-ctrl-light-lighter: #F5F5F5;--gf-color-out-ctrl-dark: #585e6a;--gf-color-out-ctrl-dark-rgb: 88, 94, 106;--gf-color-out-ctrl-dark-darker: #112337;--gf-color-out-ctrl-dark-lighter: rgba(17, 35, 55, 0.65);--gf-color-in-ctrl: #fff;--gf-color-in-ctrl-rgb: 255, 255, 255;--gf-color-in-ctrl-contrast: #112337;--gf-color-in-ctrl-contrast-rgb: 17, 35, 55;--gf-color-in-ctrl-darker: #F5F5F5;--gf-color-in-ctrl-lighter: #FFFFFF;--gf-color-in-ctrl-primary: #204ce5;--gf-color-in-ctrl-primary-rgb: 32, 76, 229;--gf-color-in-ctrl-primary-contrast: #fff;--gf-color-in-ctrl-primary-contrast-rgb: 255, 255, 255;--gf-color-in-ctrl-primary-darker: #001AB3;--gf-color-in-ctrl-primary-lighter: #527EFF;--gf-color-in-ctrl-light: rgba(17, 35, 55, 0.1);--gf-color-in-ctrl-light-rgb: 17, 35, 55;--gf-color-in-ctrl-light-darker: rgba(104, 110, 119, 0.35);--gf-color-in-ctrl-light-lighter: #F5F5F5;--gf-color-in-ctrl-dark: #585e6a;--gf-color-in-ctrl-dark-rgb: 88, 94, 106;--gf-color-in-ctrl-dark-darker: #112337;--gf-color-in-ctrl-dark-lighter: rgba(17, 35, 55, 0.65);--gf-radius: 3px;--gf-font-size-secondary: 14px;--gf-font-size-tertiary: 13px;--gf-icon-ctrl-number: url("data:image/svg+xml,%3Csvg width='8' height='14' viewBox='0 0 8 14' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M4 0C4.26522 5.96046e-08 4.51957 0.105357 4.70711 0.292893L7.70711 3.29289C8.09763 3.68342 8.09763 4.31658 7.70711 4.70711C7.31658 5.09763 6.68342 5.09763 6.29289 4.70711L4 2.41421L1.70711 4.70711C1.31658 5.09763 0.683417 5.09763 0.292893 4.70711C-0.0976311 4.31658 -0.097631 3.68342 0.292893 3.29289L3.29289 0.292893C3.48043 0.105357 3.73478 0 4 0ZM0.292893 9.29289C0.683417 8.90237 1.31658 8.90237 1.70711 9.29289L4 11.5858L6.29289 9.29289C6.68342 8.90237 7.31658 8.90237 7.70711 9.29289C8.09763 9.68342 8.09763 10.3166 7.70711 10.7071L4.70711 13.7071C4.31658 14.0976 3.68342 14.0976 3.29289 13.7071L0.292893 10.7071C-0.0976311 10.3166 -0.0976311 9.68342 0.292893 9.29289Z' fill='rgba(17, 35, 55, 0.65)'/%3E%3C/svg%3E");--gf-icon-ctrl-select: url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M0.292893 0.292893C0.683417 -0.097631 1.31658 -0.097631 1.70711 0.292893L5 3.58579L8.29289 0.292893C8.68342 -0.0976311 9.31658 -0.0976311 9.70711 0.292893C10.0976 0.683417 10.0976 1.31658 9.70711 1.70711L5.70711 5.70711C5.31658 6.09763 4.68342 6.09763 4.29289 5.70711L0.292893 1.70711C-0.0976311 1.31658 -0.0976311 0.683418 0.292893 0.292893Z' fill='rgba(17, 35, 55, 0.65)'/%3E%3C/svg%3E");--gf-icon-ctrl-search: url("data:image/svg+xml,%3Csvg width='640' height='640' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M256 128c-70.692 0-128 57.308-128 128 0 70.691 57.308 128 128 128 70.691 0 128-57.309 128-128 0-70.692-57.309-128-128-128zM64 256c0-106.039 85.961-192 192-192s192 85.961 192 192c0 41.466-13.146 79.863-35.498 111.248l154.125 154.125c12.496 12.496 12.496 32.758 0 45.254s-32.758 12.496-45.254 0L367.248 412.502C335.862 434.854 297.467 448 256 448c-106.039 0-192-85.962-192-192z' fill='rgba(17, 35, 55, 0.65)'/%3E%3C/svg%3E");--gf-ctrl-border-color: #686e77;--gf-ctrl-size: var(--gf-ctrl-size-md);--gf-ctrl-label-color-primary: #112337;--gf-ctrl-label-color-secondary: #112337;--gf-ctrl-choice-size: var(--gf-ctrl-choice-size-md);--gf-ctrl-checkbox-check-size: var(--gf-ctrl-checkbox-check-size-md);--gf-ctrl-radio-check-size: var(--gf-ctrl-radio-check-size-md);--gf-ctrl-btn-font-size: var(--gf-ctrl-btn-font-size-md);--gf-ctrl-btn-padding-x: var(--gf-ctrl-btn-padding-x-md);--gf-ctrl-btn-size: var(--gf-ctrl-btn-size-md);--gf-ctrl-btn-border-color-secondary: #686e77;--gf-ctrl-btn-bg-color-hover-tertiary: #EBEBEB;--gf-field-img-choice-size: var(--gf-field-img-choice-size-md);--gf-field-img-choice-card-space: var(--gf-field-img-choice-card-space-md);--gf-field-img-choice-check-ind-size: var(--gf-field-img-choice-check-ind-size-md);--gf-field-img-choice-check-ind-icon-size: var(--gf-field-img-choice-check-ind-icon-size-md);--gf-field-pg-steps-number-color: rgba(17, 35, 55, 0.8);}</style><div id='gf_1' class='gform_anchor' tabindex='-1'></div>
+                        <div class='gform_heading'>
+                            <p class='gform_description'></p>
+							<p class='gform_required_legend'>&quot;<span class="gfield_required gfield_required_asterisk">*</span>&quot; indicates required fields</p>
+                        </div><form method='post' enctype='multipart/form-data' target='gform_ajax_frame_1' id='gform_1'  action='/incoterms/article/incoterms-2020-cfr-or-cif/#gf_1' data-formid='1' novalidate>
+                        <div class='gform-body gform_body'><div id='gform_fields_1' class='gform_fields top_label form_sublabel_below description_below validation_below' data-column-layout='fill'><div id="field_1_7" class="gfield gfield--type-honeypot gform_validation_container field_sublabel_below gfield--has-description field_description_below field_validation_below gfield_visibility_visible"><label id='gfield_label_1_7' class='gfield_label gform-field-label' for='input_1_7'><span class='gform-field-label__text'>LinkedIn</span></label><div class='ginput_container'><input name='input_7' id='input_1_7' type='text' value='' autocomplete='new-password'/></div><div class='gfield_description' id='gfield_description_1_7'>This field is for validation purposes and should be left unchanged.</div></div><fieldset id="field_1_6" class="gfield gfield--type-consent gfield--type-choice gfield--input-type-consent gfield--width-full gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible gfield--choice-align-vertical" data-group-id="00ce92f2" data-field-span="12"><legend id='gfield_label_1_6' class='gfield_label gform-field-label gfield_label_before_complex' ><span class='gform-field-label__text'>Consent</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></legend><div class='ginput_container ginput_container_consent'><input name='input_6.1' id='input_1_6_1' type='checkbox' value='1'   aria-labelledby="input_1_6_1_label gfield_label_1_6" aria-required="true" aria-invalid="false"   /> <label id='input_1_6_1_label' class="gform-field-label gform-field-label--type-inline gfield_consent_label" for='input_1_6_1' ><span class='gform-field-label__text'>By subscribing, you agree to receive updates from ICC Academy in line with our privacy policy. You can opt-out at any time.</span><span class="gfield_required gfield_required_asterisk">*</span></label><input type='hidden' name='input_6.2' value='By subscribing, you agree to receive updates from ICC Academy in line with our privacy policy. You can opt-out at any time.' class='gform_hidden' /><input type='hidden' name='input_6.3' value='1' class='gform_hidden' /></div></fieldset><div id="field_1_5" class="gfield gfield--type-text gfield--input-type-text gfield--width-third gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible" data-group-id="d2538187" data-field-span="4"><label id='gfield_label_1_5' class='gfield_label gform-field-label' for='input_1_5'><span class='gform-field-label__text'>First name</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_5' id='input_1_5' type='text' value='' class='large'    placeholder='First name' aria-required="true" aria-invalid="false"   /></div></div><div id="field_1_1" class="gfield gfield--type-email gfield--input-type-email gfield--width-third gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible" data-group-id="d2538187" data-field-span="4"><label id='gfield_label_1_1' class='gfield_label gform-field-label' for='input_1_1'><span class='gform-field-label__text'>Email address</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_email'>
+                            <input name='input_1' id='input_1_1' type='email' value='' class='large'   placeholder='Email address' aria-required="true" aria-invalid="false"  />
+                        </div></div><div id="field_submit_1" class="gfield gfield--type-submit gfield--width-third field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-field-class="gform_editor_submit_container" data-field-position="inline"><button type='submit' id='gform_submit_button_1' class='gform-button gform-button--white  button gform-button--width-full' onclick='gform.submission.handleButtonClick(this);' data-submission-type='submit' >Subscribe now</button></div></div></div><div class='gform-footer gform_footer top_label'>  <input type='hidden' name='gform_ajax' value='form_id=1&amp;title=&amp;description=1&amp;tabindex=0&amp;theme=orbital&amp;styles=[]&amp;hash=50e562fd06fed3f4425dcd8c9344ccd7' />
+            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_1' value='iframe' />
+            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_1' id='gform_theme_1' value='orbital' />
+            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_1' id='gform_style_settings_1' value='[]' />
+            <input type='hidden' class='gform_hidden' name='is_submit_1' value='1' />
+            <input type='hidden' class='gform_hidden' name='gform_submit' value='1' />
+            
+            <input type='hidden' class='gform_hidden' name='gform_currency' data-currency='USD' value='NOclFtdfXlhB5AIUGiHEHRn4ojgvJxuRRewrQtcRfDIMKwBA3noJQ/bdUCKWvq+yCU5TUaklLdKI/U3We4PsllhQME04tR+bSalFamCtR+++tiA=' />
+            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />
+            <input type='hidden' class='gform_hidden' name='state_1' value='WyJ7XCI2LjFcIjpcIjMyZDM2MmMyYTFjNGViYTY1ZjNlZDg1NjE3ODYyZmFlOWEzYzliMGQxM2QxYjBmYWEwOGIzMDQyMGUxMTIwYTZcIixcIjYuMlwiOlwiMmIyY2UyMGFiZWQzNTBmNzIyNTNhODZkMjRhM2E4MzI5MmNmY2Y4YjIzNzc0ZDczNjIxNzE1M2YxOTYxMjQ3N1wiLFwiNi4zXCI6XCIzMmQzNjJjMmExYzRlYmE2NWYzZWQ4NTYxNzg2MmZhZTlhM2M5YjBkMTNkMWIwZmFhMDhiMzA0MjBlMTEyMGE2XCIsXCJnZm9ybV9zdWJtaXNzaW9uX21ldGhvZFwiOltcIjYzOWUxZjEyNTg5ZjFiYzVkZGEwNTk1OTQ0NTYyNDY1ZDkwNTgyMTI4OWVhNDEzN2IwMDg2NWNiMWQxMTUwMThcIixcIjU5MzQ3YjVhYWRjNmMyNDNkODQxMmFlNDhhZWE1ZDc1N2ZjZGYyZDhmYTc4ZjQ1YjYzMTNhYzM0MGY2YzczMTRcIixcImM2ZGRlOTVkZDMxMTE3M2NhODAwNzczMmQzZDQ5NjZjNTdkYjA1MDRmZjQ4NmI0M2I5MjE4NTg2ZWY1NTI4ZGVcIl0sXCJnZm9ybV90aGVtZVwiOlwiNTI5ZGJiZDZkM2QzMjA0YmU3MjcxZTU4ZTgxNzRjZjFmMzE0ZDZhYjU5ZGNlNWJhMDkxZTYzMThmNGJkODM3Y1wiLFwiZ2Zvcm1fc3R5bGVfc2V0dGluZ3NcIjpcIjgyODcwMGMzODdhNzU2YTY4ZGFjMTE2NTQzYzhlY2M3ZjQ3NTNiODVjNTc4OWE4MDBkZTQzNTc3YjliMTNiMjNcIixcImZvcm1faWRcIjpcIjMyZDM2MmMyYTFjNGViYTY1ZjNlZDg1NjE3ODYyZmFlOWEzYzliMGQxM2QxYjBmYWEwOGIzMDQyMGUxMTIwYTZcIixcInVybFwiOlwiYzNlOTk2YTIzOWU5MjkzZmMzMmM3NWQ2M2MyNjEyNDIzMzBmNGJiNDY3YWFlNjljMzJmZDA1NDJlODhmZTc5MVwiLFwic3RhdGVfdGltZXN0YW1wXCI6XCJlZjdhMTAwNGY5MGMzYTYyNDA5NjA1ZGRmNjRiM2Y0NjczNDI2ZGFhMWUwNjIxMDg5OTMzMDU5MzVjMGMyYmFjXCJ9IiwiZGM1NGY3YWI1ODIxY2ZmNzdjOWE4NWIyZTNhNTM5NWU1NmRjNGZjNzIyNjU1ZmM3ZjQzMWU2MzQyYThjZWIxMSIsMTc5NzE2NDA5NF0=' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_1' id='gform_target_page_number_1' value='0' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_1' id='gform_source_page_number_1' value='1' />
+            <input type='hidden' name='gform_field_values' value='' />
+            
+        </div>
+                        </form>
+                        </div>
+		                <iframe style='display:none;width:0px;height:0px;' src='about:blank' name='gform_ajax_frame_1' id='gform_ajax_frame_1' title='This iframe contains the logic required to handle Ajax powered Gravity Forms.'></iframe>
+		                <script>
+gform.initializeOnLoaded( function() {jQuery('#gform_ajax_frame_1').on('load',function(){var contents = jQuery(this).contents().find('*').html();var is_postback = contents.indexOf('GF_AJAX_POSTBACK') >= 0;if(!is_postback){return;}var form_content = jQuery(this).contents().find('#gform_wrapper_1');var is_confirmation = jQuery(this).contents().find('#gform_confirmation_wrapper_1').length > 0;var is_redirect = contents.indexOf('gformRedirect(){') >= 0;var is_form = form_content.length > 0 && ! is_redirect && ! is_confirmation;var mt = parseInt(jQuery('html').css('margin-top'), 10) + parseInt(jQuery('body').css('margin-top'), 10) + 100;if(is_redirect){jQuery('#gform_1').append(contents);if(window['gformRedirect']) {gformRedirect();}return;}if(is_form){jQuery('#gform_wrapper_1').html(form_content.html());if(form_content.hasClass('gform_validation_error')){jQuery('#gform_wrapper_1').addClass('gform_validation_error');} else {jQuery('#gform_wrapper_1').removeClass('gform_validation_error');}setTimeout( function() { /* delay the scroll by 50 milliseconds to fix a bug in chrome */ jQuery(document).scrollTop(jQuery('#gform_wrapper_1').offset().top - mt); }, 50 );var current_page = jQuery('#gform_source_page_number_1').val();jQuery(document).trigger('gform_page_loaded', [1, current_page]);window['gf_submitting_1'] = false;}else{var confirmation_content = jQuery(this).contents().find('.GF_AJAX_POSTBACK').html();if(!confirmation_content){confirmation_content = contents;}jQuery('#gform_wrapper_1').replaceWith(confirmation_content);jQuery(document).scrollTop(jQuery('#gf_1').offset().top - mt);jQuery(document).trigger('gform_confirmation_loaded', [1]);if(window.gform && gform.pagination && gform.pagination.removePageQueryArg){gform.pagination.removePageQueryArg(1);}window['gf_submitting_1'] = false;wp.a11y.speak(jQuery('#gform_confirmation_message_1').text());}jQuery(document).trigger("gform_pre_post_render", [{ formId: "1", currentPage: "current_page", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_1" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_1";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_1" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 1, current_page );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );} );
+</script>
+                    </div>
+
+                    <div class="cta-cols text-center">
+                        <div class="row justify-content-center">
+                            <div class="col-md-4">
+                                <div class="cta-cols-col">
+                                    <h3 class="h4">In-depth guides</h3>
+                                    All authored by ICC's network of experts
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="cta-cols-col">
+                                    <h3 class="h4">Exclusive discounts</h3>
+                                    Save hundreds on ICC certifications
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="cta-cols-col">
+                                    <h3 class="h4">New courses</h3>
+                                    Be the first to know when we launch new certifications
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>		</main><!-- /#main -->
+		<footer id="footer">
+			<div class="container">
+				<div class="row">
+					<div class="col-lg-3 col-logo d-lg-block d-flex justify-content-between align-items-baseline">
+													<a href="https://academy.iccwbo.org">
+								<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='0'%20height='0'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="ICC Academy - Learn online with the International Chamber of Commerce" class="perfmatters-lazy" data-src="https://academy.iccwbo.org/wp-content/uploads/2024/08/logo-footer.svg" />
+							</a>
+																			<a class="section-link" target="_blank" href="https://learn.academy.iccwbo.org/">
+								<span>Login</span> <i class="bi bi-arrow-up-right"></i>
+							</a>
+											</div>
+					<div class="col-lg-3 col-md-5 col-menu">
+						<h3>Quick links</h3>
+						<nav class="menu-footer-menu-container"><ul class="menu nav justify-content-end"><li class="menu-item menu-item-type-post_type menu-item-object-page nav-item"><a href="https://academy.iccwbo.org/about-us/" class="nav-link">About us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page nav-item"><a href="https://academy.iccwbo.org/knowledge-hub/" class="nav-link">Knowledge hub</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page nav-item"><a href="https://academy.iccwbo.org/certifications-courses/" class="nav-link">Certifications &#038; courses</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page nav-item"><a href="https://academy.iccwbo.org/for-organisations/" class="nav-link">For organisations</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page nav-item"><a href="https://academy.iccwbo.org/learning-support/" class="nav-link">Learning support</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page nav-item"><a href="https://academy.iccwbo.org/about-us/contact-us/" class="nav-link">Contact us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page nav-item"><a href="https://academy.iccwbo.org/careers/" class="nav-link">Careers</a></li>
+</ul></nav>					</div>
+					<div class="col-lg-3 col-md-7 col-contact">
+						<h3>Contact details</h3>
+
+													<div class="contact-info">
+								<i class="bi bi-envelope"></i>
+								<a href="mailto:info@iccacademy.com.sg">
+									info@iccacademy.com.sg								</a>
+							</div>
+																			<div class="contact-info">
+								<i class="bi bi-telephone"></i>
+								<a href="tel:+6565919981">
+									+6565919981								</a>
+							</div>
+																			<div class="contact-info">
+								<i class="bi bi-geo-alt"></i>
+								133 Cecil Street, #16-03 Keck Seng Tower, Singapore, 069535							</div>
+											</div>
+					<div class="col-lg-3 col-social">
+						<div class="d-flex justify-content-lg-end justify-content-center">
+															<a target="_blank" href="https://www.facebook.com/TheICCAcademy/" aria-label="facebook">
+									<i class="bi bi-facebook"></i>
+								</a>
+																						<a target="_blank" href="https://twitter.com/TheICCAcademy" aria-label="twitter">
+									<i class="bi bi-twitter-x"></i>
+								</a>
+																						<a target="_blank" href="https://www.linkedin.com/school/9332969/" aria-label="linkedin">
+									<i class="bi bi-linkedin"></i>
+								</a>
+																						<a target="_blank" href="https://www.youtube.com/@ICCAcademyOnline" aria-label="youtube">
+									<i class="bi bi-youtube"></i>
+								</a>
+													</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="container">
+				<div class="row"> 
+					<div class="col-lg-6 col-copyright text-lg-start text-center">
+						Copyright 2024 ICC Academy Private Ltd. All rights reserved.					</div>
+					<div class="col-lg-6 col-terms-privacy text-lg-end text-center">
+						<a href="https://academy.iccwbo.org/terms-and-conditions/">Terms of use</a> | <a href="https://academy.iccwbo.org/privacy-policy/">Privacy policy</a>
+					</div>
+				</div><!-- /.row -->
+			</div><!-- /.container -->
+
+					</footer><!-- /#footer -->
+	</div><!-- /#wrapper -->
+	<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/cb-icc-academy/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+					<!-- Start of Async HubSpot Analytics Code -->
+					<script type="text/javascript">
+					(function(d,s,i,r) {
+					if (d.getElementById(i)){return;}
+					var n=d.createElement(s),e=d.getElementsByTagName(s)[0];
+					n.id=i;n.src='//js.hs-analytics.net/analytics/'+(Math.ceil(new Date()/r)*r)+'/242057276.js';
+					e.parentNode.insertBefore(n, e);
+					})(document,"script","hs-analytics",300000);
+					</script>
+					<!-- End of Async HubSpot Analytics Code -->
+				<script async data-wp-strategy="async" id="add-to-calendar-button-js" src="https://academy.iccwbo.org/wp-content/plugins/add-to-calendar-button/build/atcb/3.7.0/atcb.min.js?ver=3.7.0"></script>
+<script id="mainjs-js" src="https://academy.iccwbo.org/wp-content/themes/cb-icc-academy/build/main.js?ver=1789020867"></script>
+<script id="perfmatters-lazy-load-js-before">
+window.lazyLoadOptions={elements_selector:"img[data-src],.perfmatters-lazy,.perfmatters-lazy-css-bg",thresholds:"0px 0px",class_loading:"pmloading",class_loaded:"pmloaded",callback_loaded:function(element){if(element.tagName==="IFRAME"){if(element.classList.contains("pmloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}};window.addEventListener("LazyLoad::Initialized",function(e){var lazyLoadInstance=e.detail.instance;var target=document.querySelector("body");var observer=new MutationObserver(function(mutations){lazyLoadInstance.update()});var config={childList:!0,subtree:!0};observer.observe(target,config);});function perfmattersLazyLoadVideo(e){var t=document.createElement("iframe"),r="ID?";r+=0===e.dataset.query.length?"":e.dataset.query+"&",r+="autoplay=1",t.setAttribute("src",r.replace("ID",e.dataset.src)),e.dataset.referrerpolicy && t.setAttribute("referrerpolicy",e.dataset.referrerpolicy),t.setAttribute("frameborder","0"),t.setAttribute("allowfullscreen","1"),t.setAttribute("allow","accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"),e.dataset.title && t.setAttribute("title",e.dataset.title),e.replaceChild(t,e.firstChild),e.removeAttribute("role"),e.removeAttribute("tabindex"),e.removeAttribute("aria-label"),t.focus()};function perfmattersLazyLoadVideoKeyDown(e,t){"Enter"!==e.key&&" "!==e.key&&"Spacebar"!==e.key||(e.preventDefault(),perfmattersLazyLoadVideo(t))};function perfmattersLazyLoadYouTube(e){perfmattersLazyLoadVideo(e)}
+//# sourceURL=perfmatters-lazy-load-js-before
+</script>
+<script id="perfmatters-lazy-load-js" async src="https://academy.iccwbo.org/wp-content/plugins/perfmatters/js/lazyload.min.js?ver=2.7.2"></script>
+<script id="ubermenu-js-extra">
+var ubermenu_data = {"remove_conflicts":"on","reposition_on_load":"off","intent_delay":"300","intent_interval":"100","intent_threshold":"7","scrollto_offset":"50","scrollto_duration":"1000","responsive_breakpoint":"991","accessible":"on","mobile_menu_collapse_on_navigate":"on","retractor_display_strategy":"responsive","touch_off_close":"on","submenu_indicator_close_mobile":"on","collapse_after_scroll":"on","v":"3.8.5","configurations":["main"],"ajax_url":"https://academy.iccwbo.org/wp-admin/admin-ajax.php","plugin_url":"https://academy.iccwbo.org/wp-content/plugins/ubermenu/","disable_mobile":"off","prefix_boost":"","use_core_svgs":"off","aria_role_navigation":"off","aria_nav_label":"off","aria_expanded":"off","aria_haspopup":"off","aria_hidden":"off","aria_controls":"","aria_responsive_toggle":"off","icon_tag":"i","esc_close_mobile":"on","keyboard_submenu_trigger":"enter","theme_locations":{"main-menu":"Main Navigation Menu","footer-menu":"Footer Menu"}};
+//# sourceURL=ubermenu-js-extra
+</script>
+<script id="ubermenu-js" src="https://academy.iccwbo.org/wp-content/plugins/ubermenu/assets/js/ubermenu.min.js?ver=3.8.5"></script>
+<script id="wp-dom-ready-js" src="https://academy.iccwbo.org/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23"></script>
+<script id="wp-hooks-js" src="https://academy.iccwbo.org/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://academy.iccwbo.org/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="wp-a11y-js" src="https://academy.iccwbo.org/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d"></script>
+<script id="gform_json-js" defer='defer' src="https://academy.iccwbo.org/wp-content/plugins/gravityforms/js/jquery.json.min.js?ver=3.2.3.1"></script>
+<script id="gform_gravityforms-js-extra">
+var gform_i18n = {"datepicker":{"wdOffset":1,"helpTextShort":"Press F1 for help","helpText":"Press the arrow keys to navigate by day, PageUp and PageDown to navigate by month, Alt+PageUp and Alt+PageDown to navigate by year, or Escape to cancel.","openOnFocusHelpText":"Press Down arrow to browse the calendar, or Escape to close.","tooltipTxt":"Press Escape to cancel","disabledTxt":"Disabled","markedTxt":"Selected","prevTxt":"Previous","nextTxt":"Next","monthTxt":"Month","yearTxt":"Year","months":["January","February","March","April","May","June","July","August","September","October","November","December"],"days":[{"s":"S","l":"Sunday"},{"s":"M","l":"Monday"},{"s":"T","l":"Tuesday"},{"s":"W","l":"Wednesday"},{"s":"T","l":"Thursday"},{"s":"F","l":"Friday"},{"s":"S","l":"Saturday"}]}};
+var gf_legacy_multi = [];
+var gform_gravityforms = {"strings":{"invalid_file_extension":"This type of file is not allowed. Must be one of the following:","file_uploaded":"File uploaded","delete_file":"Delete this file","in_progress":"in progress","file_exceeds_limit":"File exceeds size limit","illegal_extension":"This type of file is not allowed.","max_reached":"Maximum number of files reached","unknown_error":"There was a problem while saving the file on the server","currently_uploading":"Please wait for the uploading to complete","cancel":"Cancel","cancel_upload":"Cancel this upload","cancelled":"Cancelled","error":"Error","message":"Message"},"vars":{"images_url":"https://academy.iccwbo.org/wp-content/plugins/gravityforms/images"}};
+var gf_global = {"gf_currency_config":{"name":"U.S. Dollar","symbol_left":"$","symbol_right":"","symbol_padding":"","thousand_separator":",","decimal_separator":".","decimals":2,"code":"USD"},"base_url":"https://academy.iccwbo.org/wp-content/plugins/gravityforms","number_formats":[],"version_hash":"2333e9917e85b3ebea839c272edc6170","countries":{"AF":"Afghanistan","AX":"\u00c5land Islands","AL":"Albania","DZ":"Algeria","AS":"American Samoa","AD":"Andorra","AO":"Angola","AI":"Anguilla","AQ":"Antarctica","AG":"Antigua and Barbuda","AR":"Argentina","AM":"Armenia","AW":"Aruba","AU":"Australia","AT":"Austria","AZ":"Azerbaijan","BS":"Bahamas","BH":"Bahrain","BD":"Bangladesh","BB":"Barbados","BY":"Belarus","BE":"Belgium","BZ":"Belize","BJ":"Benin","BM":"Bermuda","BT":"Bhutan","BO":"Bolivia","BQ":"Bonaire, Sint Eustatius and Saba","BA":"Bosnia and Herzegovina","BW":"Botswana","BV":"Bouvet Island","BR":"Brazil","IO":"British Indian Ocean Territory","BN":"Brunei Darussalam","BG":"Bulgaria","BF":"Burkina Faso","BI":"Burundi","CV":"Cabo Verde","KH":"Cambodia","CM":"Cameroon","CA":"Canada","KY":"Cayman Islands","CF":"Central African Republic","TD":"Chad","CL":"Chile","CN":"China","CX":"Christmas Island","CC":"Cocos Islands","CO":"Colombia","KM":"Comoros","CD":"Congo, Democratic Republic of the","CG":"Congo","CK":"Cook Islands","CR":"Costa Rica","CI":"C\u00f4te d'Ivoire","HR":"Croatia","CU":"Cuba","CW":"Cura\u00e7ao","CY":"Cyprus","CZ":"Czechia","DK":"Denmark","DJ":"Djibouti","DM":"Dominica","DO":"Dominican Republic","EC":"Ecuador","EG":"Egypt","SV":"El Salvador","GQ":"Equatorial Guinea","ER":"Eritrea","EE":"Estonia","SZ":"Eswatini","ET":"Ethiopia","FK":"Falkland Islands","FO":"Faroe Islands","FJ":"Fiji","FI":"Finland","FR":"France","GF":"French Guiana","PF":"French Polynesia","TF":"French Southern Territories","GA":"Gabon","GM":"Gambia","GE":"Georgia","DE":"Germany","GH":"Ghana","GI":"Gibraltar","GR":"Greece","GL":"Greenland","GD":"Grenada","GP":"Guadeloupe","GU":"Guam","GT":"Guatemala","GG":"Guernsey","GN":"Guinea","GW":"Guinea-Bissau","GY":"Guyana","HT":"Haiti","HM":"Heard Island and McDonald Islands","VA":"Holy See","HN":"Honduras","HK":"Hong Kong","HU":"Hungary","IS":"Iceland","IN":"India","ID":"Indonesia","IR":"Iran","IQ":"Iraq","IE":"Ireland","IM":"Isle of Man","IL":"Israel","IT":"Italy","JM":"Jamaica","JP":"Japan","JE":"Jersey","JO":"Jordan","KZ":"Kazakhstan","KE":"Kenya","KI":"Kiribati","KP":"Korea, Democratic People's Republic of","KR":"Korea, Republic of","KW":"Kuwait","KG":"Kyrgyzstan","LA":"Lao People's Democratic Republic","LV":"Latvia","LB":"Lebanon","LS":"Lesotho","LR":"Liberia","LY":"Libya","LI":"Liechtenstein","LT":"Lithuania","LU":"Luxembourg","MO":"Macao","MG":"Madagascar","MW":"Malawi","MY":"Malaysia","MV":"Maldives","ML":"Mali","MT":"Malta","MH":"Marshall Islands","MQ":"Martinique","MR":"Mauritania","MU":"Mauritius","YT":"Mayotte","MX":"Mexico","FM":"Micronesia","MD":"Moldova","MC":"Monaco","MN":"Mongolia","ME":"Montenegro","MS":"Montserrat","MA":"Morocco","MZ":"Mozambique","MM":"Myanmar","NA":"Namibia","NR":"Nauru","NP":"Nepal","NL":"Netherlands","NC":"New Caledonia","NZ":"New Zealand","NI":"Nicaragua","NE":"Niger","NG":"Nigeria","NU":"Niue","NF":"Norfolk Island","MK":"North Macedonia","MP":"Northern Mariana Islands","NO":"Norway","OM":"Oman","PK":"Pakistan","PW":"Palau","PS":"Palestine, State of","PA":"Panama","PG":"Papua New Guinea","PY":"Paraguay","PE":"Peru","PH":"Philippines","PN":"Pitcairn","PL":"Poland","PT":"Portugal","PR":"Puerto Rico","QA":"Qatar","RE":"R\u00e9union","RO":"Romania","RU":"Russian Federation","RW":"Rwanda","BL":"Saint Barth\u00e9lemy","SH":"Saint Helena, Ascension and Tristan da Cunha","KN":"Saint Kitts and Nevis","LC":"Saint Lucia","MF":"Saint Martin","PM":"Saint Pierre and Miquelon","VC":"Saint Vincent and the Grenadines","WS":"Samoa","SM":"San Marino","ST":"Sao Tome and Principe","SA":"Saudi Arabia","SN":"Senegal","RS":"Serbia","SC":"Seychelles","SL":"Sierra Leone","SG":"Singapore","SX":"Sint Maarten","SK":"Slovakia","SI":"Slovenia","SB":"Solomon Islands","SO":"Somalia","ZA":"South Africa","GS":"South Georgia and the South Sandwich Islands","SS":"South Sudan","ES":"Spain","LK":"Sri Lanka","SD":"Sudan","SR":"Suriname","SJ":"Svalbard and Jan Mayen","SE":"Sweden","CH":"Switzerland","SY":"Syria Arab Republic","TW":"Taiwan","TJ":"Tajikistan","TZ":"Tanzania, the United Republic of","TH":"Thailand","TL":"Timor-Leste","TG":"Togo","TK":"Tokelau","TO":"Tonga","TT":"Trinidad and Tobago","TN":"Tunisia","TR":"T\u00fcrkiye","TM":"Turkmenistan","TC":"Turks and Caicos Islands","TV":"Tuvalu","UG":"Uganda","UA":"Ukraine","AE":"United Arab Emirates","GB":"United Kingdom","US":"United States","UY":"Uruguay","UM":"US Minor Outlying Islands","UZ":"Uzbekistan","VU":"Vanuatu","VE":"Venezuela","VN":"Viet Nam","VG":"Virgin Islands, British","VI":"Virgin Islands, U.S.","WF":"Wallis and Futuna","EH":"Western Sahara","YE":"Yemen","ZM":"Zambia","ZW":"Zimbabwe"},"strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+//# sourceURL=gform_gravityforms-js-extra
+</script>
+<script id="gform_gravityforms-js" defer='defer' src="https://academy.iccwbo.org/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=3.2.3.1"></script>
+<script id="gform_placeholder-js" defer='defer' src="https://academy.iccwbo.org/wp-content/plugins/gravityforms/js/placeholders.jquery.min.js?ver=3.2.3.1"></script>
+<script id="gform_gravityforms_utils-js" defer='defer' src="https://academy.iccwbo.org/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js?ver=d7e103405223e60d2719f4c330fd11cf"></script>
+<script id="gform_gravityforms_theme_vendors-js" defer='defer' src="https://academy.iccwbo.org/wp-content/plugins/gravityforms/assets/js/dist/vendor-theme.min.js?ver=ddae8d403393f0e5eaeedeb511ce46e0"></script>
+<script id="gform_gravityforms_theme-js-extra">
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"2333e9917e85b3ebea839c272edc6170"},"ajax":{"ajaxurl":"https://academy.iccwbo.org/wp-admin/admin-ajax.php","ajax_submission_nonce":"fbbbfb1511","i18n":{"step_announcement":"Step %1$s of %2$s, %3$s","unknown_error":"There was an unknown error processing your request. Please try again.","error_403":"The request was blocked (403 error) for unknown security reasons. Remove any code-like text (scripts or DB queries) and try again."}}}},"fields":{"repeater":{"strings":{"item_added":"added.","item_removed":"removed.","renumbered":"and above renumbered.","max_items":"You have reached the maximum number of repeated items.","confirm_delete":"Are you sure you want to remove {label} {number}?"}}},"hmr_dev":"","public_path":"https://academy.iccwbo.org/wp-content/plugins/gravityforms/assets/js/dist/","config_nonce":"79b5737830"};
+//# sourceURL=gform_gravityforms_theme-js-extra
+</script>
+<script id="gform_gravityforms_theme-js" defer='defer' src="https://academy.iccwbo.org/wp-content/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=a8d4a7930ad691a22b10c3831d089a1e"></script>
+<script id="shared-counts-js-extra">
+var shared_counts = {"social_tracking":"1"};
+//# sourceURL=shared-counts-js-extra
+</script>
+<script id="shared-counts-js" src="https://academy.iccwbo.org/wp-content/plugins/shared-counts/assets/js/shared-counts.min.js?ver=1.5.0"></script>
+<script>
+gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 1) {if(typeof Placeholders != 'undefined'){
+                        Placeholders.enable();
+                    }} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } );
+</script>
+<script>
+gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "1", currentPage: "1", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_1" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_1";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_1" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 1, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );
+</script>
+<script id="perfmatters-delayed-scripts-js">(function(){window.pmDC=0;if(window.pmDT){var e=setTimeout(d,window.pmDT*1e3)}const t=["keydown","mousedown","mousemove","wheel","touchmove","touchstart","touchend"];const n={normal:[],defer:[],async:[]};const o=[];const i=[];var r=false;var a="";window.pmIsClickPending=false;t.forEach(function(e){window.addEventListener(e,d,{passive:true})});if(window.pmDC){window.addEventListener("touchstart",b,{passive:true});window.addEventListener("mousedown",b)}function d(){if(typeof e!=="undefined"){clearTimeout(e)}t.forEach(function(e){window.removeEventListener(e,d,{passive:true})});if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",s)}else{s()}}async function s(){c();u();f();m();await w(n.normal);await w(n.defer);await w(n.async);await p();document.querySelectorAll("link[data-pmdelayedstyle]").forEach(function(e){e.setAttribute("href",e.getAttribute("data-pmdelayedstyle"))});window.dispatchEvent(new Event("perfmatters-allScriptsLoaded")),E().then(()=>{h()})}function c(){let o={};function e(t,e){function n(e){return o[t].delayedEvents.indexOf(e)>=0?"perfmatters-"+e:e}if(!o[t]){o[t]={originalFunctions:{add:t.addEventListener,remove:t.removeEventListener},delayedEvents:[]};t.addEventListener=function(){arguments[0]=n(arguments[0]);o[t].originalFunctions.add.apply(t,arguments)};t.removeEventListener=function(){arguments[0]=n(arguments[0]);o[t].originalFunctions.remove.apply(t,arguments)}}o[t].delayedEvents.push(e)}function t(t,n){const e=t[n];Object.defineProperty(t,n,{get:!e?function(){}:e,set:function(e){t["perfmatters"+n]=e}})}e(document,"DOMContentLoaded");e(window,"DOMContentLoaded");e(window,"load");e(document,"readystatechange");t(document,"onreadystatechange");t(window,"onload")}function u(){let n=window.jQuery;Object.defineProperty(window,"jQuery",{get(){return n},set(t){if(t&&t.fn&&!o.includes(t)){t.fn.ready=t.fn.init.prototype.ready=function(e){if(r){e.bind(document)(t)}else{document.addEventListener("perfmatters-DOMContentLoaded",function(){e.bind(document)(t)})}};const e=t.fn.on;t.fn.on=t.fn.init.prototype.on=function(){if(this[0]===window){function t(e){e=e.split(" ");e=e.map(function(e){if(e==="load"||e.indexOf("load.")===0){return"perfmatters-jquery-load"}else{return e}});e=e.join(" ");return e}if(typeof arguments[0]=="string"||arguments[0]instanceof String){arguments[0]=t(arguments[0])}else if(typeof arguments[0]=="object"){Object.keys(arguments[0]).forEach(function(e){delete Object.assign(arguments[0],{[t(e)]:arguments[0][e]})[e]})}}return e.apply(this,arguments),this};o.push(t)}n=t}})}function f(){document.querySelectorAll("script[type=pmdelayedscript]").forEach(function(e){if(e.hasAttribute("src")){if(e.hasAttribute("defer")&&e.defer!==false){n.defer.push(e)}else if(e.hasAttribute("async")&&e.async!==false){n.async.push(e)}else{n.normal.push(e)}}else{n.normal.push(e)}})}function m(){var o=document.createDocumentFragment();[...n.normal,...n.defer,...n.async].forEach(function(e){var t=e.getAttribute("src");if(t){var n=document.createElement("link");n.href=t;if(e.getAttribute("data-perfmatters-type")=="module"){n.rel="modulepreload"}else{n.rel="preload";n.as="script"}o.appendChild(n)}});document.head.appendChild(o)}async function w(e){var t=e.shift();if(t){await l(t);return w(e)}return Promise.resolve()}async function l(t){await v();return new Promise(function(e){const n=document.createElement("script");[...t.attributes].forEach(function(e){let t=e.nodeName;if(t!=="type"){if(t==="data-perfmatters-type"){t="type"}n.setAttribute(t,e.nodeValue)}});if(t.hasAttribute("src")){n.addEventListener("load",e);n.addEventListener("error",e)}else{n.text=t.text;e()}t.parentNode?t.parentNode.replaceChild(n,t):e()})}async function p(){r=true;await v();document.dispatchEvent(new Event("perfmatters-DOMContentLoaded"));await v();window.dispatchEvent(new Event("perfmatters-DOMContentLoaded"));await v();document.dispatchEvent(new Event("perfmatters-readystatechange"));await v();if(document.perfmattersonreadystatechange){document.perfmattersonreadystatechange()}await v();window.dispatchEvent(new Event("perfmatters-load"));await v();if(window.perfmattersonload){window.perfmattersonload()}await v();o.forEach(function(e){e(window).trigger("perfmatters-jquery-load")})}async function v(){return new Promise(function(e){requestAnimationFrame(e)})}function h(){window.removeEventListener("touchstart",b,{passive:true});window.removeEventListener("mousedown",b);i.forEach(e=>{if(e.target.outerHTML===a){e.target.dispatchEvent(new MouseEvent("click",{view:e.view,bubbles:true,cancelable:true}))}})}function E(){return new Promise(e=>{window.pmIsClickPending?g=e:e()})}function y(){window.pmIsClickPending=true}function g(){window.pmIsClickPending=false}function L(e){e.target.removeEventListener("click",L);C(e.target,"pm-onclick","onclick");i.push(e),e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();g()}function b(e){if(e.target.tagName!=="HTML"){if(!a){a=e.target.outerHTML}window.addEventListener("touchend",A);window.addEventListener("mouseup",A);window.addEventListener("touchmove",k,{passive:true});window.addEventListener("mousemove",k);e.target.addEventListener("click",L);C(e.target,"onclick","pm-onclick");y()}}function k(e){window.removeEventListener("touchend",A);window.removeEventListener("mouseup",A);window.removeEventListener("touchmove",k,{passive:true});window.removeEventListener("mousemove",k);e.target.removeEventListener("click",L);C(e.target,"pm-onclick","onclick");g()}function A(e){window.removeEventListener("touchend",A);window.removeEventListener("mouseup",A);window.removeEventListener("touchmove",k,{passive:true});window.removeEventListener("mousemove",k)}function C(e,t,n){if(e.hasAttribute&&e.hasAttribute(t)){event.target.setAttribute(n,event.target.getAttribute(t));event.target.removeAttribute(t)}}})();</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a694fc65df69a3a2',t:'MTc5NzE2NTA4Nw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a694fc65df69a3a2',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
