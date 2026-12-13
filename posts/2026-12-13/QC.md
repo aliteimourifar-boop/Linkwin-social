@@ -7,7 +7,7 @@ OVERRIDES.md: no unused section for 13 Dec 2026 (latest dated override is 2026-1
 | Asset | Result |
 |---|---|
 | @linkwinco Persian carousel — proforma invoice (5 slides) | PASS — ready for approval |
-| @linkwinco Persian Reel — FOB vs CIF risk vs cost (26.0 s) | **NOT PUBLISHABLE** — Persian voiceover missing (ElevenLabs quota exhausted: 16 credits left, 404 required). Picture, subtitles, music, cover and Story encode are done. |
+| @linkwinco Persian Reel — FOB vs CIF risk vs cost (30.0 s) | **PASS** (updated ~21:45 Asia/Shanghai) — Persian voiceover generated with ElevenLabs Behdad, subtitles re-synced, music ducked. See section 2 update. |
 | @linkwinco_en English carousel — certificate of origin (5 slides, manual delivery) | PASS — ready for manual delivery to Ali |
 
 ## 1. Persian carousel — پیش‌فاکتور
@@ -56,3 +56,14 @@ OVERRIDES.md: no unused section for 13 Dec 2026 (latest dated override is 2026-1
 
 ## 4. Archived sync
 - Windsor evening read succeeded: 34 live media (13 Nov–12 Dec), same as the noon audit. No newly archived feed posts; evening re-sync note appended to archived-reuse-backlog.md. Nothing disconnected or reconnected.
+
+
+## 2b. Update — Persian Reel finished with voiceover (13 Dec 2026, ~21:45 Asia/Shanghai)
+- ElevenLabs reconnected. account_get_usage before generation: tier free, 0 of 10,000 used. Voiceover generated successfully: voice **Behdad** (VRh7JKjRinXloWyY9m6H, Persian, warm/authoritative), model eleven_v3, one take, 404 credits. Usage after: 404 of 10,000 used → 9,596 credits remaining. Script vo-fa.txt unchanged.
+- Duration: raw VO 36.64 s > 26 s cut and > 30 s Reel limit. VO time-stretched 1.26x (rubberband, pitch preserved) to 29.08 s; Reel extended to 30.0 s (15 bars). Cuts remain on 2.0 s bar lines at 4/8/12/16/20 s; end card 20–30 s continues the same Pexels aerial (px30262129) from the original file, still moving. Renderer: scripts/2026-12-13-reel-vo.py.
+- Subtitles re-synced to the stretched VO using the ElevenLabs word alignment: 0.00–3.84 hook · 3.85–9.22 «نه…» · 9.23–14.82 CIF cost vs risk · 14.83–21.59 clause C / A · 21.60–25.09 FCA / CIP · 25.10–29.60 CTA.
+- Subtitle clipping found and fixed: at the original 50 px, three lines were wider than the 852 px safe width (x 88–940) and ran off the left edge (e.g. «فکر می‌کنید ریسک هم تا مقصد با فروشنده است؟», «پوشش بیشتر می‌خواهید؟ کلوز A را در قرارداد شرط کنید.»). Subtitles now Vazirmatn SemiBold 42 px; the clause A sentence is split onto its own line (3-line block). All lines now fully inside the frame, above y 1430 and below the top area; logo unaffected. Cover re-exported from the new render (same fix).
+- Visual QC on 18 extracted frames (reel/qc-frames/): Persian shaping, RTL and ZWNJ correct, no clipping, subtitles clear of top 220 px, bottom 320 px and right UI. Logo all-white #F6F3EC, ~66 % opacity, drop shadow only, lower-left at left 88 / top 1478, unchanged.
+- Audio: music ducked under the voice (about −12 dB during speech, recovers in pauses); speech clearly dominant. Reel −14.1 LUFS integrated, true peak −1.6 dBTP. Story (H.264 yuv420p ~4.9 Mbps, AAC 44.1 kHz, +faststart) −14.2 LUFS, true peak −1.5 dBTP.
+- PRC compliance: script unchanged, neutral Incoterms explainer. PASS.
+- Result: **PASS** — ready to publish Reel + Story.
