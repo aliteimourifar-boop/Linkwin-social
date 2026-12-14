@@ -1,0 +1,20 @@
+Shipped on time, but the bank is holding your letter of credit payment?
+
+Under a letter of credit, the banks deal with documents, not with the goods. Article 14(a) of UCP 600 says a bank examines a presentation to determine, on the basis of the documents alone, whether or not the documents appear on their face to constitute a complying presentation.
+
+Time limits that matter:
+1. Each bank, whether nominated, confirming or issuing, has a maximum of five banking days following the day of presentation to determine if a presentation is complying (Article 14(b)).
+2. A presentation that includes one or more original transport documents must be made by or on behalf of the beneficiary not later than 21 calendar days after the date of shipment, but in any event not later than the expiry date of the credit (Article 14(c)).
+3. Data in a document need not be identical to, but must not conflict with, data in that document, any other stipulated document or the credit (Article 14(d)).
+
+Buyer and seller tip: before the documents go to the bank, check every document against the credit, line by line: names, descriptions, amounts, dates and shipping details. A conflict found before presentation is far easier to fix than one found by the bank.
+
+Save this for your next letter of credit shipment and send it to your finance team. For support with export documents from China, DM us or visit linkwinco.com
+
+Source (accessed 14 Dec 2026): ICC Uniform Customs and Practice for Documentary Credits, UCP 600, Article 14.
+
+Footage: container port and office scenes from Mixkit, Mixkit Stock Video Free License.
+Music: "Happy Home" by Michael Ramir C., Mixkit Stock Music Free License.
+Voiceover: Logan voice, generated with ElevenLabs.
+
+#LetterOfCredit #UCP600 #TradeFinance #ChinaSourcing #ExportDocuments #LinkWinTrading

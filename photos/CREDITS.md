@@ -124,3 +124,8 @@ Music 2026-12-07 (Reel + Story): “Ramp It Up” by Ahjay Stelino (rhythmic und
   - Pexels 32747078 · Toàn BDS · Pexels License
   - Pexels 3840442 · Tom Fisk · Pexels License
 - Music 2026-12-13: Michael Ramir C., "Turn This Up a Little Louder!" (pop, ~120 BPM) · Mixkit track 1048, https://assets.mixkit.co/music/1048/1048.mp3 · Mixkit Stock Music Free License (https://mixkit.co/license/#musicFree)
+
+- container-depot-leixoes-trainlearngrow.jpg · Container depot near the Port of Leixões (Portugal) · TrainLearnGrow · Wikimedia Commons · CC BY-SA 4.0 · resized to 3000×2250 · used 2026-12-14 (Persian carousel demurrage vs detention, slides 1 and 5)
+- wooden-pallets-stacked-groto-wcarter.jpg · Stacked wooden pallets · Groto / Wcarter (library hold) · downloaded 2026-12-14 · held; not used on today's published slides (Reel uses Mixkit workshop footage)
+- Footage 2026-12-14 Reel “Kiln Stamp” (ISPM 15 / IPPC mark, Persian), Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree); real carpentry/workshop + port clips graded warm; ids used as fa-39696, fa-39699, fa-771, fa-778, fa-4445, fa-4011 under /workspace/lw-1214/reelwork
+- Music 2026-12-14: Michael Ramir C., “Funkee Monkeee” · Mixkit Stock Music Free License (https://mixkit.co/license/#musicFree) · credited in the Reel caption · ducked under Behdad Persian VO · finished Reel −14.3 LUFS, TP −1.4 dBTP

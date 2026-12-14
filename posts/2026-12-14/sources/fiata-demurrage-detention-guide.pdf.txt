@@ -1,0 +1,482 @@
+Best practices as proposed by FIATA
+
+
+
+
+   DEMURRAGE AND
+   DETENTION IN
+   CONTAINER SHIPPING
+
+
+
+
+fiata.com
+                                                Best practices as proposed by FIATA
+                                                DEMURRAGE AND
+                                                DETENTION IN
+                                                CONTAINER SHIPPING
+                                                The FIATA Working Group Sea Transport has
+                                                produced this best practice guide to assist
+                                                both FIATA National Associations and their
+                                                individual Member freight forwarders.
+
+
+                                                Working Group Sea Transport is             from which industry sector, can see
+                                                comprised of freight forwarders and        the logic and validity in each of the
+                                                trade association staff that specialise    scenarios; clear, transparent and to
+                                                in maritime transport whether as           the point. It is hoped that the guide
+                                                practitioners or in advising on            will create a better understanding of
+                                                disputes and legal issues that may         this subject for readers who are not so
+                                                arise. The working group is managed        deeply involved in maritime transport.
+                                                by the FIATA Secretariat and usually
+                                                meets three times each year in             In lieu of intervention by regulatory
+                                                February, June and at the FIATA World      authorities, this document aims to
+                                                Congress. The working group is part        examine the current situation and
+                                                of the FIATA Multimodal Transport          outline best practices that could
+                                                Institute (MTI) and reports at the FIATA   be implemented voluntarily by all
+                                                Spring Headquarters session and at         parties moving cargo through ports.
+                                                the FIATA World Congress.                  These best practices may help reduce
+                                                                                           unnecessary supply chain costs and
+                                                Demurrage and detention charges are        inefficient behaviour that lead to
+                                                intensely disliked by customers using      detention and demurrage charges.
+                                                maritime transport and should be
+                                                avoided whenever possible. This guide      Anti-trust and Competition Laws
+                                                identifies the legitimate reasons why      worldwide prohibit representative
+                                                charges can be incurred but further        bodies such as FIATA from any
+                                                explores situations where charges can      involvement in commercial action.
+                                                be minimised or avoided.                   However, FIATA suggests that
+                                                                                           commercial partners can use
+                                                The intention of this best practice        this guide to argue their case in
+                                                guide is that any reader, no matter        commercial disputes.
+
+
+
+                                                  For further information about the activities of FIATA Working Group
+                                                  Sea Transport or to make comments about this guide, please contact
+                                                  the FIATA Secretariat info@fiata.com
+
+
+
+
+Demurrage and Detention in Container Shipping                                                                   fiata.com Page 1 of 9
+EXECUTIVE SUMMARY
+Demurrage and detention charges are an important tool for shipping
+lines to ensure the efficient use of their container stock which
+represents a substantial investment. For shipping lines, it is essential
+to turn around their containers as fast as possible, consequently
+merchants who use containers for longer periods should be
+discouraged from this practice.
+
+
+  In principle, demurrage and detention tariffs have two main purposes:
+  • Compensation to the shipping line for the use of its container.
+  • Encouragement for the merchant to return the container as soon as
+     possible for the shipping line to re-use it and have a fast turnaround.
+
+
+
+
+  It is an obligation for shipping lines to provide a reasonable free
+  period to allow the merchant a realistic period of time for:
+  • the loading and delivery of the container for an export.
+  • the pick-up, unloading and return of the empty container for an import.
+
+
+
+
+During the last few years, free time            In this context, the FMC (Federal          In lieu of intervention by regulatory
+periods have been reduced and tariffs           Maritime Commission of the USA)            authorities, this document aims to
+for demurrage and detention have                started an investigation referred to       examine the current situation and
+increased considerably. Shipping                as “Fact Finding 28”. This is focused      outline best practices that could be
+lines have been accused of abusing              on “the practices of vessel operating      implemented voluntarily by all parties
+their position by charging unjust and           common carriers and marine terminal        moving cargo through ports. These best
+unreasonable demurrage and detention            operators related to detention and         practices may help reduce unnecessary
+to the merchant. The opinion prevails           demurrage charges.” The Commission         supply chain costs and inefficient
+that shipping lines abuse such charges          undertook this investigation as a result   behaviour that lead to detention and
+in order to increase income and profits.        of a petition and testimony from a         demurrage charges.
+Drewry reported in 2016 “…additional            coalition of shippers, intermediaries,
+revenue from demurrage that is outside          and container transport interests. Those
+of the freight helped …….to push them           interests requested FMC guidance
+back into the black.”                           on what constituted “reasonable”
+                                                detention and demurrage charges
+                                                under U.S. law.
+
+
+
+
+Demurrage and Detention in Container Shipping                                                                  fiata.com Page 2 of 9
+DEFINITIONS
+There are various                               Demurrage
+                                                The charge that the merchant pays
+                                                                                          Demurrage time - import
+                                                                                          For import cargo, the demurrage time
+publications and                                for the use of the container within the   is the period from container discharge
+                                                terminal beyond the free time period.     from the vessel until gate-out of the full
+tariffs that contain                                                                      container from the terminal.
+definitions. For the                            Detention
+                                                The charge that the merchant pays         Demurrage time - export
+purpose of this                                 for the use of the container outside of   For export cargo, the demurrage time
+document FIATA has                              the terminal or depot, beyond the free    is the period from gate-in of the full
+                                                time period.                              container into the terminal until the full
+decided to use the                                                                        container is loaded on board a vessel.
+following definitions:                          Merged demurrage & detention
+                                                The charge paid by the merchant           Detention time - import
+                                                for the use of containers beyond the      For import cargo, the detention time
+                                                free time period, when demurrage          is the period from gate-out of the full
+                                                and detention are merged into one         container until gate-in of the empty
+                                                single period.                            container into the restoration point.
+
+                                                Free time                                 Detention time - export
+                                                The period of time offered to the         For export cargo, the detention time
+                                                merchant free of charge, beyond           is the period from the pick-up of the
+                                                which demurrage and detention             empty container from the terminal or
+                                                charges apply.                            depot until gate-in of the full container
+                                                                                          in the terminal.
+                                                Storage charges
+                                                Related costs (but not limited to quay
+                                                rent) charged by terminal operators
+                                                for containers staying on the ground.
+                                                These charges are usually passed by
+                                                the terminal operator to the shipping
+                                                line where a margin may be added.
+
+
+
+
+Demurrage and Detention in Container Shipping                                                                    fiata.com Page 3 of 9
+BEST PRACTICES
+The objective of FIATA is to recommend “best practices” that
+should be considered by commercial partners in their relations
+and dealings. This paragraph summarizes the scenarios in which
+demurrage and detention is charged, followed by the proposed
+“best practices” for commercial partners to consider in their
+negotiations. Justifications should also be provided.
+
+DEMURRAGE AND DETENTION FOR EXTREMELY LONG PERIODS
+
+  Scenario                                      Best practice
+  Containers are blocked for an                 It is unreasonable to insist on indefinite   this contractual obligation, the practice
+  unusual and extremely long                    accumulation of demurrage and                of shipping lines to refer to the contract
+  period of time, usually due to                detention charges. There should be a         of carriage by charging demurrage or
+  legal disputes or other highly                limit on charges accrued that represent      detention is highly questionable.
+  exceptional reasons. There are                a reasonable compensation for the
+  known cases in which demurrage                shipping lines in relation to the value of   Instead of insisting on the continuous
+  and detention charges accrued                 the container.                               charging of demurrage and detention,
+  to 20 times and more than the                                                              FIATA is also of the opinion that it is the
+  value of the container itself. In one         FIATA is of the opinion that there is        responsibility of the shipping lines to
+  extreme example, an FMC witness               no legal base for charging demurrage         proactively act in good faith in finding
+  noted that it would have been less            and detention for an indefinite period       solutions, for example by proposing
+  expensive to park their container             of time. Under the contract of carriage      unloading of containers – if possible.
+  in midtown Manhattan than at the              covered by the Bill of Lading the
+  Port of New York/New Jersey.                  merchant is indeed obliged to take           FIATA suggests that commercial
+                                                delivery of the container. However,          partners negotiate limits to the accrual
+                                                should circumstances such as a legal         of demurrage or detention charges to
+                                                dispute or Customs issue make it             a maximum, ideally the value of the
+                                                impossible for the merchant to fulfil        purchase price of a new container.
+
+
+
+
+DEMURRAGE AND DETENTION FOR CIRCUMSTANCES BEYOND THE MERCHANT’S CONTROL
+
+  Scenario                                      Best practice
+  Various events such as bad                    The lack of contractual privity between      FIATA suggests taking into
+  weather conditions, labour strikes,           supply chain partners at ports is one        consideration the tendency for
+  and (above all) terminal congestion           of the key issues under investigation        congestion due to the higher peak
+  have led to the inability of                  by the FMC in Fact Finding 28. Entities      cargo handling times related to newer,
+  merchants to have their containers            (including merchants) that do not have       larger container ships and shipping line
+  released by the terminals. Labour             contractual recourse to entities that        alliances and consolidations.
+  issues, choice of terminal, and               cause delays leading to detention and
+  terminal congestion related to the            demurrage charges, should not be             FIATA suggests that commercial
+  impact of increasing size of vessels          responsible for those charges when the       partners negotiate terms to extend free
+  on ports and terminals that are               terminal is not able to release or receive   time for a period that is equal to the
+  already geographically constrained            the container(s) in question. There is       duration of the inability of:
+  are examples of issues that are               no logic insisting on a charge that is
+                                                                                             • the terminals to release a container
+  within the control of supply chain            supposed to motivate the merchant to
+                                                                                                for import or receive a container for
+  partners, but beyond the control of           pick up or return a container quickly if
+                                                                                                export.
+  the merchant. These issues lead to            the terminal is not able to comply with
+                                                                                             • the depots to receive an empty
+  detention and demurrage charges               this request.
+                                                                                                container.
+  for merchants who are unable to
+  obtain release of laden containers
+  or return empty containers through
+  no fault of their own..
+
+
+Demurrage and Detention in Container Shipping                                                                       fiata.com Page 4 of 9
+DEMURRAGE AND DETENTION FOR PERIODS IN WHICH CONTAINERS ARE BLOCKED
+
+
+  Scenario                                      Best practice
+  Containers are used to cross                  FIATA suggests that commercial
+  borders and the goods loaded in               partners negotiate terms where neither
+  them require Customs clearance                partner is victimized by bureaucratic
+  and control. Depending on the                 inefficiency so that daily charges are
+  commodity and the requirements                kept to the minimum when delays are
+  of Customs, the process may take              caused by Government and not by the
+  extra time. Customs authorities               private parties involved.
+  may also decide to inspect
+  containers or block goods for                 The merchant should only be charged
+  import.                                       for “compensation to the shipping
+                                                line for the use of the container”.
+  In all mentioned cases, the                   The second element related to
+  merchant is thwarted from picking             “encouragement for the merchant to
+  up the containers.                            pick up and return the equipment as
+                                                soon as possible” should be waived.
+
+
+
+
+DEMURRAGE AND DETENTION FOR CONTAINERS IN MERCHANT HAULAGE
+
+
+  Scenario                                      Best practice
+  Pre-carriage to the port as well as           When arranging inland haulage,
+  onward carriage can be arranged               shipping lines are in effect competing
+  in carrier haulage as well as in              with the freight forwarders who are
+  merchant haulage. During recent               also their customers. Marketplaces
+  terminal congestion, reports                  become less efficient when entities
+  indicated that shipping lines                 have the power to levy unreasonable
+  charged demurrage to merchants                charges on their competition. No
+  who arranged the transport in                 matter whether the containers move
+  merchant haulage but waived the               in merchant haulage or in carrier
+  charges for merchants who they                haulage there should be equal and
+  arranged the transport in carrier             fair treatment of customers. FIATA
+  haulage. There are indications that           suggests that commercial partners
+  shipping lines abuse their position.          negotiate terms to reduce this unfair
+                                                differentiation.
+
+                                                FIATA also encourages its Member
+                                                Associations to understand the anti-
+                                                trust regulations related to this issue
+                                                in their respective jurisdictions, and to
+                                                advise their members as appropriate.
+
+
+
+
+Demurrage and Detention in Container Shipping                                               fiata.com Page 5 of 9
+DEMURRAGE IN RELATION TO EXPORT CLOSING DATES
+
+  Scenario                                      Advance Manifest Rules                        FIATA suggests that commercial
+  Until a few years ago, the timely             Documentation and VGM closing is              partners negotiate increased demurrage
+  delivery of export containers to the          now often five days prior to the vessel       free periods in order to relieve current
+  port was only limited by the physical         departure, with the physical closing          congestion and allow the merchant
+  closing date and time, being the last         for delivery being three days prior to        more flexibility for the delivery of the
+  day / time for the container to be            vessel departure. At the same time,           export containers, rather than forcing
+  delivered to the terminal in order to         the free demurrage period may have            the merchant into a “rat race” of making
+  ensure loading on board the vessel.           been reduced to only four days prior          the various and narrow closing dates
+  In some ports it was possible to              to vessel departure.                          on time.
+  deliver a container and documents
+  as little as 2 days prior to the              Reduced demurrage free time                   Reasonable free time allowances are
+  departure of the vessel.                      combined with earlier closing times           vitally important to ensuring a level
+                                                has led to an ever smaller window for         playing field for merchant haulage, and
+  With the introduction of various              delivery of the containers.                   for unique scenarios where shippers
+  security related measures, the                                                              and merchants must wait for information
+  deadlines for the delivery of                 Best practice                                 from carriers. For example: a scenario
+  containers to the port has                    Decreasing the free period for export         where the shipper is prepared to
+  increased, but above all there are            demurrage runs counter to the market          provide a VGM or AMS document on
+  additional timescales related to              position of higher peaks and congestion.      the relevant closing days but wishes
+  the export documentation and                  Extending the demurrage free period           to load the container only a day or two
+  information of a container and                would help to relieve such peaks and          later. In this case, the merchant needs
+  its cargo. Among others, these                congestion and allow the merchant             the container number (subject to SOLAS
+  deadlines relate to the following:            more flexibility.                             method 2). But usually the shipping
+                                                                                              line is not able to provide a container
+  • Advance Manifest Rules
+                                                To the extent that ocean carrier alliances,   number unless the empty container has
+  •S OLAS regulation relating to the
+                                                consolidations, and larger container          been picked up. In such scenario the
+    declaration of the Verified Gross
+                                                vessels contribute to higher peaks            merchant may be forced to pick up, load
+    Mass (VGM)
+                                                and congestion, FIATA expects that            and deliver the loaded container well
+                                                shipping lines would consider giving          before the physical closing and in the
+                                                merchants more flexibility through longer     process faces demurrage charges due
+                                                demurrage free periods.                       to the early delivery of the container to
+                                                                                              the terminal.
+
+
+
+
+DEMURRAGE WITH DELAYS IN SAILING
+
+  Scenario                                      Best practice
+  For each vessel, shipping lines               The merchant that ensures delivery
+  announce physical closing dates               of a container within the demurrage
+  for the actual delivery of the                free period and within the closing
+  loaded export container into the              date, should not be penalized with
+  port. Usually export demurrage is             extra charges due to the delay of the
+  calculated as follows:                        vessel departure.
+  “for export cargo, the demurrage
+  time is the period from gate-in of            FIATA suggests that commercial
+  the full container into the terminal          partners negotiate language such as
+  until a full container is loaded on           the following for calculation of export
+  board the vessel”.                            demurrage charges:
+                                                “for export cargo, the demurrage
+  Based on the aforementioned
+                                                time is the period from gate-in of the
+  definition, a container can go into
+                                                full container into the terminal until
+  demurrage because of a delay of
+                                                the announced closing date for the
+  the vessel departure and some
+                                                delivery of the loaded container to
+  shipping lines have enforced this
+                                                the terminal. “
+  method of calculation.
+
+
+
+Demurrage and Detention in Container Shipping                                                                       fiata.com Page 6 of 9
+DEMURRAGE FOR IMPORT CONTAINERS - TIMELY CHARGES AND TRANSPARENCY
+
+  Scenario                                                                              Best practice
+  Import containers that travel on              on behalf of the importer /             FIATA encourages earlier notification
+  a forwarders bill of lading are               consignee. Often the forwarder          of detention and demurrage charges.
+  released to the actual importer /             receives invoices for demurrage         FIATA further proposes consideration
+  consignee by the forwarder, who               charges weeks after the actual          of levying demurrage charges within
+  is the consignee in the shipping              pick up of the container and may        a week of the release of the container
+  line’s bill of lading. After the              have problems to collect related        from the terminal.
+  actual release, the forwarder has             charges from the importer /
+  no control when the container is              consignee. Accrued charges can          FIATA also encourages more data
+  picked up from the terminal                   be substantial.                         sharing in the maritime supply
+                                                                                        chain which would lead to more
+                                                                                        transparency of related information.
+
+
+
+DEMURRAGE FREE TIME LIMITATION AND HIGHER PEAKS IN TERMINALS
+
+  Scenario                                                                              Best practice
+  In recent years, the free time                The introduction of Ultra Large         In view of the ever-increasing peaks
+  demurrage period has decreased                Container Vessels (ULCV) has led        and related landside concentration
+  considerably. With this decision,             directly to increasing delays and       of pickups and deliveries and to the
+  the time window for merchants                 dwell times within terminals.           extent that ocean carrier alliances,
+  to pick up import containers from                                                     consolidations, and ULCV contribute to
+  the terminal and deliver export               Higher peaks also lead to a bigger      higher peaks and congestion (not only
+  containers to the terminal has                concentration of land side delivery     at the terminal but in the hinterland as
+  been reduced.                                 and pickups, with the result that       well), FIATA expects that shipping lines
+                                                many ports have to deal with            would consider giving merchants more
+  This trend is counterproductive               road congestion as well. Whilst         flexibility through longer demurrage free
+  in an environment in which many               additional land side infrastructure     periods.
+  terminals and land side operations            investment may be required, the
+  are dealing with bigger vessels,              easing of peaks through extended        Instead of decreasing free time periods,
+  bigger peaks, congestions and                 free time periods must be               FIATA suggests that commercial
+  unreliable vessel schedules.                  considered as well.                     partners negotiate an increase in free
+                                                                                        time periods to allow merchants more
+                                                                                        flexibility in their planning.
+
+
+
+DETENTION AND THE ENVIRONMENTALLY DRIVEN MODAL SHIFT
+
+  Scenario                                                                              Best practice
+  In many countries the protection              In terms of global container shipping   Shipping Lines should accept their
+  of the environment is very high on            and logistics the focus is on the       responsibility to contribute to the
+  the agenda and many merchants                 carbon footprint measured for a         protection of the environment by
+  have ecological statements                    container transport from door to        supporting the modal shift. This can
+  and objectives to protect the                 door. In this context, Governments      easily be achieved with extended and
+  environment and reduce their                  are investing in order to promote a     more realistic free detention periods for
+  carbon footprint. In the Paris                modal shift to more environmentally     containers moving inland by barge or
+  agreement on climate change the               friendly modes of transport related     rail in merchant haulage.
+  global community tries to deal                to the pre-carriage and onward
+  with greenhouse gas emissions                 carriage of the containers.             In this context, shipping lines
+  and organisations such as the                                                         should not thwart merchant haulage
+  International Maritime Organisation           However, the round trip of a            services by not releasing or accepting
+  (IMO) set rules to ensure a reduction         container in a more environmentally     containers in inland deports.
+  in ship emissions in general.                 friendly transport by barge or rail
+                                                takes longer and inherits the risk of
+                                                accruing detention charges.
+
+
+Demurrage and Detention in Container Shipping                                                                 fiata.com Page 7 of 9
+DETENTION LIMITATIONS AND MERCHANT HAULAGE
+
+  Scenario                                                                       Best practice
+  The ability of the merchant                   In order to perform merchant     FIATA suggests that commercial
+  to arrange for their own pre-                 haulage and not have             partners negotiate terms that ensure
+  carriage and onward carriage is               disadvantages towards carrier    that merchants can compete on a
+  an essential right that must be               haulage, a reasonable free       level playing field by providing a fair
+  protected. It would be unfortunate            detention period is essential.   and realistic free detention period for
+  if carrier haulage becomes a                                                   containers under merchant haulage.
+  monopoly with merchants being                                                  There is no question that merchant
+  limited in their choice.                                                       haul operations are more flexible and
+                                                                                 cost effective, to the ultimate benefit of
+                                                                                 the cargo owner.
+
+
+
+
+Demurrage and Detention in Container Shipping                                                           fiata.com Page 8 of 9
+CONCLUSION
+FIATA respects that demurrage and detention charges are valid and
+important tools for shipping lines to ensure that their equipment is
+being returned as fast as possible. Merchants exceeding relevant
+free times should be penalized for the use of the container.
+
+
+However, merchants should not be                 FIATA suggests that commercial partners review the following
+subjected to unjust and unreasonable             issues related to demurrage and detention charges and negotiate
+charges. In this context, there are              an agreement to:
+strong indications that shipping lines
+                                                 • Limit the demurrage or detention        to VGM, Advanced Manifest
+abuse the charging of demurrage and
+                                                    accrued to a maximum amount.            requirements and physical closing.
+detention to maximise profits. It is
+understood that shipping lines have              • Extend the free time period in case    • Change the calculation of
+been suffering in a very tough business             the terminal is unable to release /       export demurrage to transfer the
+environment and do everything they                  receive a container by the period         responsibility of vessel delays to
+can to develop revenue streams                      that is equal to the duration of the      the shipping line.
+that are not necessarily derived from               inability.
+                                                                                           • Ensure that demurrage and
+freight, but FIATA does not believe
+                                                 • Limit the charging of demurrage or        detention charges on import
+that merchants should be subjected
+                                                    detention to the item that covers         shipments are charged much
+to predatory pricing of this nature,
+                                                    the “compensation for the shipping        faster, ideally within a week.
+especially as delays often occur
+                                                    line for the use of the container”,
+through no fault of the merchant.                                                          • Help to relieve terminal congestion
+                                                    in case the merchant is unable to
+                                                                                              as well as land side concentration
+                                                    pick up / return a container. The
+                                                                                              of pickups and deliveries due
+                                                    (escalating) item that covers the
+                                                                                              to bigger vessels and higher
+                                                    “encouragement for the merchant
+                                                                                              peaks and allow merchants more
+                                                    to return the container” should be
+                                                                                              flexibility by increasing demurrage
+                                                    waived.
+                                                                                              free periods.
+                                                 • Ensure a level playing field for
+                                                                                           • Support the modal shift towards
+                                                    containers in merchant haulage
+                                                                                              more environmentally friendly
+                                                    and negotiate terms to reduce
+                                                                                              modes of transport by increasing
+                                                    unfair differentiation.
+                                                                                              the detention free period.
+                                                 • Increase export demurrage free
+                                                                                           • FIATA further encourages more
+                                                    periods in order to allow the
+                                                                                              data sharing in the maritime supply
+                                                    merchant more realistic export
+                                                                                              chain which would lead to greater
+                                                    planning and comply with the
+                                                                                              transparency of information related
+                                                    various closing dates related
+                                                                                              to these charges.
+
+
+
+
+FIATA Secretariat, Schaffhauserstr. 104, CH-8152 Glattbrugg, Switzerland
+T: +41 (0)43 211 65 00 E: info@fiata.com W: fiata.com
+September 2018                                                                                                             Page 9 of 9
+

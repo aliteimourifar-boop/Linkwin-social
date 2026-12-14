@@ -1,0 +1,184 @@
+
+Manage Demurrage & Detention Charges: Maersk Freetime Extension | Maersk
+                                        Home
+                                        ...
+                                                    News
+                                                    Expert opinion
+                                        News
+                                        Expert opinion
+Expert opinion        
+Shipping with Maersk Spot: D&D and Freetime
+18 Mar 2024                
+            Share
+                    LinkedIn
+                    Facebook
+                    X.com
+                    WeChat
+                    Email
+                    Copy link
+When you’re already stressed over shipment delays, paying exorbitant demurrage and detention (D&D) charges should be the least of your concerns. 
+Maersk’s Freetime Extension
+ gives you that extra room to reign in these surcharges without affecting your profit margins. Here’s how – but first, a quick refresher on D&D and how it affects your freight shipping.
+                            What is demurrage and detention?
+Shortened as D&D, demurrage and detention are often linked together when shipping. Let’s understand them in detail.
+Detention and demurrage
+ are additional surcharges, paid when you exceed the number of days allotted for use of the container – called ‘freetime’ or ‘free days’.
+When your container arrives at the port, shippers must ensure that it is returned to the carrier within the assigned freetime. If they fail to do so, carriers or shipping lines (who own the container) collect a late fee, called demurrage and detention. It is charged on a per-day basis.
+D&D charges are levied to compensate the shipping lines for extended usage of containers by shippers, avoid congestion in the ports, urge the shippers for faster turnaround times, and free up equipment quickly.
+Now, most people confuse them as a single charge; however, both are separate costs that differ slightly. Here’s how:
+Demurrage vs detention in container shipping
+Demurrage:
+ Charge levied for use of container/s (usually full) 
+inside
+ the terminal beyond allocated free days – from when they’re unloaded from the vessel until picked up.
+Detention: 
+Charge for use of container/s (usually empty) 
+outside
+ the terminal beyond allocated free days – from picking them up from the port to returning them back.
+What causes demurrage and detention charges?
+The primary cause for these surcharges is due to delays in shipping or supply chain. This can be caused by:
+Missing or incorrect documentation
+Bad weather
+Port congestion
+Unavailability of equipment (forklifts, trucks, chassis, etc.)
+Problems in customs clearance
+Cargo inspection
+Rolling of containers
+Inefficient cargo drop-off or pick-up
+Overstay at terminal or port
+Failure to adhere to agreed-upon timelines
+Do note that demurrage and detention costs are present during both import and export.
+Who is responsible for demurrage charges?
+This depends on whether we’re considering the import/export scenario.
+When exporting,
+ if the exporter fails to load the container into the vessel within the stipulated number of free days, the consignor/sender pays these charges.
+When importing,
+ if the importer fails to pick up the container/goods within the allocated free days, the consignee/receiver is responsible for paying these costs.
+Now, the main question is, do you need to pay extra D&D charges every time you import or export the cargo? Well, that depends on the freetime you have.
+                            What is freetime in shipping?
+Shipping lines, carriers, and port authorities understand that unpacking freight and returning containers takes time. So, they allow shippers certain days to carry out these activities without levying any charges. These allocated days are called 
+standard free time
+, free days, or simply, 
+freetime
+.
+On average, shipping lines offer 3-6 free days before detention and demurrage charges kick in.
+When booking with Maersk Spot, we show you the number of free days (freetime) offered, along with the price details to maintain transparency.
+Ideally, shippers should be able to pick up the containers, unpack cargo, and return empty containers back to the port – all within the allocated 
+freetime
+ offered by the carrier. The problem starts when unexpected delays clog your supply chain, and you end up stretching beyond your allocated freetime.
+                            D&D charges: how shipping costs can add up quickly
+If you are unable to return the container within the freetime allowed, you have to pay D&D charges. It can either be when:
+Your container took too long to be picked up from the port, i.e., demurrage charge.
+You took too long to return the container to the port, i.e., detention charge.
+D&D charges vary by container size, type, and location, and are calculated on a tier-based structure depending on the number of days involved. Despite starting at relatively small amounts, as each pricing tier is reached, the per-day charge will increase, potentially leading to hefty costs.
+How are D&D charges calculated?
+Maersk demurrage and detention charges are calculated per day beyond the allocated free time.
+                                Demurrage charges
+                                Detention charges
+                                        Demurrage charges
+                                    (No. of days beyond the freetime the container is inside the terminal/port)
+X
+(Per diem demurrage charge)                                
+                                        Detention charges
+                                    (No. of days beyond the freetime the container is outside the terminal/port)
+X
+(Per diem detention charge)
+For a more precise idea, 
+use the Maersk Demurrage & Detention calculator
+. Simply log in to your Maersk account and enter your shipment number into the ‘Import Demurrage and Detention’ widget.
+Now, we know that all of this can be overwhelming, but not when you ship with Maersk.
+                            Avoid D&D charges with Maersk Freetime Extension
+Minimize your D&D surcharges
+ when shipping with Maersk. At the time of freight booking or even mid-journey, you can opt for extra freetime at minimal charges – without worrying about piling up demurrage and detention.
+How does Maersk Freetime Extension work?
+Our Freetime Extension feature allows you to extend the number of days you can keep your goods in Maersk container/s after pickup from the port, beyond the standard free days.
+You can take a freetime extension for a specific shipment or all your shipments when booking online.
+After departure, you can also add freetime up to 10 days prior to arrival of the shipment at the destination port.
+Our support team will help you pick the correct number of days for extending your freetime for your shipment.
+Why opt for a freetime extension?
+Besides the primary benefit of 
+decreasing your D&D costs by up to 80%
+, extending your freetime from the Maersk.com portal offers you a lot more:
+Visibility
+ into the expected D&D charges related to your shipment
+Predictability
+ of your shipment costs for effective budgeting and planning
+Flexibility
+ to add freetime at different stages of the journey, even after booking
+You can purchase 
+Freetime Extension
+ as a value-added service directly from Maersk.com.
+Looking ahead
+When shipping, detention and demurrage charges can add up quickly and eat into your profit margins. Maersk solves this by allowing you to buy more freetime for your shipments as per your convenience and requirements. This gives your shipping experience the much-needed transparency and predictability, in turn, makes your supply chain much more resilient and agile.
+Get full visibility into your shipping costs and act quickly to avoid paying extra shipping surcharges. 
+Ship flexibly with Maersk Spot
+.
+Related articles                        
+See all news                            
+                                    Previous
+                                    Next
+                                                                    News
+                                                                        Beyond the port: How Maersk delivers supply chain resilience from dock to door
+                                                                    12 Jun 2025
+                                                                    Expert opinion
+                                                                        Connecting the dots between Morocco and the south of Europe
+                                                                    13 Mar 2025
+                                                                    Expert opinion
+                                                                        Unlocking last-mile shipping solutions with Maersk: Myths and realities
+                                                                    26 Feb 2025
+                                                                    Expert opinion
+                                                                        Boosting reliability with our future network – the role of shuttles 
+                                                                    26 Feb 2025
+                                                                    Expert opinion
+                                                                        AP Moller-Maersk recognised as a Leader in the 2024 Gartner Magic Quadrant™ for third year in a row
+                                                                    28 May 2024
+                                                                    Expert opinion
+                                                                        Manage changes to your Spot shipments with ease: Booking and shipping instructions
+                                                                    21 May 2024
+                                                                    Expert opinion
+                                                                        Four key levers shaping intermodal services in North America: Balancing reliability, coverage, cost-competitiveness, and decarbonisation in supply chains
+                                                                    2 May 2024
+                                                                    Expert opinion
+                                                                        Latin America’s electronics supply chains need a revolution
+                                                                    12 Apr 2024
+                                                                    Expert opinion
+                                                                        The key to an uninterrupted FMCG supply chain in 2024
+                                                                    12 Apr 2024
+                                                                    Expert opinion
+                                                                        The evolving cold chain needs of the pharmaceutical industry
+                                                                    11 Apr 2024
+                                                                    Expert opinion
+                                                                        Boosting agricultural exports – Agritrade 2024
+                                                                    3 Apr 2024
+                                                                    Expert opinion
+                                                                        Dispelling small parcel shipping myths with Maersk’s last-mile solutions 
+                                                                    26 Mar 2024
+                Anything you need, we’re here to help
+                            Logistics services
+                        We meet customer needs from one end of the supply chain to the other.
+Solutions
+                            Contact us
+                        Our dedicated team of experts are here for you.
+Contact us
+                            Ready to ship?
+                        Look up rates for new shipments and inland tariffs.
+Find a price
+Book now
+Stay informed
+Sign up for news and insights
+Stay ahead of the curve with valuable supply chain trends sent directly to your inbox
+            This requires a valid email
+            Submit
+Maybe later
+I agree to receive logistics related news and marketing updates by email, phone, messaging services (e.g. WhatsApp) and other digital platforms, including but not limited to social media (e.g., LinkedIn) from A. P. Moller-Maersk and its affiliated companies (see latest 
+company overview
+). I understand that I can opt out of such Maersk communications at any time by clicking the unsubscribe link. To see how we use your personal data, please read our 
+Privacy Notification
+.
+By completing this form, you confirm that you agree to the use of your personal data by Maersk as described in our
+Privacy Notification
+.
+Thank you for signing up
+You have now signed up for newsletters. You will shortly receive an email which will explain how to set your newsletter preferences and unsubscribe.
+        Subscribed
+        You can unsubscribe anytime.
