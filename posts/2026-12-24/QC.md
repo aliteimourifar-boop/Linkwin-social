@@ -10,7 +10,17 @@
 - **PRC Compliance**: PASS — purely commercial shipping documentation.
 
 ## 2. @linkwinco_fa — Persian Reel + Story
-- **Status**: HELD / NOT PUBLISHED — ElevenLabs MCP connector returned `needsAuth` (`authentication_required`), and per 21 Dec 2026 account check only 71 credits remained. Per standing instructions, no fake/synthesized VO and no voiceless Reel published; Ali notified to reconnect ElevenLabs and check credits.
+- **Status**: PUBLISHED (2026-12-25 00:16–00:18 Asia/Shanghai, after Ali authorized using connected ElevenLabs credits)
+- **Topic**: بارنامه اورجینال، تلکس ریلیز یا Sea Waybill؟ (distinct motion-video treatment complementing 24 Dec carousel)
+- **Art Direction**: "Release Folio" («برگه‌ی ترخیص») — Midnight Slate #0C1829 & Champagne Sand #EAE3D2, frosted slate cards with cerulean/amber/emerald/coral RTL vertical pillars; Vazirmatn RTL, ZWNJ, Persian digits; official all-white linkwin_mark (#F6F3EC, 66% opacity, drop-shadow only) at lower-left 88/1478 (seal 50px)
+- **Footage**: Mixkit Stock Video Free License (35347, 28362, 31011, 4450, 30979, 35869)
+- **Voiceover**: ElevenLabs Behdad (`VRh7JKjRinXloWyY9m6H`, `eleven_v3`), 1 take, 399 chars / 399 credits used (1,881 → 1,482 remaining), 1.20× pacing
+- **Music & Audio QC**: Michael Ramir C. "Sounds Good" (Mixkit 1077, Stock Music Free License), ducked under VO; final mix measured **−14.2 LUFS integrated, −1.5 dBTP true peak** (29.80 s, 48 kHz AAC 192k)
+- **Visual QC**: 7 preview frames + 2 frames extracted from final MP4 inspected via display — 0 text overflow, all overlays inside x 100–880, subtitles inside x 100–860, clear of top chrome, right action icons, and bottom caption zone
+- **Sources fetched 25 Dec 2026**: Maersk Shipping Documentation Guide (Bill of Lading vs Sea Waybill); CMA CGM Telex Release User Guide
+- **Caption**: 1,668 chars (≤2,200), plain text, no markdown, no flag emojis, 6 hashtags ending `#LinkWinTrading`
+- **PRC Compliance**: PASS — purely commercial shipping documentation
+- **Published IDs**: Reel `17924863656540764` (`create_video_post`, `share_to_feed: true`); Story confirmed `succeeded: true` in Windsor action history at `2026-12-24T16:18:19Z` (2026-12-25 00:18 Asia/Shanghai; MCP response timed out before returning Story media id)
 
 ## 3. @linkwinco_en — English Carousel (5 slides, 1080×1350)
 - **Topic**: 6 Weeks to Chinese New Year 2027 — Factory & Port Cutoff Checklist
