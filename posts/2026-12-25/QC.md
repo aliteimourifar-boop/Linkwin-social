@@ -9,7 +9,10 @@
 - **Caption**: PASS — 1,609 chars (≤ 2,200), plain text, no markdown, no flag emojis, natural Persian buyer keywords, Save/Send/DM CTA + linkwinco.com, same-day verified source & photo credit, 6 hashtags ending `#LinkWinTrading`.
 
 ## 2. @linkwinco_fa — Persian Reel + Story
-- **Status**: **HELD** — ElevenLabs workspace returned `upgrade_required: "out_of_credits"` when attempting to generate Behdad Persian voiceover. Per standing rules, did not retry or substitute an unapproved voice tool; reporting upgrade link directly to Ali so credits can be topped up.
+- **Status**: **HELD** — First attempt on MCP ElevenLabs workspace returned `upgrade_required: "out_of_credits"` (291 chars remaining). Follow-up attempt at ~22:08 Asia/Shanghai using the newly onboarded ElevenLabs CLI key ending `8367` (`tools/elevenlabs_tts.py`, Free tier, 0/10,000 chars used) also failed at ElevenLabs API:
+  1. Behdad (`VRh7JKjRinXloWyY9m6H`, Voice Library / `professional`) returned HTTP `402 payment_required` (`paid_plan_required`: Free users cannot use library voices via the API).
+  2. Premade voice Daniel (`onwK4e9ZLuTAKqWW03F9`, `eleven_v3`, `language_code="fa"`) returned HTTP `401 detected_unusual_activity` (Free Tier access disabled on this account due to VPN/proxy/cloud IP or multiple free accounts; requires a paid subscription).
+  Per standing rules, did not substitute an unapproved voice tool and did not publish without voiceover. Prepared 6 fresh Mixkit clips (`36337`, `14631`, `23406`, `45848`, `39462`, `11937`), Mixkit corporate track `623` ("Deep Urban" by Eugenio Mininni), and Persian CNY 2027 VO script in `/workspace/lw-1225/reelwork/` so the Reel can be rendered immediately once a paid ElevenLabs plan is active (or if Ali authorizes a music-only Reel).
 
 ## 3. @linkwinco_en — English Carousel (5 slides, 1080×1350, Buffer)
 - **Topic**: Before You Wire the 70% Balance: How AQL 2.5 Pre-Shipment Inspection Protects Your China Order (ISO 2859-1 / ANSI/ASQ Z1.4)
@@ -19,3 +22,8 @@
 - **Facts verified same-day (25 Dec 2026)**: Lot 501–1,200 at General Inspection Level II → Code Letter J → Sample size 80 → Critical AQL 0 (0 allowed), Major AQL 2.5 (Ac 5 / Re 6), Minor AQL 4.0 (Ac 7 / Re 8).
 - **Typography & layout**: PASS — Playfair Display + LWInter loaded cleanly, zero clipping/overflow across all 5 slides, official `linkwin_mark` signature + echo.
 - **Caption**: PASS — 1,617 chars (≤ 2,200), plain text, no markdown, no flag emojis, Save/Share/DM CTA + linkwinco.com, source & photo credits, 6 hashtags ending `#LinkWinTrading`.
+
+
+### Post-publish verification (~22:04 Asia/Shanghai)
+- **Buffer EN carousel (`6b2e62519150bd720a3cb483`)**: Confirmed **LIVE** (`status: "sent"`, `sentAt: "2026-12-25T12:34:54.832Z"` / 20:34 Asia/Shanghai, `https://www.instagram.com/p/DhXygMNm-Zf/`).
+- **ElevenLabs TTS Helper**: Added `tools/elevenlabs_tts.py` (loads `.env` via `python-dotenv`, defaults to Behdad + `eleven_v3`); `npx -y @elevenlabs/cli@latest onboard check --written --env-path .env` passed (`key_last4: "8367"`).
