@@ -27,3 +27,11 @@
 ### Post-publish verification (~22:04 Asia/Shanghai)
 - **Buffer EN carousel (`6b2e62519150bd720a3cb483`)**: Confirmed **LIVE** (`status: "sent"`, `sentAt: "2026-12-25T12:34:54.832Z"` / 20:34 Asia/Shanghai, `https://www.instagram.com/p/DhXygMNm-Zf/`).
 - **ElevenLabs TTS Helper**: Added `tools/elevenlabs_tts.py` (loads `.env` via `python-dotenv`, defaults to Behdad + `eleven_v3`); `npx -y @elevenlabs/cli@latest onboard check --written --env-path .env` passed (`key_last4: "8367"`).
+
+## Persian Reel & Story (@linkwinco_fa) — PUBLISHED 2026-12-25 22:48–22:51 Asia/Shanghai
+- Voiceover: Google AI Studio `gemini-3.8-flash-tts`, voice `Orus` (v2, 56.36 s, approved by Ali with corrected `linkwinco.com` pronunciation).
+- Music: Eugenio Mininni — "Deep Urban" (Mixkit 623, Mixkit Stock Music Free License), beat-32 phrase 16.974–74.574 s, sidechain-ducked under VO.
+- Loudness verified on final MP4: **−14.04 LUFS** integrated, **−2.08 dBTP** true peak, 57.600 s, 1080×1920 H.264/AAC 30fps.
+- Footage: 6 fresh Mixkit clips (`36337`, `14631`, `23406`, `39462`, `45848`, `11937`).
+- Visual QC: 6 key frames (`qc_04.50`, `qc_11.50`, `qc_24.50`, `qc_31.00`, `qc_47.50`, `qc_54.50`) visually inspected — Vazirmatn RTL shaping verified, all overlays inside `x 100..880` and subtitles inside `x 100..860`, all-white `linkwin_mark` at lower-left `88/1478` (66% opacity, drop-shadow only).
+- Live IDs: Feed Reel `18113661389321584`; Story confirmed `succeeded: true` in Windsor action history at `2026-12-25T14:51:07Z` (22:51:07 Asia/Shanghai).
