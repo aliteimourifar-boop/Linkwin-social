@@ -1,0 +1,16 @@
+Never wire the final 70% factory balance before an AQL 2.5 pre-shipment inspection.
+
+Under ISO 2859-1 / ANSI/ASQ Z1.4 (Normal Inspection, General Inspection Level II), you do not need 100% unit-by-unit sorting to protect a China shipment. For a 1,000-unit order (lot size 501 to 1,200, Code Letter J), inspectors pull 80 random units across finished, export-packed cartons before container loading:
+- Critical defects (AQL 0): 0 allowed (safety or regulatory failure fails the lot immediately).
+- Major defects (AQL 2.5): Accept up to 5 / Reject at 6 (functional flaws or clear spec mismatches).
+- Minor defects (AQL 4.0): Accept up to 7 / Reject at 8 (small cosmetic scuffs that do not affect use).
+
+Practical tip: write ISO 2859-1 Level II and your exact AQL limits into the purchase order before paying the 30% deposit, require 100% produced and at least 80% export-packed before inspection, let the inspector draw cartons strictly at random, and leave a 5 to 7 day rework buffer before vessel cutoff.
+
+Save this AQL reference for your next China purchase order and share it with your sourcing or quality team. Need on-the-ground sourcing, pre-shipment inspection, or export freight from China? Comment or DM your product category and loading port, or visit:
+linkwinco.com
+
+Source (verified 25 Dec 2026): ISO 2859-1 / ANSI/ASQ Z1.4 Table II-A Single Sampling Plans for Normal Inspection (via Tetra Inspection AQL Chart).
+Photo: Shangrao Railway Container Yard, Jiangxi, China, by N509FZ (Wikimedia Commons, CC BY-SA 4.0).
+
+#ChinaSourcing #QualityControl #AQLInspection #SupplyChain #ImportFromChina #LinkWinTrading
