@@ -1,0 +1,20 @@
+20ft, 40ft or 40ft High Cube? Nominal volume is not always the space you can load.
+
+Maersk’s published figures for steel dry containers:
+- 20ft: 33 m³ internal volume, payload up to 28,200 kg, internal length 5,896 mm
+- 40ft: 67 m³ internal volume, payload up to 28,800 kg, internal length 12,032 mm
+- 40ft high cube: 76 m³ internal volume, payload up to 28,620 kg, internal height 2,697 mm
+
+A 40ft box holds about twice the volume of a 20ft box, but its payload ceiling is only slightly higher. Dense, heavy cargo usually reaches the weight limit first. Light, bulky cargo fills the volume first, and a high cube is about 30 cm taller inside than a 40ft standard.
+
+The door is shorter than the inside height. On a 20ft or 40ft standard, internal height is 2,393 mm and the door opening is 2,274 mm. On a high cube those figures are 2,697 mm and 2,577 mm. A tall crate or pallet has to pass through the door.
+
+Practical tip: write the equipment type on the booking, compare packed dimensions and total weight with the door opening and the payload, and read the tare and maximum gross weight from the door plate of the container you actually receive. Fleets differ slightly. Hapag-Lloyd’s example capacities are 33.2, 67.7 and 76.3 m³, and Hapag-Lloyd notes that those figures are examples because containers vary by manufacturer.
+
+Save this table for your next order from China and share it with your sourcing or freight colleague. DM the product, approximate volume and total weight, or visit:
+linkwinco.com
+
+Sources (verified 27 Dec 2026): Maersk dry-equipment specifications; Hapag-Lloyd container pages for 20ft Standard, 40ft Standard and 40ft Standard High Cube.
+Photo: Yangshan Port container terminal, Shanghai, by Gmbsfd (Wikimedia Commons, CC BY-SA 4.0).
+
+#ChinaSourcing #ContainerShipping #FreightFromChina #ImportFromChina #SupplyChain #LinkWinTrading
