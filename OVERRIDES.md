@@ -77,3 +77,22 @@ Set by Ali on 7 Dec 2026 ~22:30 Asia/Shanghai, after previewing the v6 live-acti
 - Ali already previewed and authorized this Reel for 8 Dec, or 9 Dec if missed. It may go out with the daily job without asking again, provided the files and caption are unchanged.
 - After publish, append today’s `posted-log.md` line with the new carousel id plus these Reel and Story media ids, and note that the reserved remake was used. Do not add a date line before publish (a same-date line would make the run skip).
 - If this override is still unused at the end of 9 Dec, stop; do not backfill later. Never publish this remake a second time, and never republish Harbour Plates (deleted).
+
+## 2026-12-29 (Tue) — GACC ANNOUNCEMENT NO. 167/2026 (CUSTOMS BROKER DOCUMENT REVIEW EFFECTIVE 1 JAN 2027)
+Set by Ali via Linky X on 28 Dec 2026 (~12:30 Asia/Shanghai) for tomorrow's (Tuesday 29 Dec 2026 / ۸ دی ۱۴۰۵) full daily package.
+
+- SHARED TOPIC (for BOTH `@linkwinco_fa` and `@linkwinco_en`, plus the standalone English WeChat Moments single-image card):
+  - China's General Administration of Customs (GACC) Announcement No. 167 of 2026 (`海关总署公告2026年第167号 — 关于报关企业依法履行合理审查义务相关事项的公告`, issued 1 Dec 2026, effective 1 Jan 2027 / ۱۱ دی ۱۴۰۵).
+  - Core verified points from GACC 167/2026:
+    1. Mandatory reasonable-review duty for Chinese customs brokers before filing declarations, ensuring strict document-to-document and document-to-certificate consistency (`单单相符、单证相符`).
+    2. Six review areas in Article 4: (i) product name, quantity/weight, and specs/model matching contract, invoice, transport documents, and packing list; (ii) HS code and regulatory category (must confirm with shipper/consignee if discrepant); (iii) declared price reasonableness (must request documentation or reasonable explanation if clearly abnormal); (iv) required licenses and inspection/quarantine certificates; (v) certificates of origin / supporting origin documents where applicable; (vi) logical consistency across declaration fields and supporting documents.
+    3. Compliance consequence (Article 6): failure by shipper/consignee to provide true facts or by brokers to perform reasonable review can trigger administrative penalties under PRC customs/inspection regulations and customs credit-rating adjustments.
+    4. Practical buyer takeaway: before handing cargo to a forwarder or broker in China, send ONE final, fully consistent set of commercial invoice, packing list, and sales contract (matching carton count, net/gross weight, exact product specs/model, HS code, and declared value) so clearance is not delayed.
+- DELIVERABLES:
+  1. `@linkwinco_fa`: 100% Persian Carousel + 100% Persian Reel (Google AI Studio `Orus` VO, licensed upbeat music, strict safe zones) + Story re-encode via Windsor.
+  2. `@linkwinco_en`: Matching 100% English Carousel + 100% English Reel (reusing the same layout/photos and Reel footage/music per Ali's 27 Dec shared-topic rule) via Buffer.
+  3. Standalone English WeChat Moments single-image graphic (`posts/2026-12-29/wechat/wechat-moments-en.png`) + short English WeChat Moments caption, delivered in chat alongside the Persian Reel MP4 + FA/EN/ZH WeChat channel captions.
+- SOURCES (re-verify on 29 Dec):
+  - Official GACC Announcement No. 167/2026: `http://www.customs.gov.cn/customs/2026-12/02/article_2026120209360388164.html`
+  - English summary (Noziroh Hub, 20 Dec 2026): `https://hub.noziroh.com/en/chinas-customs-brokers-face-revised-checks-from-1-january/`
+- COMPLIANCE: Strictly commercial, neutral, and factual under the PRC hard rule (official GACC policy update framed constructively as a practical compliance checklist for importers).
