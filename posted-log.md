@@ -60,3 +60,6 @@
 - 2026-12-28 · CAROUSEL (EN, @linkwinco_en, 5 slides) · same shared topic, English adaptation (+ WeChat Moments 1080×1440 PNG & X 1600×900 PNG handed off to Linky X) · "Nordic Slate & Burnished Brass" · https://www.instagram.com/p/Dhflj7VJFQ2/ · ~21:15 Asia/Shanghai
 - 2026-12-28 · REEL (FA, @linkwinco_fa, 47.80 s, 1080×1920) · LCL vs. FCL break-even, W/M rule & CFS fees · "Nordic Slate & Burnished Brass" over Mixkit industrial port/container footage (4450, 30398, 31024; residential clip 31346 excluded in QC) · Google AI Studio Gemini 3.8 Flash TTS Orus · music Ahjay Stelino “Driving Ambition” (Mixkit 32) · −14.0 LUFS, −1.5 dBTP · Windsor media id 17902084770417097 · ~21:29 Asia/Shanghai · Story video Windsor media id 18036291512916257 · ~21:29 Asia/Shanghai
 - 2026-12-28 · REEL (EN, @linkwinco_en, 43.20 s, 1080×1920) · same shared topic & footage, English Orus voiceover and subtitles · −14.0 LUFS, −1.4 dBTP · Buffer post 6b326434f82cc30c8f2f577b · https://www.instagram.com/reel/DhfnLIRu0C9/ · sent ~21:30 Asia/Shanghai
+
+- 2026-12-29 · STORY (FA, @linkwinco_fa, LinkWin Carry Story 4) · Windsor media id 17996848854086889 · ~10:21 Asia/Shanghai
+- 2026-12-29 · STORY (FA, @linkwinco_fa, LinkWin Carry Story 4) · Windsor media id 17996848854086889 · ~10:21 Asia/Shanghai
