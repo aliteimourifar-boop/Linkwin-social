@@ -132,3 +132,13 @@ Music 2026-12-07 (Reel + Story): “Ramp It Up” by Ahjay Stelino (rhythmic und
 
 - Photo 2026-12-28 (carousels, WeChat Moments card & X card "Nordic Slate & Burnished Brass"): reel-cosco-shipping-himalayas-hamburg.jpg · COSCO Shipping Himalayas at Tollerort, Hamburg · Hummelhummel · https://commons.wikimedia.org/wiki/File:The_new_Container_ship_COSCO_SHIPPING_HIMALAYAS_in_front_of_the_Container_Terminal_Hamburg_Tollerort_in_September_2017.jpg · CC BY-SA 4.0 · reused 2026-12-28 (credited on final slide and in captions)
 - `photos/antwerp-twilight-gantry-cranes-trougnouf.jpg` — "Container cranes at the MPET- MSC PSA European Terminal in Port of Antwerp (Kieldrecht, Belgium) during the sunset civil twilight (DSCF3919)" by Trougnouf, CC BY 4.0, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Container_cranes_at_the_MPET-_MSC_PSA_European_Terminal_in_Port_of_Antwerp_(Kieldrecht,_Belgium)_during_the_sunset_civil_twilight_(DSCF3919).jpg).
+
+## 2026-12-30 — China 2027 Tariff Adjustment Plan
+- photos/yantian-port-above-gigel-1230.jpg — "Yantian-port from above.jpg" by Gigel.atat — Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Yantian-port_from_above.jpg — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — resized, cropped and overlaid for carousels, WeChat and X.
+- photos/pistachios-closeup-kobi-schutz-1230.jpg — "Pistachio.jpg" by Kobi Schutz — Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Pistachio.jpg — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) — resized and cropped for carousel slide 3.
+- Footage 2026-12-30 (posts/2026-12-30/reels/media/) — Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree), verified on each item page; compressed to H.264 with audio removed:
+  - Mixkit 2244 "Worker operating an industrial lathe" — https://mixkit.co/free-stock-video/worker-operating-an-industrial-lathe-2244/
+  - Mixkit 4750 "Capsule packing machine in a factory" — https://mixkit.co/free-stock-video/capsule-packing-machine-in-a-factory-4750/
+  - Mixkit 100338 "Truck crossing a tall bridge over lush forest" — https://mixkit.co/free-stock-video/truck-crossing-a-tall-bridge-over-lush-forest-100338/
+  - Mixkit 307 "Person signing a contract" — https://mixkit.co/free-stock-video/person-signing-a-contract-307/
+- Music 2026-12-30: Diego Nava, "What About Action?" (Dance-Pop) — Mixkit 474 — https://assets.mixkit.co/music/474/474.mp3 — https://mixkit.co/free-stock-music/tag/corporate/ — Mixkit Stock Music Free License (https://mixkit.co/license/#musicFree).

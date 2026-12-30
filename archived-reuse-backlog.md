@@ -70,3 +70,34 @@ Ali plans to archive more posts on 13 and 14 Dec 2026. On later runs, pull the l
 - Windsor instagram read for account 17841478603045856 succeeded again (evening, Asia/Shanghai). It returned 34 live media items dated 13 Nov–12 Dec 2026 (24 FEED, 10 REELS), the same set and count as the noon audit. No 13 Dec media exists yet.
 - Live IDs not listed under the same ID in posted-log.md: 18104064959451698 (6 Dec duplicate carousel copy) and 18129972809309583 (1 Dec ship Reel repost). Both were already explained in the notes above.
 - Every logged feed post from 13 Nov to 12 Dec that is missing from the live list is already in the table above. No newly archived feed posts were found, so no rows were added. Posts from 6–12 Nov remain unverifiable through Windsor Free.
+
+## Re-sync — Monday 14 Dec 2026 (preparation run, about 9:00 PM Asia/Shanghai)
+- Windsor `instagram` read for account 17841478603045856, `date_from 2026-11-14` to `2026-12-14` (read only). It returned **25 live media items** (21 FEED, 4 REELS). The 13 Dec evening re-sync had 34, so 11 items that were live on 13 Dec evening are gone, while the two 13 Dec posts (carousel 18142850668679144 and Reel v2 18120118094180262) are live.
+- Public profile embed `https://www.instagram.com/linkwinco_fa/embed/` shows **posts_count 51** (58 at the 13 Dec noon audit).
+- `date_from 2026-11-13` is refused by Windsor Free (older than 30 days), so the 13 Nov posts can no longer be checked. The 13 Nov FA Shenzhen APEC image 18134788525703793 is **not** claimed as archived from this read.
+
+### Newly archived feed posts (live at the 13 Dec evening audit, not live on 14 Dec, logged as published, not previously deleted by Ali) — audit date 14 Dec 2026
+
+| Date | Format | Language | Media ID | Topic | Evergreen reuse? | Audit date |
+|---|---|---|---|---|---|---|
+| 2026-11-17 | Reel | EN | 18197860372394937 | "Where are the world's top container lines from?" quiz | Partly — keep country-of-origin facts neutral | 14 Dec 2026 |
+| 2026-11-20 | Carousel | RU/EN/AR/FA | 18110133617303826 | Two Chinese ports, two new milestones (Ningbo-Zhoushan, Guangzhou Nansha) | Low — dated milestone news | 14 Dec 2026 |
+| 2026-11-20 | Reel | EN | 18117801137614845 | "China: then vs now" city/port comparisons | Partly — visual history piece | 14 Dec 2026 |
+| 2026-11-21 | Reel | EN | 17958425181335138 | "FOB vs CIF vs DDP: who pays, and when is the risk yours?" | Strong, but FOB/CIF was used on 13 Dec — wait | 14 Dec 2026 |
+| 2026-11-22 | Carousel | RU/AR/FA/EN | 17916360456475321 | China opens two new trade-deal talks in one day | Low — dated news | 14 Dec 2026 |
+| 2026-11-22 | Reel | EN | 18142143796728337 | "20ft, 40ft or 40ft High Cube? The key numbers" | **Strong** | 14 Dec 2026 |
+| 2026-11-23 | Reel | EN | 17929121073200895 | HS code decoded (7202.41 ferro-chromium) | **Strong** (ferroalloys) | 14 Dec 2026 |
+| 2026-11-24 | Reel | EN | 17917494858501425 | Letter of credit: documents, 21-day presentation, 5 banking days (UCP 600) | **Strong** — rebuilt today as the @linkwinco_en English Reel (fresh design, sources re-fetched 14 Dec) | 14 Dec 2026 |
+| 2026-11-28 | Reel | EN | 17874858954661955 | "Two clocks, one container" (demurrage vs detention) | **Strong** — rebuilt today as the @linkwinco Persian carousel (fresh "Container Lane" design, sources re-fetched 14 Dec) | 14 Dec 2026 |
+| 2026-12-01 | Carousel | FA/RU/EN/AR | 17958080493082940 | China ferrosilicon: output down, prices tick up | Partly — refresh price figures | 14 Dec 2026 |
+
+### Not counted as archived
+- 13 Dec unrepaired Persian FOB/CIF Reel 18079371137481483 is not live. The posted log records that it was replaced by the layout-fix repost 18120118094180262 (live) and could be deleted by Ali, so it is treated as a replaced copy, not an archived topic.
+- 13 Nov FA feed post 18134788525703793: outside the Windsor Free 30-day window now; status unknown.
+
+Reuse used today: demurrage vs detention (Persian carousel) and letter of credit (English Reel). Mark them with the new media ids after publishing.
+
+## Re-sync — Wednesday 30 Dec 2026 (evening, Asia/Shanghai)
+- Read-only Windsor instagram check for account 17841478603045856, 1–30 Dec 2026: 43 live feed/Reel items.
+- One newly identified non-live item: 14 Dec 2026 Persian Reel 18211770115329729, ISPM 15 / IPPC mark on wooden packaging ("Kiln Stamp"). Windsor cannot distinguish archived from deleted. **Do not reuse for now**: Ali told Linky Insta not to publish the corrected 14 December ISPM 15 Reel for now.
+- All other logged Instagram feed posts and Reels from this period that are absent were already recorded, or are expired Stories.
