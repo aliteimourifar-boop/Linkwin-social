@@ -1,0 +1,23 @@
+The cheapest CIF quote from China often becomes your most expensive shipment once the vessel reaches destination.
+
+Before signing your Q1 2027 proforma invoices, compare these 3 official ICC Incoterms 2020 rules side by side:
+
+1. EXW (Ex Works — Factory Door):
+The seller only makes goods available at their premises. Loading onto the pickup truck, China inland trucking, and China export customs clearance all fall on the buyer. Without a local China agent or factory export license, delays start at the gate. ICC explicitly advises considering FCA over EXW for cross-border shipments.
+
+2. FOB (Free On Board — Chinese Loading Port):
+The seller clears China export customs and loads cargo on board the vessel at the named loading port. You nominate your own forwarder, negotiate transparent ocean freight, and know destination charges upfront. (For containerized cargo delivered at a container yard before loading, ICC notes FCA is technically more precise.)
+
+3. CIF (Cost, Insurance & Freight — Destination Port):
+Two costly myths trap importers on CIF:
+First, risk still transfers on board at the Chinese loading port — identical to FOB, NOT at destination.
+Second, under Incoterms 2020, CIF only requires minimum cover (Institute Cargo Clauses C, unlike CIP's all-risk Clause A). Worse, "ultra-cheap" or "$0 freight" CIF quotes (especially LCL) often shift steep DTHC, CISF, and Delivery Order (DO) release fees onto the buyer at destination.
+
+Practical Q1 2027 Rule:
+Always compare FOB vs. CIF on total landed cost. Never accept CIF without a written destination-charge breakdown (DTHC, DO, CISF) and confirmed Clause A vs. C insurance before paying deposit.
+
+Save this cheat sheet for your next order and share it with your procurement team. Need vetted China factories, QC, or transparent FOB/EXW shipping from Guangzhou? DM us or visit linkwinco.com.
+
+Sources: ICC Incoterms 2020, Trade.gov, China Justice Observer (1 Jan 2027).
+
+#ChinaSourcing #Incoterms2020 #FOBvsCIF #OceanFreight #SupplyChain #LinkWinTrading

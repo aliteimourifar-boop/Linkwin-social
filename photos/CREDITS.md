@@ -142,3 +142,11 @@ Music 2026-12-07 (Reel + Story): “Ramp It Up” by Ahjay Stelino (rhythmic und
   - Mixkit 100338 "Truck crossing a tall bridge over lush forest" — https://mixkit.co/free-stock-video/truck-crossing-a-tall-bridge-over-lush-forest-100338/
   - Mixkit 307 "Person signing a contract" — https://mixkit.co/free-stock-video/person-signing-a-contract-307/
 - Music 2026-12-30: Diego Nava, "What About Action?" (Dance-Pop) — Mixkit 474 — https://assets.mixkit.co/music/474/474.mp3 — https://mixkit.co/free-stock-music/tag/corporate/ — Mixkit Stock Music Free License (https://mixkit.co/license/#musicFree).
+
+## 2027-01-01 — Incoterms 2020: EXW vs. FOB vs. CIF ("Royal Indigo & Burnished Copper on Crisp Porcelain")
+- Stills and footage 2027-01-01 — Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree), commercial use permitted. Stills in `posts/2027-01-01/assets/` were extracted, cropped, and graded for FA/EN carousels, WeChat Moments, and X; raw clips remain local for the held Reels:
+  - Mixkit 30979 "Cargo ship arriving to container terminal" by YanMednis — https://mixkit.co/free-stock-video/cargo-ship-arriving-to-container-terminal-30979/ — `posts/2027-01-01/assets/hero-port-30979.jpg`
+  - Mixkit 23550 "Business people walking through the warehouse" — https://mixkit.co/free-stock-video/business-people-walking-through-the-warehouse-23550/ — `posts/2027-01-01/assets/hero-warehouse-23550.jpg`
+  - Mixkit 35869 "Flying over a cargo ship leaving a port" — https://mixkit.co/free-stock-video/flying-over-a-cargo-ship-leaving-a-port-35869/ — `posts/2027-01-01/assets/qc-clip3-35869.jpg`
+  - Mixkit 22961 "A man is presenting a business report" — https://mixkit.co/free-stock-video/a-man-is-presenting-a-business-report-22961/ — `posts/2027-01-01/assets/qc-clip4-22961.jpg` (held Reel asset)
+- Music 2027-01-01: Eugenio Mininni, "Deep Urban" (Tech / Corporate Music) — Mixkit 623 — https://assets.mixkit.co/music/623/623.mp3 — Mixkit Stock Music Free License (https://mixkit.co/license/#musicFree). Staged locally for held Reels; not published.

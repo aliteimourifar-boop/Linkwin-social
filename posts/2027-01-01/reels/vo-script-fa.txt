@@ -1,0 +1,9 @@
+[STYLE INSTRUCTIONS FOR GOOGLE AI STUDIO — GEMINI 3.8 FLASH TTS — VOICE: Orus]
+Style: Confident, authoritative, brisk executive Persian trade briefing (clear news-anchor diction, energetic and practical, ~27 seconds total). Pronounce "linkwinco.com" clearly in English as "Link-Win-Co dot com" (never "Link-Wing"). Pronounce acronyms clearly: "EXW", "FOB", "CIF", "DTHC", "CISF".
+
+[SCRIPT — ~74 WORDS]
+ارزان‌ترین پیش‌فاکتور CIF از چین، خیلی وقت‌ها در بندر مقصد گران‌ترین خرید شما می‌شود.
+بر اساس قواعد رسمی اینکوترمز ۲۰۲۰، در EXW حتی بارگیری و گمرک صادراتی چین به عهدهٔ خریدار است.
+در FOB، فروشنده کالا را روی کشتی در بندر چین تحویل می‌دهد و کنترل فورواردر و هزینه‌های مقصد دست شماست.
+اما در CIF، ریسک همچنان در بندر چین به شما منتقل می‌شود، بیمه فقط حداقل پوشش کلوز C است، و کرایه‌های ارزان اغلب هزینه‌های سنگین DTHC و CISF در مقصد دارند.
+پیش از سفارش جدید، این ویدیو را سیو کنید و برای هماهنگی خرید و حمل شفاف از چین به linkwinco.com سر بزنید.

@@ -1,0 +1,28 @@
+# Sources — 2027-01-01 (Incoterms® 2020: EXW vs. FOB vs. CIF for China Importers)
+
+- International Chamber of Commerce (ICC) — Official Incoterms® 2020 Framework (fetched 2027-01-01):
+  - URL: https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/
+  - ICC Academy — CIF & CIP Incoterms® 2020 explained: https://academy.iccwbo.org/incoterms/article/incoterms-2020-cip-or-cif/
+  - ICC Academy — FCA & EXW Incoterms® 2020 explained: https://academy.iccwbo.org/incoterms/article/incoterms-2020-exw-or-fca/
+  - ICC Academy — FOB & FAS Incoterms® 2020 explained: https://academy.iccwbo.org/incoterms/article/incoterms-2020-fas-or-fob/
+  - Verified rules:
+    - 11 standardized rules (7 any mode: EXW, FCA, CPT, CIP, DAP, DPU, DDP; 4 sea/inland waterway: FAS, FOB, CFR, CIF).
+    - EXW: seller makes goods available at seller's premises; buyer bears loading onto collecting vehicle, inland transport, and export customs clearance. ICC advises FCA instead of EXW for cross-border shipments.
+    - FOB: seller clears export customs and loads goods on board the vessel at the named Chinese port of shipment; risk transfers on board; buyer nominates carrier and controls ocean freight and destination port fees. (For containerized cargo delivered at a container terminal before vessel loading, ICC notes FCA is technically more precise.)
+    - CIF: seller arranges ocean carriage and minimum insurance (Institute Cargo Clauses C) to destination port, BUT risk of loss or damage still transfers on board the vessel at the port of loading (not destination).
+- U.S. International Trade Administration — Know Your Incoterms (fetched 2027-01-01):
+  - URL: https://www.trade.gov/know-your-incoterms
+  - Cross-verified 11 Incoterms® 2020 rules, transport-mode grouping (7 multimodal vs 4 maritime), and buyer/seller task-cost-risk allocation.
+- Destination-Port Charges & CISF/DTHC Mechanics (fetched 2027-01-01):
+  - China Justice Observer — Incoterms CIF: Should Buyers Pay THC at Destination Port?: https://www.chinajusticeobserver.com/a/incoterms-cif-should-buyers-pay-thc-at-destination-port
+  - SeaFreightGo — What is CISF Fee? The "Zero Freight" Trap Exposed: https://seafreightgo.com/what-is-cisf-fee-shipping-trap/
+  - Verified commercial mechanics: "Ultra-cheap" or "$0 ocean freight" CIF quotes (especially on LCL cargo) frequently shift hidden costs onto the buyer at destination via DTHC (Destination Terminal Handling Charges), CISF (China Import Service Fee), and Delivery Order (DO) release fees.
+- Stock Video & Stills (Mixkit Stock Video Free License — commercial use permitted):
+  - Mixkit 30979: Cargo ship arriving to container terminal (by YanMednis)
+  - Mixkit 23550: Business people walking through the warehouse
+  - Mixkit 35869: Flying over a cargo ship leaving a port
+  - Mixkit 22961: A man is presenting a business report
+- Music (Mixkit Stock Music Free License — commercial use permitted):
+  - Eugenio Mininni — Deep Urban (Mixkit 623, Tech / Corporate Music)
+- Voiceover:
+  - Google AI Studio Speech Generation (gemini-3.8-flash-tts, voice Orus) for both Persian (FA) and English (EN).
