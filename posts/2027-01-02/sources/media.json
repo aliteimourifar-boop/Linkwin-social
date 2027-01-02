@@ -1,0 +1,110 @@
+{
+  "clips": [
+    {
+      "id": "101085",
+      "name": "Hands Working on a Motherboard",
+      "url": "https://mixkit.co/free-stock-video/hands-working-on-a-motherboard-101085/",
+      "download": "https://assets.mixkit.co/8xz0jrywtn3r1adcs4yv0aowvugu",
+      "license": "https://mixkit.co/license/#videoFree",
+      "file": "reels/raw/clip1-101085.mp4",
+      "still": "assets/inspection-motherboard-101085.jpg",
+      "still_time": 3.0,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          }
+        ],
+        "format": {
+          "duration": "10.969292"
+        }
+      }
+    },
+    {
+      "id": "51013",
+      "name": "Closeup of a sewing needle stitching up and down an orange fabric",
+      "url": "https://mixkit.co/free-stock-video/closeup-of-a-sewing-needle-stitching-up-and-down-an-51013/",
+      "download": "https://assets.mixkit.co/videos/51013/51013-1080.mp4",
+      "license": "https://mixkit.co/license/#videoFree",
+      "file": "reels/raw/clip2-51013.mp4",
+      "still": "assets/manufacturing-sewing-51013.jpg",
+      "still_time": 4.0,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          }
+        ],
+        "format": {
+          "duration": "9.676333"
+        }
+      }
+    },
+    {
+      "id": "42131",
+      "name": "Closing a box with duct tape",
+      "url": "https://mixkit.co/free-stock-video/closing-a-box-with-duct-tape-42131/",
+      "download": "https://assets.mixkit.co/videos/42131/42131-1080.mp4",
+      "license": "https://mixkit.co/license/#videoFree",
+      "file": "reels/raw/clip3-42131.mp4",
+      "still": "assets/carton-packing-42131.jpg",
+      "still_time": 0.5,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          }
+        ],
+        "format": {
+          "duration": "14.514500"
+        }
+      }
+    },
+    {
+      "id": "29995",
+      "name": "Artifacts in an Engineer's Workshop",
+      "url": "https://mixkit.co/free-stock-video/artifacts-in-an-engineers-workshop-29995/",
+      "download": "https://assets.mixkit.co/videos/29995/29995-1080.mp4",
+      "license": "https://mixkit.co/license/#videoFree",
+      "file": "reels/raw/clip4-29995.mp4",
+      "still": "assets/inspection-workshop-29995.jpg",
+      "still_time": 5.7,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          }
+        ],
+        "format": {
+          "duration": "7.632625"
+        }
+      }
+    }
+  ],
+  "music": {
+    "id": "102",
+    "name": "Stylz",
+    "artist": "Ahjay Stelino",
+    "genre": "Corporate Music",
+    "url": "https://assets.mixkit.co/music/102/102.mp3",
+    "listing": "https://mixkit.co/free-stock-music/corporate/",
+    "license": "https://mixkit.co/license/#musicFree",
+    "file": "reels/raw/music.mp3"
+  }
+}

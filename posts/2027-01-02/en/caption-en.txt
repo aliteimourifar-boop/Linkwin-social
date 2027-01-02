@@ -1,0 +1,28 @@
+1,000 units ordered from China? Under General Inspection Level II, your pre-shipment sample is 80.
+
+Before paying the 70% balance on a common 30/70 payment plan, agree the inspection rules in writing. With Chinese New Year on 6 February 2027, book January inspections early enough to leave time for rework and reinspection.
+
+ISO 2859-1 / ANSI/ASQ Z1.4, normal single sampling, Level II:
+Lot size → sample size
+151–280 → 32
+281–500 → 50
+501–1,200 → 80
+1,201–3,200 → 125
+3,201–10,000 → 200
+10,001–35,000 → 315
+
+A common buyer agreement sets critical defects at zero, major defects at AQL 2.5 and minor defects at AQL 4.0. For an 80-unit sample:
+Critical: accept 0, reject 1
+Major: accept up to 5, reject at 6
+Minor: accept up to 7, reject at 8
+
+These limits are separate counts, not fixed percentages of the sample. AQL is an index used to select a sampling plan. Zero critical defects is a contractual requirement, not an AQL column in the standard tables.
+
+Let the inspector select samples randomly across cartons. If any category reaches its rejection number, hold the balance and shipment as agreed in your contract, then request corrective action and reinspection.
+
+Save this guide and send it to your purchasing partner. For pre-shipment inspection coordination in Guangzhou, DM us or visit linkwinco.com.
+
+Sources: ISO, Asia Quality Focus, QIMA, ANSI Webstore (checked 2 Jan 2027).
+Photos: Mixkit, Stock Video Free License.
+
+#PreShipmentInspection #QualityControl #ChinaSourcing #AQL #Importing #LinkWinTrading

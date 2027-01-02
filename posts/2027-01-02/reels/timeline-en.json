@@ -1,0 +1,112 @@
+{
+  "voice": "vo-en.wav",
+  "duration": 26.633333333333333,
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.7333333333333334
+    },
+    {
+      "start": 3.7333333333333334,
+      "end": 9.933333333333334
+    },
+    {
+      "start": 9.933333333333334,
+      "end": 17.833333333333332
+    },
+    {
+      "start": 17.833333333333332,
+      "end": 21.4
+    },
+    {
+      "start": 21.4,
+      "end": 26.633333333333333
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": 1,
+      "file": "/workspace/Linkwin-social/posts/2027-01-02/reels/overlays/en-sub-1-1.png",
+      "text": "Don't pay the seventy percent balance",
+      "weight": 31,
+      "start": 0.0,
+      "end": 2.2879250720461095
+    },
+    {
+      "scene": 1,
+      "file": "/workspace/Linkwin-social/posts/2027-01-02/reels/overlays/en-sub-1-2.png",
+      "text": "before inspecting your goods.",
+      "weight": 25,
+      "start": 2.2879250720461095,
+      "end": 3.746
+    },
+    {
+      "scene": 2,
+      "file": "/workspace/Linkwin-social/posts/2027-01-02/reels/overlays/en-sub-2-1.png",
+      "text": "For a thousand units, inspect eighty random samples",
+      "weight": 44,
+      "start": 3.746,
+      "end": 7.380403458213256
+    },
+    {
+      "scene": 2,
+      "file": "/workspace/Linkwin-social/posts/2027-01-02/reels/overlays/en-sub-2-2.png",
+      "text": "under ISO twenty-eight fifty-nine, General Level Two.",
+      "weight": 43,
+      "start": 7.380403458213256,
+      "end": 9.934332999999999
+    },
+    {
+      "scene": 3,
+      "file": "/workspace/Linkwin-social/posts/2027-01-02/reels/overlays/en-sub-3-1.png",
+      "text": "With agreed AQLs of zero, two point five, and four,",
+      "weight": 39,
+      "start": 9.934332999999999,
+      "end": 13.432334293948125
+    },
+    {
+      "scene": 3,
+      "file": "/workspace/Linkwin-social/posts/2027-01-02/reels/overlays/en-sub-3-2.png",
+      "text": "reject the lot at one critical, six major, or eight minor defects.",
+      "weight": 52,
+      "start": 13.432334293948125,
+      "end": 17.846333
+    },
+    {
+      "scene": 4,
+      "file": "/workspace/Linkwin-social/posts/2027-01-02/reels/overlays/en-sub-4-1.png",
+      "text": "Book your inspection now, well before Chinese New Year orders ship.",
+      "weight": 55,
+      "start": 17.846333,
+      "end": 21.396729
+    },
+    {
+      "scene": 5,
+      "file": "/workspace/Linkwin-social/posts/2027-01-02/reels/overlays/en-sub-5-1.png",
+      "text": "Save this video and share it with your buying team.",
+      "weight": 41,
+      "start": 21.396729,
+      "end": 24.355331412103745
+    },
+    {
+      "scene": 5,
+      "file": "/workspace/Linkwin-social/posts/2027-01-02/reels/overlays/en-sub-5-2.png",
+      "text": "Visit linkwinco.com.",
+      "weight": 17,
+      "start": 24.355331412103745,
+      "end": 26.633333333333333
+    }
+  ],
+  "loudness": {
+    "input_i": "-14.05",
+    "input_tp": "-1.89",
+    "input_lra": "2.30",
+    "input_thresh": "-24.39",
+    "output_i": "-13.87",
+    "output_tp": "-1.75",
+    "output_lra": "2.50",
+    "output_thresh": "-24.10",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.13"
+  }
+}

@@ -1,0 +1,1 @@
+Ordering 1,000 units before Chinese New Year? Under ISO 2859-1 General Level II, inspect 80 random units. With agreed critical 0 / major AQL 2.5 / minor AQL 4.0 limits, the lot fails at 1 critical, 6 major or 8 minor defects. Book your inspection early and review the report before paying the 70% balance. linkwinco.com
